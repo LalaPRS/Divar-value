@@ -103,12 +103,11 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 33,
+    "deal_score": 45,
     "discount_pct": null,
     "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)",
-      "no parking (-10)"
+      "15% below the median (+30)",
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": true,
@@ -116,7 +115,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1795929181.2531724
+    "last_seen": 1795936839.435794
   },
   "ga7H59oF": {
     "token": "ga7H59oF",
@@ -480,10 +479,10 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 41,
+    "deal_score": 43,
     "discount_pct": null,
     "reasons": [
-      "13% below the median (+26)",
+      "14% below the median (+28)",
       "3+ photos (+15)"
     ],
     "parking": false,
@@ -492,7 +491,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1795929181.2531724
+    "last_seen": 1795936839.435794
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -3537,7 +3536,7 @@
     "deal_score": 75,
     "discount_pct": null,
     "reasons": [
-      "32% below the median (+60)",
+      "33% below the median (+60)",
       "3+ photos (+15)",
       "only re-bumped: first published 5 days ago (+0)"
     ],
@@ -3547,7 +3546,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waF4zI7P",
     "first_seen": 1795511714.0491912,
-    "last_seen": 1795929181.2531724
+    "last_seen": 1795936839.435794
   },
   "waFs03uO": {
     "token": "waFs03uO",
@@ -4453,10 +4452,10 @@
     "price_per_m2": 68390804.59770115,
     "floor": null,
     "total_floors": null,
-    "deal_score": 53,
+    "deal_score": 55,
     "discount_pct": null,
     "reasons": [
-      "24% below the median (+48)",
+      "25% below the median (+50)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -4466,7 +4465,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
-    "last_seen": 1795929181.2531724
+    "last_seen": 1795936839.435794
   },
   "waJ8EarM": {
     "token": "waJ8EarM",
@@ -4597,7 +4596,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waK8rWCy",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1795884972.7764728
+    "last_seen": 1795936839.435794
   },
   "waKsvtdg": {
     "token": "waKsvtdg",
@@ -4623,7 +4622,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1795929181.2531724
+    "last_seen": 1795936839.435794
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -4714,10 +4713,10 @@
     "price_per_m2": 70895522.3880597,
     "floor": null,
     "total_floors": null,
-    "deal_score": 62,
+    "deal_score": 64,
     "discount_pct": null,
     "reasons": [
-      "21% below the median (+42)",
+      "22% below the median (+44)",
       "3+ photos (+15)",
       "published in the last 24 h (+15)",
       "no parking (-10)"
@@ -4728,7 +4727,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waL4jhiw",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1795929181.2531724
+    "last_seen": 1795936839.435794
   },
   "ga6_N3H7": {
     "token": "ga6_N3H7",
@@ -4801,5 +4800,28 @@
     "url": "https://divar.ir/v/ga6reaig",
     "first_seen": 1795899306.0835414,
     "last_seen": 1795899306.0835414
+  },
+  "waLgsnx9": {
+    "token": "waLgsnx9",
+    "title": "۸۰ متر نوساز گیشا",
+    "price": 5600000000,
+    "district": "گیشا",
+    "area": 80,
+    "price_per_m2": 70000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 61,
+    "discount_pct": null,
+    "reasons": [
+      "23% below the median (+46)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waLgsnx9",
+    "first_seen": 1795936839.435794,
+    "last_seen": 1795936839.435794
   }
 }
