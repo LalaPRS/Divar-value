@@ -103,10 +103,10 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 45,
+    "deal_score": 47,
     "discount_pct": null,
     "reasons": [
-      "15% below the median (+30)",
+      "16% below the median (+32)",
       "3+ photos (+15)"
     ],
     "parking": false,
@@ -115,7 +115,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1795936839.435794
+    "last_seen": 1795964212.5312552
   },
   "ga7H59oF": {
     "token": "ga7H59oF",
@@ -491,7 +491,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1795957628.66517
+    "last_seen": 1795964212.5312552
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -808,7 +808,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1795957628.66517
+    "last_seen": 1795964212.5312552
   },
   "ga8_Emrp": {
     "token": "ga8_Emrp",
@@ -4401,7 +4401,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waI4FS9V",
     "first_seen": 1795713402.844108,
-    "last_seen": 1795957628.66517
+    "last_seen": 1795964212.5312552
   },
   "waIEJevJ": {
     "token": "waIEJevJ",
@@ -4457,10 +4457,10 @@
     "price_per_m2": 68390804.59770115,
     "floor": null,
     "total_floors": null,
-    "deal_score": 59,
+    "deal_score": 57,
     "discount_pct": null,
     "reasons": [
-      "27% below the median (+54)",
+      "26% below the median (+52)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -4470,7 +4470,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
-    "last_seen": 1795957628.66517
+    "last_seen": 1795964212.5312552
   },
   "waJ8EarM": {
     "token": "waJ8EarM",
@@ -4633,7 +4633,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1795957628.66517
+    "last_seen": 1795964212.5312552
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -4724,10 +4724,10 @@
     "price_per_m2": 70895522.3880597,
     "floor": null,
     "total_floors": null,
-    "deal_score": 68,
+    "deal_score": 66,
     "discount_pct": null,
     "reasons": [
-      "24% below the median (+48)",
+      "23% below the median (+46)",
       "3+ photos (+15)",
       "published in the last 24 h (+15)",
       "no parking (-10)"
@@ -4738,7 +4738,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waL4jhiw",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1795957628.66517
+    "last_seen": 1795964212.5312552
   },
   "ga6_N3H7": {
     "token": "ga6_N3H7",
@@ -4857,7 +4857,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waMIwiY_",
     "first_seen": 1795949896.163982,
-    "last_seen": 1795957628.66517
+    "last_seen": 1795964212.5312552
   },
   "waLAdEpR": {
     "token": "waLAdEpR",
