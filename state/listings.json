@@ -103,11 +103,12 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 43,
+    "deal_score": 33,
     "discount_pct": null,
     "reasons": [
       "14% below the median (+28)",
-      "3+ photos (+15)"
+      "3+ photos (+15)",
+      "no parking (-10)"
     ],
     "parking": false,
     "storage": true,
@@ -115,7 +116,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "ga7H59oF": {
     "token": "ga7H59oF",
@@ -482,10 +483,8 @@
     "deal_score": 41,
     "discount_pct": null,
     "reasons": [
-      "18% below the median (+36)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 36 days ago (+0)",
-      "no parking (-10)"
+      "13% below the median (+26)",
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": true,
@@ -493,7 +492,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -954,7 +953,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "gaYrmNYx": {
     "token": "gaYrmNYx",
@@ -3548,7 +3547,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waF4zI7P",
     "first_seen": 1795511714.0491912,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "waFs03uO": {
     "token": "waFs03uO",
@@ -4086,7 +4085,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waHE_jOB",
     "first_seen": 1795684597.3162076,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "gar-5RSl": {
     "token": "gar-5RSl",
@@ -4467,7 +4466,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "waJ8EarM": {
     "token": "waJ8EarM",
@@ -4624,7 +4623,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -4729,7 +4728,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waL4jhiw",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1795921031.7244809
+    "last_seen": 1795929181.2531724
   },
   "ga6_N3H7": {
     "token": "ga6_N3H7",
