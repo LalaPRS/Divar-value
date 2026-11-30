@@ -116,7 +116,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "ga7H59oF": {
     "token": "ga7H59oF",
@@ -485,7 +485,7 @@
     "reasons": [
       "18% below the median (+36)",
       "3+ photos (+15)",
-      "only re-bumped: first published 37 days ago (+0)",
+      "only re-bumped: first published 38 days ago (+0)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -494,7 +494,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -605,7 +605,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga77BuXH",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "gaYXFtid": {
     "token": "gaYXFtid",
@@ -1308,7 +1308,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga0H0jlf",
     "first_seen": 1795028524.142683,
-    "last_seen": 1795957628.66517
+    "last_seen": 1796080810.5341916
   },
   "ga9rNuWL": {
     "token": "ga9rNuWL",
@@ -2007,7 +2007,7 @@
   },
   "waA4KFW3": {
     "token": "waA4KFW3",
-    "title": "بدون عنوان",
+    "title": "آپارتمان.فروشی",
     "price": 6000000000,
     "district": "هرندی",
     "area": 57,
@@ -2026,7 +2026,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waA4KFW3",
     "first_seen": 1795208233.3575072,
-    "last_seen": 1796051777.0602186
+    "last_seen": 1796080810.5341916
   },
   "waAgcEs5": {
     "token": "waAgcEs5",
@@ -2622,7 +2622,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waCYNOrR",
     "first_seen": 1795352394.457751,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "gawfFyWr": {
     "token": "gawfFyWr",
@@ -2782,7 +2782,7 @@
   },
   "waCosDxj": {
     "token": "waCosDxj",
-    "title": "بدون عنوان",
+    "title": "فروش آپارتمان ۵۳متری در شادآباد کوی۱۷شهریور",
     "price": 6000000000,
     "district": "هفده شهریور",
     "area": 53,
@@ -2798,7 +2798,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waCosDxj",
     "first_seen": 1795366420.2031076,
-    "last_seen": 1796051777.0602186
+    "last_seen": 1796080810.5341916
   },
   "gawD05zH": {
     "token": "gawD05zH",
@@ -4472,7 +4472,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "waJ8EarM": {
     "token": "waJ8EarM",
@@ -4552,10 +4552,10 @@
     "price_per_m2": null,
     "floor": null,
     "total_floors": null,
-    "deal_score": 36,
+    "deal_score": 50,
     "discount_pct": null,
     "reasons": [
-      "23% below the median (+46)",
+      "30% below the median (+60)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -4564,7 +4564,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKcW0a1",
     "first_seen": 1795850506.979149,
-    "last_seen": 1795978786.1213472
+    "last_seen": 1796080810.5341916
   },
   "waK4ndW2": {
     "token": "waK4ndW2",
@@ -4619,11 +4619,13 @@
     "price_per_m2": 78666666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 49,
+    "deal_score": 50,
     "discount_pct": null,
     "reasons": [
-      "17% below the median (+34)",
-      "3+ photos (+15)"
+      "25% below the median (+50)",
+      "3+ photos (+15)",
+      "no parking (-10)",
+      "no elevator on floor 3 (-5)"
     ],
     "parking": false,
     "storage": true,
@@ -4631,7 +4633,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796058747.8594003
+    "last_seen": 1796080810.5341916
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -4752,12 +4754,11 @@
     "price_per_m2": 90000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 40,
+    "deal_score": 45,
     "discount_pct": null,
     "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "15% below the median (+30)",
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -4765,7 +4766,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/ga6_N3H7",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1795899306.0835414
+    "last_seen": 1796080810.5341916
   },
   "ga6PNXii": {
     "token": "ga6PNXii",
@@ -4776,12 +4777,11 @@
     "price_per_m2": 90000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 40,
+    "deal_score": 45,
     "discount_pct": null,
     "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "15% below the median (+30)",
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -4789,7 +4789,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga6PNXii",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1795899306.0835414
+    "last_seen": 1796080810.5341916
   },
   "ga6reaig": {
     "token": "ga6reaig",
@@ -4800,12 +4800,11 @@
     "price_per_m2": 90000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 40,
+    "deal_score": 45,
     "discount_pct": null,
     "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "15% below the median (+30)",
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -4813,7 +4812,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/ga6reaig",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1795899306.0835414
+    "last_seen": 1796080810.5341916
   },
   "waLgsnx9": {
     "token": "waLgsnx9",
@@ -4961,7 +4960,7 @@
     "reasons": [
       "47% below the median (+60)",
       "3+ photos (+15)",
-      "only re-bumped: first published 15 days ago (+0)"
+      "only re-bumped: first published 16 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -4969,7 +4968,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -5088,7 +5087,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gamzfXdz",
     "first_seen": 1796045328.5459085,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "waMwV3qN": {
     "token": "waMwV3qN",
@@ -5112,7 +5111,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waMwV3qN",
     "first_seen": 1796051777.0602186,
-    "last_seen": 1796072210.4067256
+    "last_seen": 1796080810.5341916
   },
   "waN4xxbe": {
     "token": "waN4xxbe",
@@ -5132,7 +5131,7 @@
     "single_sheet_deed": true,
     "url": null,
     "first_seen": 1796051777.0602186,
-    "last_seen": 1796051777.0602186
+    "last_seen": 1796080810.5341916
   },
   "ga4z1zs9": {
     "token": "ga4z1zs9",
@@ -5176,7 +5175,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNwTp_7",
     "first_seen": 1796051777.0602186,
-    "last_seen": 1796051777.0602186
+    "last_seen": 1796080810.5341916
   },
   "waNsDDW5": {
     "token": "waNsDDW5",
@@ -5196,7 +5195,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNsDDW5",
     "first_seen": 1796051777.0602186,
-    "last_seen": 1796051777.0602186
+    "last_seen": 1796080810.5341916
   },
   "waNgSikI": {
     "token": "waNgSikI",
@@ -5216,7 +5215,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNgSikI",
     "first_seen": 1796051777.0602186,
-    "last_seen": 1796051777.0602186
+    "last_seen": 1796080810.5341916
   },
   "waM0n6ge": {
     "token": "waM0n6ge",
@@ -5236,6 +5235,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waM0n6ge",
     "first_seen": 1796051777.0602186,
-    "last_seen": 1796051777.0602186
+    "last_seen": 1796080810.5341916
   }
 }
