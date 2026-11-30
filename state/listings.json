@@ -103,10 +103,10 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 39,
+    "deal_score": 43,
     "discount_pct": null,
     "reasons": [
-      "17% below the median (+34)",
+      "19% below the median (+38)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -116,7 +116,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796016145.3152487
+    "last_seen": 1796045328.5459085
   },
   "ga7H59oF": {
     "token": "ga7H59oF",
@@ -480,11 +480,12 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 49,
+    "deal_score": 41,
     "discount_pct": null,
     "reasons": [
-      "17% below the median (+34)",
-      "3+ photos (+15)"
+      "18% below the median (+36)",
+      "3+ photos (+15)",
+      "no parking (-10)"
     ],
     "parking": false,
     "storage": true,
@@ -492,7 +493,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796037541.6702921
+    "last_seen": 1796045328.5459085
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -603,7 +604,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga77BuXH",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796031439.9496317
+    "last_seen": 1796045328.5459085
   },
   "gaYXFtid": {
     "token": "gaYXFtid",
@@ -2620,7 +2621,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waCYNOrR",
     "first_seen": 1795352394.457751,
-    "last_seen": 1796031439.9496317
+    "last_seen": 1796045328.5459085
   },
   "gawfFyWr": {
     "token": "gawfFyWr",
@@ -4470,7 +4471,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
-    "last_seen": 1796031439.9496317
+    "last_seen": 1796045328.5459085
   },
   "waJ8EarM": {
     "token": "waJ8EarM",
@@ -4720,10 +4721,10 @@
     "price_per_m2": 70895522.3880597,
     "floor": null,
     "total_floors": null,
-    "deal_score": 53,
+    "deal_score": 55,
     "discount_pct": null,
     "reasons": [
-      "24% below the median (+48)",
+      "25% below the median (+50)",
       "3+ photos (+15)",
       "only re-bumped: first published 2 days ago (+0)",
       "no parking (-10)"
@@ -4734,7 +4735,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waL4jhiw",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1796037541.6702921
+    "last_seen": 1796045328.5459085
   },
   "ga6_N3H7": {
     "token": "ga6_N3H7",
@@ -4960,7 +4961,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796037541.6702921
+    "last_seen": 1796045328.5459085
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -5057,5 +5058,29 @@
     "url": "https://divar.ir/v/waNgTGhM",
     "first_seen": 1796037541.6702921,
     "last_seen": 1796037541.6702921
+  },
+  "gamzfXdz": {
+    "token": "gamzfXdz",
+    "title": "۵۳متر/خوش نقشه نورگیر/منطقه ۱۰",
+    "price": 4450000000,
+    "district": "سلیمانی",
+    "area": 53,
+    "price_per_m2": 83962264.1509434,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 44,
+    "discount_pct": null,
+    "reasons": [
+      "12% below the median (+24)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/gamzfXdz",
+    "first_seen": 1796045328.5459085,
+    "last_seen": 1796045328.5459085
   }
 }
