@@ -590,11 +590,12 @@
     "price_per_m2": 81538461.53846154,
     "floor": null,
     "total_floors": null,
-    "deal_score": 45,
+    "deal_score": 48,
     "discount_pct": null,
     "reasons": [
-      "15% below the median (+30)",
-      "3+ photos (+15)"
+      "14% below the median (+28)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": false,
     "storage": true,
@@ -602,7 +603,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga77BuXH",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1795978786.1213472
+    "last_seen": 1796031439.9496317
   },
   "gaYXFtid": {
     "token": "gaYXFtid",
@@ -2608,11 +2609,10 @@
     "price_per_m2": 73333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 47,
+    "deal_score": 46,
     "discount_pct": null,
     "reasons": [
-      "21% below the median (+42)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "23% below the median (+46)"
     ],
     "parking": false,
     "storage": true,
@@ -2620,7 +2620,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waCYNOrR",
     "first_seen": 1795352394.457751,
-    "last_seen": 1796024588.825157
+    "last_seen": 1796031439.9496317
   },
   "gawfFyWr": {
     "token": "gawfFyWr",
@@ -4457,10 +4457,10 @@
     "price_per_m2": 68390804.59770115,
     "floor": null,
     "total_floors": null,
-    "deal_score": 57,
+    "deal_score": 61,
     "discount_pct": null,
     "reasons": [
-      "26% below the median (+52)",
+      "28% below the median (+56)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -4470,7 +4470,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
-    "last_seen": 1796024588.825157
+    "last_seen": 1796031439.9496317
   },
   "waJ8EarM": {
     "token": "waJ8EarM",
@@ -4617,10 +4617,10 @@
     "price_per_m2": 78666666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 45,
+    "deal_score": 49,
     "discount_pct": null,
     "reasons": [
-      "15% below the median (+30)",
+      "17% below the median (+34)",
       "3+ photos (+15)"
     ],
     "parking": false,
@@ -4629,7 +4629,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796024588.825157
+    "last_seen": 1796031439.9496317
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -4720,12 +4720,12 @@
     "price_per_m2": 70895522.3880597,
     "floor": null,
     "total_floors": null,
-    "deal_score": 53,
+    "deal_score": 55,
     "discount_pct": null,
     "reasons": [
-      "24% below the median (+48)",
+      "25% below the median (+50)",
       "3+ photos (+15)",
-      "only re-bumped: first published 1 days ago (+0)",
+      "only re-bumped: first published 2 days ago (+0)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -4734,7 +4734,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waL4jhiw",
     "first_seen": 1795899306.0835414,
-    "last_seen": 1796024588.825157
+    "last_seen": 1796031439.9496317
   },
   "ga6_N3H7": {
     "token": "ga6_N3H7",
@@ -4843,7 +4843,7 @@
     "deal_score": 90,
     "discount_pct": null,
     "reasons": [
-      "57% below the median (+60)",
+      "58% below the median (+60)",
       "3+ photos (+15)",
       "published in the last 24 h (+15)"
     ],
@@ -4853,7 +4853,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waMIwiY_",
     "first_seen": 1795949896.163982,
-    "last_seen": 1796024588.825157
+    "last_seen": 1796031439.9496317
   },
   "waLAdEpR": {
     "token": "waLAdEpR",
@@ -4951,7 +4951,7 @@
     "deal_score": 75,
     "discount_pct": null,
     "reasons": [
-      "46% below the median (+60)",
+      "47% below the median (+60)",
       "3+ photos (+15)",
       "only re-bumped: first published 15 days ago (+0)"
     ],
@@ -4961,6 +4961,30 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796024588.825157
+    "last_seen": 1796031439.9496317
+  },
+  "waN4TXqU": {
+    "token": "waN4TXqU",
+    "title": "فروش آپارتمان ۵۹ متری فاز ۱ اندیشه",
+    "price": 4800000000,
+    "district": "مهران",
+    "area": 59,
+    "price_per_m2": 81355932.20338982,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 48,
+    "discount_pct": null,
+    "reasons": [
+      "14% below the median (+28)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/waN4TXqU",
+    "first_seen": 1796031439.9496317,
+    "last_seen": 1796031439.9496317
   }
 }
