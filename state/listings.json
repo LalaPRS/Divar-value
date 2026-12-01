@@ -71,29 +71,6 @@
     "first_seen": 1794915232.0736926,
     "last_seen": 1794978497.5779824
   },
-  "ga5j2QPI": {
-    "token": "ga5j2QPI",
-    "title": "۱۴۶ متر ۳خواب در برج های عرفان دریاچه",
-    "price": 4400000000,
-    "district": "دریاچه شهدای خلیج فارس",
-    "area": 146,
-    "price_per_m2": 30136986.301369864,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 60,
-    "discount_pct": null,
-    "reasons": [
-      "68% below the median (+60)",
-      "only re-bumped: first published 2 days ago (+0)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga5j2QPI",
-    "first_seen": 1794915232.0736926,
-    "last_seen": 1794915232.0736926
-  },
   "ga7jhZWN": {
     "token": "ga7jhZWN",
     "title": "فروش اپارتمان ۷۵متری",
@@ -116,7 +93,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796134418.2714584
   },
   "ga7H59oF": {
     "token": "ga7H59oF",
@@ -304,30 +281,6 @@
     "first_seen": 1794921318.783307,
     "last_seen": 1794927593.4128048
   },
-  "ga7bFrqu": {
-    "token": "ga7bFrqu",
-    "title": "۶۲ متر تک خواب مطهری برج سفید",
-    "price": 5580000000,
-    "district": "تقی آباد",
-    "area": 62,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 36,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga7bFrqu",
-    "first_seen": 1794921318.783307,
-    "last_seen": 1794921318.783307
-  },
   "gayf_iVv": {
     "token": "gayf_iVv",
     "title": "53 متر متراژی محبوب و قیمت مناسب",
@@ -411,66 +364,6 @@
     "first_seen": 1794921318.783307,
     "last_seen": 1795000271.2762477
   },
-  "gaYLYAxG": {
-    "token": "gaYLYAxG",
-    "title": "واحد۵۸متری دربهترین ورودی*شهرک جمهوری*",
-    "price": 6000000000,
-    "district": "کیانشهر",
-    "area": 58,
-    "price_per_m2": 103448275.86206897,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gaYLYAxG",
-    "first_seen": 1794921318.783307,
-    "last_seen": 1794921318.783307
-  },
-  "gal7KSwp": {
-    "token": "gal7KSwp",
-    "title": "۶۴متری دربهترین بلوک *شهرک سجادیه*",
-    "price": 6000000000,
-    "district": "کیانشهر",
-    "area": 64,
-    "price_per_m2": 93750000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gal7KSwp",
-    "first_seen": 1794921318.783307,
-    "last_seen": 1794921318.783307
-  },
-  "ga6Du7rp": {
-    "token": "ga6Du7rp",
-    "title": "آپارتمان۵۵متری",
-    "price": 6000000000,
-    "district": "وصفنارد",
-    "area": 55,
-    "price_per_m2": 109090909.0909091,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga6Du7rp",
-    "first_seen": 1794921318.783307,
-    "last_seen": 1794921318.783307
-  },
   "gacDpqWU": {
     "token": "gacDpqWU",
     "title": "فروش1واحد آپارتمان72متری",
@@ -494,7 +387,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796134418.2714584
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -604,7 +497,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga77BuXH",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796134418.2714584
   },
   "gaYXFtid": {
     "token": "gaYXFtid",
@@ -796,12 +689,11 @@
     "price_per_m2": 40000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 40,
+    "deal_score": 35,
     "discount_pct": null,
     "reasons": [
-      "57% below the median (+60)",
+      "58% below the median (+60)",
       "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)",
       "looks like a notice, parking, storage or co-op housing transfer, not a normal sale (-40)"
     ],
     "parking": true,
@@ -810,7 +702,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1796016145.3152487
+    "last_seen": 1796134418.2714584
   },
   "ga8_Emrp": {
     "token": "ga8_Emrp",
@@ -955,7 +847,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796134418.2714584
   },
   "gaYrmNYx": {
     "token": "gaYrmNYx",
@@ -4968,7 +4860,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796134418.2714584
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -5087,7 +4979,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gamzfXdz",
     "first_seen": 1796045328.5459085,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796134418.2714584
   },
   "waMwV3qN": {
     "token": "waMwV3qN",
@@ -5308,7 +5200,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796134418.2714584
   },
   "waNslRU1": {
     "token": "waNslRU1",
