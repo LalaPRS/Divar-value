@@ -140,29 +140,6 @@
     "first_seen": 1794921318.783307,
     "last_seen": 1795073106.4168046
   },
-  "ga8XRAwO": {
-    "token": "ga8XRAwO",
-    "title": "60متر/سند تک برگ/فول امکانات",
-    "price": 6000000000,
-    "district": "تهرانسر شمالی",
-    "area": 60,
-    "price_per_m2": 100000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 31,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/ga8XRAwO",
-    "first_seen": 1794921318.783307,
-    "last_seen": 1795000271.2762477
-  },
   "gacDpqWU": {
     "token": "gacDpqWU",
     "title": "فروش1واحد آپارتمان72متری",
@@ -185,7 +162,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796200986.709477
+    "last_seen": 1796213848.8203256
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -232,7 +209,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga77BuXH",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796200986.709477
+    "last_seen": 1796213848.8203256
   },
   "gaYXFtid": {
     "token": "gaYXFtid",
@@ -440,29 +417,6 @@
     "url": "https://divar.ir/v/gagr7zBd",
     "first_seen": 1794986716.626599,
     "last_seen": 1795159488.48074
-  },
-  "gatL-iKe": {
-    "token": "gatL-iKe",
-    "title": "56متر/سند تک برگ/کم واحد/آکواریوم خوش نقشه",
-    "price": 4000000000,
-    "district": "تهرانسر شمالی",
-    "area": 56,
-    "price_per_m2": 71428571.42857143,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 57,
-    "discount_pct": null,
-    "reasons": [
-      "21% below the median (+42)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gatL-iKe",
-    "first_seen": 1794993054.6746893,
-    "last_seen": 1794993054.6746893
   },
   "ga13W1c2": {
     "token": "ga13W1c2",
@@ -2177,7 +2131,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waCYNOrR",
     "first_seen": 1795352394.457751,
-    "last_seen": 1796200986.709477
+    "last_seen": 1796213848.8203256
   },
   "gawfFyWr": {
     "token": "gawfFyWr",
@@ -4405,7 +4359,8 @@
     "discount_pct": null,
     "reasons": [
       "57% below the median (+60)",
-      "3+ photos (+15)"
+      "3+ photos (+15)",
+      "only re-bumped: first published 3 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -4413,7 +4368,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waMIwiY_",
     "first_seen": 1795949896.163982,
-    "last_seen": 1796037541.6702921
+    "last_seen": 1796213848.8203256
   },
   "waLAdEpR": {
     "token": "waLAdEpR",
@@ -4522,7 +4477,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796200986.709477
+    "last_seen": 1796213848.8203256
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4848,12 +4803,11 @@
     "price_per_m2": 68000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 74,
+    "deal_score": 59,
     "discount_pct": null,
     "reasons": [
       "27% below the median (+54)",
       "3+ photos (+15)",
-      "published in the last 24 h (+15)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -4862,7 +4816,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796200986.709477
+    "last_seen": 1796213848.8203256
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4942,10 +4896,11 @@
     "price_per_m2": 75312500.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 38,
+    "deal_score": 43,
     "discount_pct": null,
     "reasons": [
-      "19% below the median (+38)"
+      "19% below the median (+38)",
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": false,
     "storage": true,
@@ -4953,7 +4908,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waFQ2ke2",
     "first_seen": 1796141748.1200542,
-    "last_seen": 1796200986.709477
+    "last_seen": 1796213848.8203256
   },
   "waPgzE7p": {
     "token": "waPgzE7p",
@@ -5001,6 +4956,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1796200986.709477
+    "last_seen": 1796213848.8203256
   }
 }
