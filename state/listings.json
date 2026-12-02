@@ -172,10 +172,10 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 39,
+    "deal_score": 37,
     "discount_pct": null,
     "reasons": [
-      "17% below the median (+34)",
+      "16% below the median (+32)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -185,7 +185,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796192028.0015097
+    "last_seen": 1796200986.709477
   },
   "ga5rlbul": {
     "token": "ga5rlbul",
@@ -220,10 +220,10 @@
     "price_per_m2": 81538461.53846154,
     "floor": null,
     "total_floors": null,
-    "deal_score": 41,
+    "deal_score": 39,
     "discount_pct": null,
     "reasons": [
-      "13% below the median (+26)",
+      "12% below the median (+24)",
       "3+ photos (+15)"
     ],
     "parking": false,
@@ -232,7 +232,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga77BuXH",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796192028.0015097
+    "last_seen": 1796200986.709477
   },
   "gaYXFtid": {
     "token": "gaYXFtid",
@@ -391,30 +391,6 @@
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
     "last_seen": 1796192028.0015097
-  },
-  "ga8_Emrp": {
-    "token": "ga8_Emrp",
-    "title": "۱۵۰متری استخر دار",
-    "price": 4000000000,
-    "district": "بوستان چیتگر",
-    "area": 150,
-    "price_per_m2": 26666666.666666668,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 90,
-    "discount_pct": null,
-    "reasons": [
-      "70% below the median (+60)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga8_Emrp",
-    "first_seen": 1794986716.626599,
-    "last_seen": 1794986716.626599
   },
   "ga63ODe1": {
     "token": "ga63ODe1",
@@ -2190,12 +2166,10 @@
     "price_per_m2": 73333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 43,
+    "deal_score": 42,
     "discount_pct": null,
     "reasons": [
-      "29% below the median (+58)",
-      "no parking (-10)",
-      "no elevator on floor 3 (-5)"
+      "21% below the median (+42)"
     ],
     "parking": false,
     "storage": true,
@@ -2203,7 +2177,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waCYNOrR",
     "first_seen": 1795352394.457751,
-    "last_seen": 1796121828.400177
+    "last_seen": 1796200986.709477
   },
   "gawfFyWr": {
     "token": "gawfFyWr",
@@ -4539,7 +4513,7 @@
     "deal_score": 75,
     "discount_pct": null,
     "reasons": [
-      "47% below the median (+60)",
+      "46% below the median (+60)",
       "3+ photos (+15)"
     ],
     "parking": true,
@@ -4548,7 +4522,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796192028.0015097
+    "last_seen": 1796200986.709477
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4888,7 +4862,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796192028.0015097
+    "last_seen": 1796200986.709477
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4968,10 +4942,10 @@
     "price_per_m2": 75312500.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 40,
+    "deal_score": 38,
     "discount_pct": null,
     "reasons": [
-      "20% below the median (+40)"
+      "19% below the median (+38)"
     ],
     "parking": false,
     "storage": true,
@@ -4979,7 +4953,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waFQ2ke2",
     "first_seen": 1796141748.1200542,
-    "last_seen": 1796192028.0015097
+    "last_seen": 1796200986.709477
   },
   "waPgzE7p": {
     "token": "waPgzE7p",
@@ -5004,6 +4978,29 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPgzE7p",
     "first_seen": 1796162500.7764056,
-    "last_seen": 1796192028.0015097
+    "last_seen": 1796200986.709477
+  },
+  "waPQtDnV": {
+    "token": "waPQtDnV",
+    "title": "رویای داشتن خانه فقط با ۵میلیارد پیش‌پرداخت",
+    "price": 5000000000,
+    "district": "هاشم‌آباد (شهرری)",
+    "area": null,
+    "price_per_m2": null,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 75,
+    "discount_pct": null,
+    "reasons": [
+      "46% below the median (+60)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waPQtDnV",
+    "first_seen": 1796200986.709477,
+    "last_seen": 1796200986.709477
   }
 }
