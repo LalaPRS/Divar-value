@@ -79,10 +79,10 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 35,
+    "deal_score": 33,
     "discount_pct": null,
     "reasons": [
-      "15% below the median (+30)",
+      "14% below the median (+28)",
       "3+ photos (+15)",
       "only re-bumped: first published 40 days ago (+0)",
       "no parking (-10)"
@@ -93,7 +93,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -279,7 +279,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "gaYrmNYx": {
     "token": "gaYrmNYx",
@@ -665,29 +665,6 @@
     "url": "https://divar.ir/v/ga_vBZsG",
     "first_seen": 1795108465.3069103,
     "last_seen": 1795331770.6561077
-  },
-  "gaZrqt5V": {
-    "token": "gaZrqt5V",
-    "title": "۶۰متر دوخواب سالن پرده خور سندتک برگ",
-    "price": 5000000000,
-    "district": "استاد معین",
-    "area": 60,
-    "price_per_m2": 83333333.33333333,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gaZrqt5V",
-    "first_seen": 1795121949.672253,
-    "last_seen": 1795121949.672253
   },
   "ga7jhhJn": {
     "token": "ga7jhhJn",
@@ -1702,7 +1679,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waCYNOrR",
     "first_seen": 1795352394.457751,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "gawfFyWr": {
     "token": "gawfFyWr",
@@ -4049,7 +4026,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4379,10 +4356,10 @@
     "price_per_m2": 68000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 57,
+    "deal_score": 55,
     "discount_pct": null,
     "reasons": [
-      "26% below the median (+52)",
+      "25% below the median (+50)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -4392,7 +4369,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4472,10 +4449,10 @@
     "price_per_m2": 75312500.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 36,
+    "deal_score": 34,
     "discount_pct": null,
     "reasons": [
-      "18% below the median (+36)"
+      "17% below the median (+34)"
     ],
     "parking": false,
     "storage": true,
@@ -4483,7 +4460,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waFQ2ke2",
     "first_seen": 1796141748.1200542,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "waPgzE7p": {
     "token": "waPgzE7p",
@@ -4668,7 +4645,7 @@
     "deal_score": 90,
     "discount_pct": null,
     "reasons": [
-      "32% below the median (+60)",
+      "31% below the median (+60)",
       "3+ photos (+15)",
       "published in the last 24 h (+15)"
     ],
@@ -4678,7 +4655,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNYZ6HR",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "waRQE__z": {
     "token": "waRQE__z",
@@ -4703,7 +4680,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796328150.6973388
+    "last_seen": 1796335202.0023997
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
