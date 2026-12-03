@@ -79,11 +79,12 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 37,
+    "deal_score": 35,
     "discount_pct": null,
     "reasons": [
-      "16% below the median (+32)",
+      "15% below the median (+30)",
       "3+ photos (+15)",
+      "only re-bumped: first published 40 days ago (+0)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -92,7 +93,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796294959.9616597
+    "last_seen": 1796321162.6707397
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -300,7 +301,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796321162.6707397
   },
   "gaYrmNYx": {
     "token": "gaYrmNYx",
@@ -459,29 +460,6 @@
     "url": "https://divar.ir/v/ga9LMzJ1",
     "first_seen": 1795022060.868168,
     "last_seen": 1795251325.140598
-  },
-  "ga9nFiiH": {
-    "token": "ga9nFiiH",
-    "title": "واحد ۶۵متری تک خواب تک واحدی قولنامه ای",
-    "price": 5300000000,
-    "district": "یافت آباد جنوبی",
-    "area": 65,
-    "price_per_m2": 81538461.53846154,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 39,
-    "discount_pct": null,
-    "reasons": [
-      "12% below the median (+24)",
-      "3+ photos (+15)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga9nFiiH",
-    "first_seen": 1795028524.142683,
-    "last_seen": 1795100555.200361
   },
   "gaRK-0Uw": {
     "token": "gaRK-0Uw",
@@ -1766,7 +1744,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waCYNOrR",
     "first_seen": 1795352394.457751,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796321162.6707397
   },
   "gawfFyWr": {
     "token": "gawfFyWr",
@@ -4104,9 +4082,8 @@
     "deal_score": 75,
     "discount_pct": null,
     "reasons": [
-      "46% below the median (+60)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 18 days ago (+0)"
+      "45% below the median (+60)",
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -4114,7 +4091,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796321162.6707397
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4457,7 +4434,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796321162.6707397
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4548,7 +4525,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waFQ2ke2",
     "first_seen": 1796141748.1200542,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796321162.6707397
   },
   "waPgzE7p": {
     "token": "waPgzE7p",
@@ -4743,7 +4720,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNYZ6HR",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796321162.6707397
   },
   "waRQE__z": {
     "token": "waRQE__z",
@@ -4757,7 +4734,7 @@
     "deal_score": 80,
     "discount_pct": null,
     "reasons": [
-      "33% below the median (+60)",
+      "32% below the median (+60)",
       "3+ photos (+15)",
       "published in the last 24 h (+15)",
       "no parking (-10)"
@@ -4768,7 +4745,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796321162.6707397
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
