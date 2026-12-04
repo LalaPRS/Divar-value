@@ -93,7 +93,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796361722.2077854
+    "last_seen": 1796369521.7913685
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -186,29 +186,6 @@
     "first_seen": 1794978497.5779824,
     "last_seen": 1796279312.8699098
   },
-  "gagr7zBd": {
-    "token": "gagr7zBd",
-    "title": "۶۵ متری / فول امکانات",
-    "price": 5000000000,
-    "district": "مولوی",
-    "area": 65,
-    "price_per_m2": 76923076.92307693,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 45,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gagr7zBd",
-    "first_seen": 1794986716.626599,
-    "last_seen": 1795159488.48074
-  },
   "gavvSqJE": {
     "token": "gavvSqJE",
     "title": "دریاچه چیتگر ۱۴۰م۳خ مستر ویو دریاچه اکازیون",
@@ -232,50 +209,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1796361722.2077854
-  },
-  "gaYrmNYx": {
-    "token": "gaYrmNYx",
-    "title": "۶۸متر دوخواب شیک و مدرن سندتک برگ",
-    "price": 6000000000,
-    "district": "استاد معین",
-    "area": 68,
-    "price_per_m2": 88235294.11764705,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gaYrmNYx",
-    "first_seen": 1795000271.2762477,
-    "last_seen": 1795159488.48074
-  },
-  "ga9_W-U9": {
-    "token": "ga9_W-U9",
-    "title": "۵۵ متری خوش نقشه",
-    "price": 6000000000,
-    "district": "هرندی",
-    "area": 55,
-    "price_per_m2": 109090909.0909091,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/ga9_W-U9",
-    "first_seen": 1795000271.2762477,
-    "last_seen": 1795159488.48074
+    "last_seen": 1796369521.7913685
   },
   "ga9PZXII": {
     "token": "ga9PZXII",
@@ -504,31 +438,6 @@
     "first_seen": 1795086495.8433013,
     "last_seen": 1795273018.84032
   },
-  "ga-f9fwq": {
-    "token": "ga-f9fwq",
-    "title": "فروش واحد مسکونی",
-    "price": 5600000000,
-    "district": "شهرک ابوذر",
-    "area": 65,
-    "price_per_m2": 86153846.15384616,
-    "floor": 5,
-    "total_floors": null,
-    "deal_score": 44,
-    "discount_pct": null,
-    "reasons": [
-      "12% below the median (+24)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga-f9fwq",
-    "first_seen": 1795094659.1540759,
-    "last_seen": 1795159488.48074
-  },
   "ga3_jN-E": {
     "token": "ga3_jN-E",
     "title": "بدون عنوان",
@@ -714,30 +623,6 @@
     "url": "https://divar.ir/v/ga-XpncS",
     "first_seen": 1795151280.0165412,
     "last_seen": 1795258415.8517034
-  },
-  "ga_vgMfH": {
-    "token": "ga_vgMfH",
-    "title": "۶۳ متر تک خواب مهدی نژاد خاتون سند تکبرگ",
-    "price": 5670000000,
-    "district": "تختی",
-    "area": 63,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 36,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga_vgMfH",
-    "first_seen": 1795159488.48074,
-    "last_seen": 1795159488.48074
   },
   "gadbN3-4": {
     "token": "gadbN3-4",
@@ -3645,7 +3530,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796361722.2077854
+    "last_seen": 1796369521.7913685
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -3980,7 +3865,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796361722.2077854
+    "last_seen": 1796369521.7913685
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4323,7 +4208,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796361722.2077854
+    "last_seen": 1796369521.7913685
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4414,7 +4299,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waFQ2ke2",
     "first_seen": 1796141748.1200542,
-    "last_seen": 1796361722.2077854
+    "last_seen": 1796369521.7913685
   },
   "waPgzE7p": {
     "token": "waPgzE7p",
@@ -4609,7 +4494,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNYZ6HR",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796361722.2077854
+    "last_seen": 1796369521.7913685
   },
   "waRQE__z": {
     "token": "waRQE__z",
@@ -4634,7 +4519,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796361722.2077854
+    "last_seen": 1796369521.7913685
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
