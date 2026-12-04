@@ -79,12 +79,11 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 48,
+    "deal_score": 43,
     "discount_pct": null,
     "reasons": [
       "14% below the median (+28)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": true,
@@ -92,7 +91,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796397480.2714102
+    "last_seen": 1796411754.210251
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -578,26 +577,6 @@
     "url": "https://divar.ir/v/gaxbYHOv",
     "first_seen": 1795173036.7578313,
     "last_seen": 1795419737.9669242
-  },
-  "ga_z_UL5": {
-    "token": "ga_z_UL5",
-    "title": "۶۵متر آپارتمان دوخواب سنددار فروشی در شهرک علائین",
-    "price": 6000000000,
-    "district": "علایین",
-    "area": 65,
-    "price_per_m2": 92307692.3076923,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga_z_UL5",
-    "first_seen": 1795173036.7578313,
-    "last_seen": 1795201555.817424
   },
   "ga_nPy8r": {
     "token": "ga_nPy8r",
@@ -3436,7 +3415,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796404368.1558082
+    "last_seen": 1796411754.210251
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -3771,7 +3750,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796404368.1558082
+    "last_seen": 1796411754.210251
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4113,7 +4092,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796404368.1558082
+    "last_seen": 1796411754.210251
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4422,7 +4401,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796404368.1558082
+    "last_seen": 1796411754.210251
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -4489,7 +4468,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796404368.1558082
+    "last_seen": 1796411754.210251
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -4539,7 +4518,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waS0sSKc",
     "first_seen": 1796397480.2714102,
-    "last_seen": 1796404368.1558082
+    "last_seen": 1796411754.210251
   },
   "ga9bnIES": {
     "token": "ga9bnIES",
@@ -4586,5 +4565,30 @@
     "url": "https://divar.ir/v/ga7rAdVR",
     "first_seen": 1796397480.2714102,
     "last_seen": 1796397480.2714102
+  },
+  "waTQwBl9": {
+    "token": "waTQwBl9",
+    "title": "واحد نوساز خونه آپارتمانی",
+    "price": 4200000000,
+    "district": "شهید غیوری (ابن باویه)",
+    "area": 100,
+    "price_per_m2": 42000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 80,
+    "discount_pct": null,
+    "reasons": [
+      "54% below the median (+60)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waTQwBl9",
+    "first_seen": 1796411754.210251,
+    "last_seen": 1796411754.210251
   }
 }
