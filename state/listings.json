@@ -79,13 +79,12 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 35,
+    "deal_score": 50,
     "discount_pct": null,
     "reasons": [
       "15% below the median (+30)",
       "3+ photos (+15)",
-      "only re-bumped: first published 41 days ago (+0)",
-      "no parking (-10)"
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": false,
     "storage": true,
@@ -93,7 +92,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796376008.9659965
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -209,7 +208,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796376008.9659965
   },
   "ga9PZXII": {
     "token": "ga9PZXII",
@@ -3865,7 +3864,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796376008.9659965
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4208,7 +4207,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796376008.9659965
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4299,7 +4298,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waFQ2ke2",
     "first_seen": 1796141748.1200542,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796376008.9659965
   },
   "waPgzE7p": {
     "token": "waPgzE7p",
@@ -4494,7 +4493,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNYZ6HR",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796376008.9659965
   },
   "waRQE__z": {
     "token": "waRQE__z",
@@ -4519,7 +4518,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796376008.9659965
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -4563,5 +4562,29 @@
     "url": "https://divar.ir/v/waRUjJ90",
     "first_seen": 1796307672.5786047,
     "last_seen": 1796307672.5786047
+  },
+  "waSknjEl": {
+    "token": "waSknjEl",
+    "title": "فروش آپارتمان 65.70.85متری نوساز",
+    "price": 6000000000,
+    "district": "یافت آباد جنوبی",
+    "area": 85,
+    "price_per_m2": 70588235.29411764,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 51,
+    "discount_pct": null,
+    "reasons": [
+      "23% below the median (+46)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waSknjEl",
+    "first_seen": 1796376008.9659965,
+    "last_seen": 1796376008.9659965
   }
 }
