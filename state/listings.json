@@ -92,7 +92,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796376008.9659965
+    "last_seen": 1796382445.6017377
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -170,11 +170,12 @@
     "price_per_m2": 40000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 35,
+    "deal_score": 40,
     "discount_pct": null,
     "reasons": [
       "56% below the median (+60)",
       "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)",
       "looks like a notice, parking, storage or co-op housing transfer, not a normal sale (-40)"
     ],
     "parking": true,
@@ -183,7 +184,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1796279312.8699098
+    "last_seen": 1796382445.6017377
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -3864,7 +3865,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796376008.9659965
+    "last_seen": 1796382445.6017377
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4207,7 +4208,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796376008.9659965
+    "last_seen": 1796382445.6017377
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4480,12 +4481,11 @@
     "price_per_m2": null,
     "floor": null,
     "total_floors": null,
-    "deal_score": 90,
+    "deal_score": 75,
     "discount_pct": null,
     "reasons": [
       "32% below the median (+60)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -4493,7 +4493,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNYZ6HR",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796376008.9659965
+    "last_seen": 1796382445.6017377
   },
   "waRQE__z": {
     "token": "waRQE__z",
@@ -4504,12 +4504,11 @@
     "price_per_m2": 62162162.16216216,
     "floor": null,
     "total_floors": null,
-    "deal_score": 80,
+    "deal_score": 65,
     "discount_pct": null,
     "reasons": [
       "32% below the median (+60)",
       "3+ photos (+15)",
-      "published in the last 24 h (+15)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -4518,7 +4517,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796376008.9659965
+    "last_seen": 1796382445.6017377
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -4576,8 +4575,7 @@
     "discount_pct": null,
     "reasons": [
       "23% below the median (+46)",
-      "published in the last 24 h (+15)",
-      "no parking (-10)"
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": false,
     "storage": true,
@@ -4585,6 +4583,31 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796376008.9659965
+    "last_seen": 1796382445.6017377
+  },
+  "waSkZBEP": {
+    "token": "waSkZBEP",
+    "title": "آپارتمان ۶۸  متری  دو خواب",
+    "price": 4500000000,
+    "district": "طیب",
+    "area": 68,
+    "price_per_m2": 66176470.5882353,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 66,
+    "discount_pct": null,
+    "reasons": [
+      "28% below the median (+56)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "below-ground floor (زیرهمکف / زیرزمین) (-20)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": false,
+    "url": "https://divar.ir/v/waSkZBEP",
+    "first_seen": 1796382445.6017377,
+    "last_seen": 1796382445.6017377
   }
 }
