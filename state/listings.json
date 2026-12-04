@@ -92,7 +92,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796382445.6017377
+    "last_seen": 1796390949.4416058
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -257,29 +257,6 @@
     "first_seen": 1795008066.812831,
     "last_seen": 1795497309.669636
   },
-  "ga9bnIES": {
-    "token": "ga9bnIES",
-    "title": "۶۶ متر تک خواب جاوید سند ۶ دانگ",
-    "price": 5940000000,
-    "district": "دولتخواه جنوبی",
-    "area": 66,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 23,
-    "discount_pct": null,
-    "reasons": [
-      "4% below the median (+8)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga9bnIES",
-    "first_seen": 1795008066.812831,
-    "last_seen": 1795173036.7578313
-  },
   "ga9z6rHt": {
     "token": "ga9z6rHt",
     "title": "۷۵ متر/۲ خواب/زیر قیمت",
@@ -369,29 +346,6 @@
     "first_seen": 1795028524.142683,
     "last_seen": 1796080810.5341916
   },
-  "ga9rNuWL": {
-    "token": "ga9rNuWL",
-    "title": "فروش آپارتمان در کیانشهر",
-    "price": 5850000000,
-    "district": "کیانشهر",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 23,
-    "discount_pct": null,
-    "reasons": [
-      "4% below the median (+8)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga9rNuWL",
-    "first_seen": 1795035638.6279924,
-    "last_seen": 1795173036.7578313
-  },
   "ga-vrydN": {
     "token": "ga-vrydN",
     "title": "۸۷متر/فول امکانات/خوشچیدمان/سالن پرده خور/سندتکبرگ",
@@ -462,26 +416,6 @@
     "first_seen": 1795094659.1540759,
     "last_seen": 1796307672.5786047
   },
-  "gafTKZEK": {
-    "token": "gafTKZEK",
-    "title": "نوسازدرمولوی",
-    "price": 6000000000,
-    "district": "هرندی",
-    "area": 51,
-    "price_per_m2": 117647058.8235294,
-    "floor": 1,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/gafTKZEK",
-    "first_seen": 1795094659.1540759,
-    "last_seen": 1795173036.7578313
-  },
   "ga_bQEia": {
     "token": "ga_bQEia",
     "title": "آپارتمان 62 متری دو خواب مجتمع گلستان",
@@ -551,30 +485,6 @@
     "url": "https://divar.ir/v/ga7jhhJn",
     "first_seen": 1795128959.5874944,
     "last_seen": 1795742819.7999294
-  },
-  "ga_fg-MC": {
-    "token": "ga_fg-MC",
-    "title": "فروش ملک",
-    "price": 5500000000,
-    "district": "پامنار",
-    "area": 54,
-    "price_per_m2": 101851851.85185185,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 30,
-    "discount_pct": null,
-    "reasons": [
-      "9% above the median (+0)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga_fg-MC",
-    "first_seen": 1795128959.5874944,
-    "last_seen": 1795180781.8098028
   },
   "ga_fWaB7": {
     "token": "ga_fWaB7",
@@ -3515,14 +3425,11 @@
     "price_per_m2": 77066666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 32,
+    "deal_score": 47,
     "discount_pct": null,
     "reasons": [
       "16% below the median (+32)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 6 days ago (+0)",
-      "no parking (-10)",
-      "no elevator on floor 3 (-5)"
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": true,
@@ -3530,7 +3437,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796369521.7913685
+    "last_seen": 1796390949.4416058
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -3865,7 +3772,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796382445.6017377
+    "last_seen": 1796390949.4416058
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4208,7 +4115,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796382445.6017377
+    "last_seen": 1796390949.4416058
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4493,7 +4400,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waNYZ6HR",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796382445.6017377
+    "last_seen": 1796390949.4416058
   },
   "waRQE__z": {
     "token": "waRQE__z",
@@ -4517,7 +4424,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796382445.6017377
+    "last_seen": 1796390949.4416058
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -4575,7 +4482,8 @@
     "discount_pct": null,
     "reasons": [
       "23% below the median (+46)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
     ],
     "parking": false,
     "storage": true,
@@ -4583,11 +4491,11 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796382445.6017377
+    "last_seen": 1796390949.4416058
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
-    "title": "آپارتمان ۶۸  متری  دو خواب",
+    "title": "آپارتمان ۶۸ متری دو خواب",
     "price": 4500000000,
     "district": "طیب",
     "area": 68,
@@ -4608,6 +4516,6 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waSkZBEP",
     "first_seen": 1796382445.6017377,
-    "last_seen": 1796382445.6017377
+    "last_seen": 1796390949.4416058
   }
 }
