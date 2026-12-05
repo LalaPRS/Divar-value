@@ -91,7 +91,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796482453.8505673
+    "last_seen": 1796489839.4747105
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -182,7 +182,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1796482453.8505673
+    "last_seen": 1796489839.4747105
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -207,7 +207,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1796482453.8505673
+    "last_seen": 1796489839.4747105
   },
   "ga5LHUop": {
     "token": "ga5LHUop",
@@ -297,29 +297,6 @@
     "url": "https://divar.ir/v/ga-vrydN",
     "first_seen": 1795079566.7325196,
     "last_seen": 1795344755.3780444
-  },
-  "ga-vcfQH": {
-    "token": "ga-vcfQH",
-    "title": "۷۵متر/دوخواب/فول بازسازی/شیک و تمیز/تاپ لوکیشن",
-    "price": 6000000000,
-    "district": "بریانک",
-    "area": 75,
-    "price_per_m2": 80000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 41,
-    "discount_pct": null,
-    "reasons": [
-      "13% below the median (+26)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga-vcfQH",
-    "first_seen": 1795086495.8433013,
-    "last_seen": 1795273018.84032
   },
   "ga3_jN-E": {
     "token": "ga3_jN-E",
@@ -437,30 +414,6 @@
     "url": "https://divar.ir/v/ga_fWaB7",
     "first_seen": 1795137199.2863688,
     "last_seen": 1796397480.2714102
-  },
-  "gadbN3-4": {
-    "token": "gadbN3-4",
-    "title": "فروش فوری آپارتمان ۸۷متری شهرری",
-    "price": 5950000000,
-    "district": "علایین",
-    "area": 87,
-    "price_per_m2": 68390804.59770115,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 53,
-    "discount_pct": null,
-    "reasons": [
-      "24% below the median (+48)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gadbN3-4",
-    "first_seen": 1795173036.7578313,
-    "last_seen": 1795280013.1141267
   },
   "gaxbYHOv": {
     "token": "gaxbYHOv",
@@ -3632,7 +3585,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796482453.8505673
+    "last_seen": 1796489839.4747105
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -3974,7 +3927,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waOsp1nb",
     "first_seen": 1796121828.400177,
-    "last_seen": 1796482453.8505673
+    "last_seen": 1796489839.4747105
   },
   "waNslRU1": {
     "token": "waNslRU1",
@@ -4283,7 +4236,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796482453.8505673
+    "last_seen": 1796489839.4747105
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -4495,6 +4448,29 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796482453.8505673
+    "last_seen": 1796489839.4747105
+  },
+  "waUcC6i0": {
+    "token": "waUcC6i0",
+    "title": "آپارتمان۷۶متری/دوخواب/۲۴متری",
+    "price": 5700000000,
+    "district": "شهرری",
+    "area": 76,
+    "price_per_m2": 75000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 39,
+    "discount_pct": null,
+    "reasons": [
+      "17% below the median (+34)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/waUcC6i0",
+    "first_seen": 1796489839.4747105,
+    "last_seen": 1796489839.4747105
   }
 }
