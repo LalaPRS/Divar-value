@@ -45,7 +45,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796576183.222895
+    "last_seen": 1796590614.190732
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -3801,7 +3801,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796590614.190732
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3866,7 +3866,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796590614.190732
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -4011,7 +4011,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796590614.190732
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -4059,7 +4059,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796590614.190732
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -4083,7 +4083,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796590614.190732
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -4107,6 +4107,31 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796590614.190732
+  },
+  "waVgo2kS": {
+    "token": "waVgo2kS",
+    "title": "آپارتمان ۶۵ متری",
+    "price": 5000000000,
+    "district": "باغ خزانه",
+    "area": 65,
+    "price_per_m2": 76923076.92307693,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 50,
+    "discount_pct": null,
+    "reasons": [
+      "15% below the median (+30)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waVgo2kS",
+    "first_seen": 1796590614.190732,
+    "last_seen": 1796590614.190732
   }
 }
