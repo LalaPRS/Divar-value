@@ -2838,7 +2838,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -3825,7 +3825,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3890,7 +3890,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -4035,7 +4035,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -4061,7 +4061,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waUcC6i0",
     "first_seen": 1796489839.4747105,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   },
   "waTAcqwC": {
     "token": "waTAcqwC",
@@ -4084,7 +4084,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -4095,12 +4095,12 @@
     "price_per_m2": 77586206.89655173,
     "floor": 6,
     "total_floors": null,
-    "deal_score": 58,
+    "deal_score": 48,
     "discount_pct": null,
     "reasons": [
       "14% below the median (+28)",
       "3+ photos (+15)",
-      "published in the last 24 h (+15)"
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": true,
     "storage": true,
@@ -4108,7 +4108,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -4132,6 +4132,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796562362.7385952
+    "last_seen": 1796569062.656564
   }
 }
