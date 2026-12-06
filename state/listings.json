@@ -91,7 +91,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -182,7 +182,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -198,7 +198,7 @@
     "reasons": [
       "56% below the median (+60)",
       "3+ photos (+15)",
-      "only re-bumped: first published 28 days ago (+0)",
+      "only re-bumped: first published 29 days ago (+0)",
       "looks like a notice, parking, storage or co-op housing transfer, not a normal sale (-40)"
     ],
     "parking": true,
@@ -207,7 +207,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   },
   "ga5LHUop": {
     "token": "ga5LHUop",
@@ -936,29 +936,6 @@
     "first_seen": 1795310121.550465,
     "last_seen": 1795511714.0491912
   },
-  "waAYj7F7": {
-    "token": "waAYj7F7",
-    "title": "۶۰ متر دو خواب دیزاین شده سندتک برگ",
-    "price": 5000000000,
-    "district": "استاد معین",
-    "area": 60,
-    "price_per_m2": 83333333.33333333,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 33,
-    "discount_pct": null,
-    "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waAYj7F7",
-    "first_seen": 1795310121.550465,
-    "last_seen": 1795316217.4284408
-  },
   "gapLLIhX": {
     "token": "gapLLIhX",
     "title": "۶۰متر سنددار فول امکانات سالن پرده خور",
@@ -1004,30 +981,6 @@
     "url": "https://divar.ir/v/waBY_bTg",
     "first_seen": 1795316217.4284408,
     "last_seen": 1795467509.8021832
-  },
-  "waBIFLwi": {
-    "token": "waBIFLwi",
-    "title": "۶۰ متر سندتکبرگ/وقتی هنروسلیقه‌دست‌در‌دست هم میدن",
-    "price": 4950000000,
-    "district": "چیتگر جنوبی",
-    "area": 60,
-    "price_per_m2": 82500000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 40,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waBIFLwi",
-    "first_seen": 1795316217.4284408,
-    "last_seen": 1795316217.4284408
   },
   "waCo4_f4": {
     "token": "waCo4_f4",
@@ -3515,7 +3468,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   },
   "waN4TXqU": {
     "token": "waN4TXqU",
@@ -4166,7 +4119,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -4378,7 +4331,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -4401,7 +4354,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waUcC6i0",
     "first_seen": 1796489839.4747105,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   },
   "waTAcqwC": {
     "token": "waTAcqwC",
@@ -4424,6 +4377,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796520006.229337
+    "last_seen": 1796525882.6609821
   }
 }
