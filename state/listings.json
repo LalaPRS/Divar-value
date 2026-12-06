@@ -32,12 +32,12 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 43,
+    "deal_score": 48,
     "discount_pct": null,
     "reasons": [
-      "19% below the median (+38)",
+      "14% below the median (+28)",
       "3+ photos (+15)",
-      "no parking (-10)"
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": false,
     "storage": true,
@@ -45,7 +45,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796134418.2714584
+    "last_seen": 1796576183.222895
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -875,30 +875,6 @@
     "url": "https://divar.ir/v/waBgkkDB",
     "first_seen": 1795366420.2031076,
     "last_seen": 1795411593.1556492
-  },
-  "waC4L2fH": {
-    "token": "waC4L2fH",
-    "title": "فروش آپارتمان ۵۵ با ۴۰حیاط اختصاصی سندتکبرگ تهران",
-    "price": 5730000000,
-    "district": "تهرانسر شمالی",
-    "area": 55,
-    "price_per_m2": 104181818.18181819,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 30,
-    "discount_pct": null,
-    "reasons": [
-      "11% above the median (+0)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waC4L2fH",
-    "first_seen": 1795366420.2031076,
-    "last_seen": 1795366420.2031076
   },
   "waCQ7QwF": {
     "token": "waCQ7QwF",
@@ -2838,7 +2814,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796576183.222895
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -3806,16 +3782,16 @@
   "waRQE__z": {
     "token": "waRQE__z",
     "title": "۷۴ متری مرتضی گرد ولی عصر ۱۵",
-    "price": 4600000000,
+    "price": 4500000000,
     "district": "نعمت‌آباد",
     "area": 74,
-    "price_per_m2": 62162162.16216216,
+    "price_per_m2": 60810810.81081081,
     "floor": null,
     "total_floors": null,
     "deal_score": 65,
     "discount_pct": null,
     "reasons": [
-      "31% below the median (+60)",
+      "32% below the median (+60)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -3825,7 +3801,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796576183.222895
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3890,7 +3866,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796576183.222895
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -4035,7 +4011,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796576183.222895
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -4084,7 +4060,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796576183.222895
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -4095,12 +4071,12 @@
     "price_per_m2": 77586206.89655173,
     "floor": 6,
     "total_floors": null,
-    "deal_score": 48,
+    "deal_score": 58,
     "discount_pct": null,
     "reasons": [
       "14% below the median (+28)",
       "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "published in the last 24 h (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -4108,7 +4084,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796576183.222895
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -4132,6 +4108,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796576183.222895
   }
 }
