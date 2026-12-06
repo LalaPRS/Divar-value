@@ -298,29 +298,6 @@
     "first_seen": 1795094659.1540759,
     "last_seen": 1796397480.2714102
   },
-  "ga_bQEia": {
-    "token": "ga_bQEia",
-    "title": "آپارتمان 62 متری دو خواب مجتمع گلستان",
-    "price": 4700000000,
-    "district": "علایین",
-    "area": 62,
-    "price_per_m2": 75806451.61290322,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 47,
-    "discount_pct": null,
-    "reasons": [
-      "16% below the median (+32)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga_bQEia",
-    "first_seen": 1795100555.200361,
-    "last_seen": 1795352394.457751
-  },
   "ga7jhhJn": {
     "token": "ga7jhhJn",
     "title": "60متر/دو خواب/سنددار",
@@ -2861,7 +2838,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -3848,7 +3825,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3913,7 +3890,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -4058,7 +4035,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -4076,7 +4053,7 @@
       "3+ photos (+15)",
       "published in the last 24 h (+15)",
       "no parking (-10)",
-      "no elevator on floor 5 (-5)"
+      "no elevator on floor 4 (-5)"
     ],
     "parking": false,
     "storage": false,
@@ -4084,7 +4061,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waUcC6i0",
     "first_seen": 1796489839.4747105,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   },
   "waTAcqwC": {
     "token": "waTAcqwC",
@@ -4107,7 +4084,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -4131,7 +4108,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -4155,6 +4132,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796554743.2693596
+    "last_seen": 1796562362.7385952
   }
 }
