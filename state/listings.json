@@ -45,7 +45,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -1001,30 +1001,6 @@
     "url": "https://divar.ir/v/gawD05zH",
     "first_seen": 1795366420.2031076,
     "last_seen": 1795419737.9669242
-  },
-  "gawHycoK": {
-    "token": "gawHycoK",
-    "title": "۵۵ متر/بازسازی شده/سند تک برگ/فروشنده واقعی",
-    "price": 4500000000,
-    "district": "یافت آباد شمالی",
-    "area": 55,
-    "price_per_m2": 81818181.81818181,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 38,
-    "discount_pct": null,
-    "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gawHycoK",
-    "first_seen": 1795380723.5127912,
-    "last_seen": 1795387932.452667
   },
   "ga6DbXWC": {
     "token": "ga6DbXWC",
@@ -3801,7 +3777,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3866,7 +3842,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -4011,7 +3987,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -4059,7 +4035,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -4083,7 +4059,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -4107,7 +4083,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -4132,6 +4108,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVgo2kS",
     "first_seen": 1796590614.190732,
-    "last_seen": 1796590614.190732
+    "last_seen": 1796597701.4045103
   }
 }
