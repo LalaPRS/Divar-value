@@ -45,7 +45,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -135,7 +135,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaprI9fz",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796397480.2714102
+    "last_seen": 1796621121.238055
   },
   "ga6ncAes": {
     "token": "ga6ncAes",
@@ -2764,7 +2764,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waK082Gj",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1795978786.1213472
+    "last_seen": 1796621121.238055
   },
   "waCMRv4F": {
     "token": "waCMRv4F",
@@ -3570,36 +3570,44 @@
     "price_per_m2": null,
     "floor": null,
     "total_floors": null,
-    "deal_score": null,
+    "deal_score": 57,
     "discount_pct": null,
-    "reasons": [],
+    "reasons": [
+      "26% below the median (+52)",
+      "3+ photos (+15)",
+      "no parking (-10)"
+    ],
     "parking": false,
     "storage": false,
     "elevator": true,
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waQ4T5sx",
     "first_seen": 1796279312.8699098,
-    "last_seen": 1796397480.2714102
+    "last_seen": 1796621121.238055
   },
   "waPUzJG1": {
     "token": "waPUzJG1",
-    "title": "بدون عنوان",
+    "title": "واحد نو ساز ۷۰ متری دو خواب",
     "price": 6000000000,
-    "district": null,
+    "district": "شهرک ابوذر",
     "area": 70,
     "price_per_m2": 85714285.71428572,
     "floor": null,
     "total_floors": null,
-    "deal_score": null,
+    "deal_score": 57,
     "discount_pct": null,
-    "reasons": [],
+    "reasons": [
+      "26% below the median (+52)",
+      "3+ photos (+15)",
+      "no parking (-10)"
+    ],
     "parking": false,
     "storage": false,
     "elevator": true,
     "single_sheet_deed": null,
-    "url": null,
+    "url": "https://divar.ir/v/waPUzJG1",
     "first_seen": 1796279312.8699098,
-    "last_seen": 1796397480.2714102
+    "last_seen": 1796621121.238055
   },
   "waQYGssr": {
     "token": "waQYGssr",
@@ -3630,16 +3638,19 @@
     "price_per_m2": 120000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": null,
+    "deal_score": 15,
     "discount_pct": null,
-    "reasons": [],
+    "reasons": [
+      "4% above the median (+0)",
+      "3+ photos (+15)"
+    ],
     "parking": true,
     "storage": true,
     "elevator": false,
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waQEic_g",
     "first_seen": 1796279312.8699098,
-    "last_seen": 1796397480.2714102
+    "last_seen": 1796621121.238055
   },
   "ga7DgAvm": {
     "token": "ga7DgAvm",
@@ -3706,7 +3717,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3771,7 +3782,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -3916,7 +3927,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -3964,7 +3975,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3988,7 +3999,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -4012,7 +4023,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -4037,6 +4048,126 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVgo2kS",
     "first_seen": 1796590614.190732,
-    "last_seen": 1796612886.003909
+    "last_seen": 1796621121.238055
+  },
+  "waVIEupw": {
+    "token": "waVIEupw",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 65,
+    "price_per_m2": 92307692.3076923,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": false,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1796621121.238055,
+    "last_seen": 1796621121.238055
+  },
+  "waVEB-s1": {
+    "token": "waVEB-s1",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 56,
+    "price_per_m2": 107142857.14285715,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1796621121.238055,
+    "last_seen": 1796621121.238055
+  },
+  "waTQyXNF": {
+    "token": "waTQyXNF",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 65,
+    "price_per_m2": 92307692.3076923,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": false,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1796621121.238055,
+    "last_seen": 1796621121.238055
+  },
+  "waVUZnHJ": {
+    "token": "waVUZnHJ",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 52,
+    "price_per_m2": 115384615.38461539,
+    "floor": 4,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": false,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1796621121.238055,
+    "last_seen": 1796621121.238055
+  },
+  "waVoyUrc": {
+    "token": "waVoyUrc",
+    "title": "۵۵متر.طبقه‌۳واقعی.پارکینگ‌سندی",
+    "price": 6000000000,
+    "district": "شهرک ولیعصر جنوبی",
+    "area": 55,
+    "price_per_m2": 109090909.0909091,
+    "floor": 2,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": true,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waVoyUrc",
+    "first_seen": 1796621121.238055,
+    "last_seen": 1796621121.238055
+  },
+  "waUcxU3K": {
+    "token": "waUcxU3K",
+    "title": "50 متر بالای طیب خوش نقشه دو خواب",
+    "price": 6000000000,
+    "district": "طیب",
+    "area": 50,
+    "price_per_m2": 120000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": false,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/waUcxU3K",
+    "first_seen": 1796621121.238055,
+    "last_seen": 1796621121.238055
   }
 }
