@@ -45,7 +45,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -415,29 +415,6 @@
     "url": "https://divar.ir/v/waAYjx0H",
     "first_seen": 1795180781.8098028,
     "last_seen": 1795426253.203367
-  },
-  "waAwyse5": {
-    "token": "waAwyse5",
-    "title": "۶۵ متر تک خواب زندگی مدرن",
-    "price": 5850000000,
-    "district": "هاشم‌آباد (شهرری)",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waAwyse5",
-    "first_seen": 1795186852.0361936,
-    "last_seen": 1795402943.8223321
   },
   "waAMI9jq": {
     "token": "waAMI9jq",
@@ -3729,7 +3706,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3794,7 +3771,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -3939,7 +3916,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -3987,7 +3964,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -4011,7 +3988,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -4035,7 +4012,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -4060,6 +4037,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVgo2kS",
     "first_seen": 1796590614.190732,
-    "last_seen": 1796606602.7212572
+    "last_seen": 1796612886.003909
   }
 }
