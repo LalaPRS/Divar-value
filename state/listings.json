@@ -44,7 +44,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -349,29 +349,6 @@
     "first_seen": 1795208233.3575072,
     "last_seen": 1796307672.5786047
   },
-  "waB0G9sk": {
-    "token": "waB0G9sk",
-    "title": "واحد ۶۰ متری",
-    "price": 4800000000,
-    "district": "زهتابی",
-    "area": 60,
-    "price_per_m2": 80000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 37,
-    "discount_pct": null,
-    "reasons": [
-      "11% below the median (+22)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waB0G9sk",
-    "first_seen": 1795258415.8517034,
-    "last_seen": 1795467509.8021832
-  },
   "waB44OZ9": {
     "token": "waB44OZ9",
     "title": "76 متری/ اتابک/ شهرک فرهنگیان",
@@ -532,29 +509,6 @@
     "url": "https://divar.ir/v/gapLLIhX",
     "first_seen": 1795310121.550465,
     "last_seen": 1795497309.669636
-  },
-  "waBY_bTg": {
-    "token": "waBY_bTg",
-    "title": "آپارتمان۶۲متری گلستان",
-    "price": 4950000000,
-    "district": "علایین",
-    "area": 62,
-    "price_per_m2": 79838709.67741935,
-    "floor": 8,
-    "total_floors": null,
-    "deal_score": 37,
-    "discount_pct": null,
-    "reasons": [
-      "11% below the median (+22)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waBY_bTg",
-    "first_seen": 1795316217.4284408,
-    "last_seen": 1795467509.8021832
   },
   "gajXCRTQ": {
     "token": "gajXCRTQ",
@@ -3237,16 +3191,16 @@
   "waRQE__z": {
     "token": "waRQE__z",
     "title": "۷۴ متری مرتضی گرد ولی عصر ۱۵",
-    "price": 4500000000,
+    "price": 4600000000,
     "district": "نعمت‌آباد",
     "area": 74,
-    "price_per_m2": 60810810.81081081,
+    "price_per_m2": 62162162.16216216,
     "floor": null,
     "total_floors": null,
     "deal_score": 65,
     "discount_pct": null,
     "reasons": [
-      "32% below the median (+60)",
+      "31% below the median (+60)",
       "3+ photos (+15)",
       "no parking (-10)"
     ],
@@ -3256,7 +3210,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3466,7 +3420,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -3513,7 +3467,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3536,7 +3490,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -3559,7 +3513,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3728,7 +3682,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -3821,6 +3775,6 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waWcu8U8",
     "first_seen": 1796663471.4070833,
-    "last_seen": 1796663471.4070833
+    "last_seen": 1796677562.460896
   }
 }
