@@ -32,12 +32,11 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 48,
+    "deal_score": 43,
     "discount_pct": null,
     "reasons": [
       "14% below the median (+28)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": true,
@@ -45,7 +44,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796629474.3799322
+    "last_seen": 1796656560.6720498
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -416,52 +415,6 @@
     "url": "https://divar.ir/v/waB44OZ9",
     "first_seen": 1795266113.1864276,
     "last_seen": 1795505171.245691
-  },
-  "waBkIBHH": {
-    "token": "waBkIBHH",
-    "title": "۶۶ متر پردیسان سند تک برگ",
-    "price": 5940000000,
-    "district": "یاخجی آباد",
-    "area": 66,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 33,
-    "discount_pct": null,
-    "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waBkIBHH",
-    "first_seen": 1795273018.84032,
-    "last_seen": 1795446768.1289985
-  },
-  "waBsYkyn": {
-    "token": "waBsYkyn",
-    "title": "۶۶ متر تختی ۴ باغ",
-    "price": 5940000000,
-    "district": "تقی آباد",
-    "area": 66,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 33,
-    "discount_pct": null,
-    "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waBsYkyn",
-    "first_seen": 1795280013.1141267,
-    "last_seen": 1795446768.1289985
   },
   "gatfIryc": {
     "token": "gatfIryc",
@@ -843,52 +796,6 @@
     "first_seen": 1795380723.5127912,
     "last_seen": 1795561450.3793628
   },
-  "waCAvMIH": {
-    "token": "waCAvMIH",
-    "title": "۶۴متر*تکخواب*خوش نقشه*مهندسی ساز*وام دار",
-    "price": 5900000000,
-    "district": "استاد معین",
-    "area": 64,
-    "price_per_m2": 92187500.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 29,
-    "discount_pct": null,
-    "reasons": [
-      "7% below the median (+14)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waCAvMIH",
-    "first_seen": 1795402943.8223321,
-    "last_seen": 1795446768.1289985
-  },
-  "waB4UIDv": {
-    "token": "waB4UIDv",
-    "title": "63متر/دوخواب/شاهکار",
-    "price": 5800000000,
-    "district": "باشگاه نفت",
-    "area": 63,
-    "price_per_m2": 92063492.06349206,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 29,
-    "discount_pct": null,
-    "reasons": [
-      "7% below the median (+14)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waB4UIDv",
-    "first_seen": 1795402943.8223321,
-    "last_seen": 1795446768.1289985
-  },
   "waCAbBRH": {
     "token": "waCAbBRH",
     "title": "59 متری/غرق در نور/دلباز/بدون خرج",
@@ -1027,53 +934,6 @@
     "url": "https://divar.ir/v/ga4b28tM",
     "first_seen": 1795446768.1289985,
     "last_seen": 1795505171.245691
-  },
-  "waDYUp3h": {
-    "token": "waDYUp3h",
-    "title": "آپارتمان حدود 60 متری شهرری",
-    "price": 5800000000,
-    "district": "دیلمان",
-    "area": 60,
-    "price_per_m2": 96666666.66666667,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 26,
-    "discount_pct": null,
-    "reasons": [
-      "3% below the median (+6)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waDYUp3h",
-    "first_seen": 1795446768.1289985,
-    "last_seen": 1795446768.1289985
-  },
-  "ga0_hxaG": {
-    "token": "ga0_hxaG",
-    "title": "65متر دوخواب خوش نقشه ولیعصر مختاری",
-    "price": 5800000000,
-    "district": "انبار نفت",
-    "area": 65,
-    "price_per_m2": 89230769.23076923,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 25,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga0_hxaG",
-    "first_seen": 1795446768.1289985,
-    "last_seen": 1795446768.1289985
   },
   "waEszc8G": {
     "token": "waEszc8G",
@@ -3488,7 +3348,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796650179.7695775
+    "last_seen": 1796656560.6720498
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3698,7 +3558,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796650179.7695775
+    "last_seen": 1796656560.6720498
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -3745,7 +3605,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796650179.7695775
+    "last_seen": 1796656560.6720498
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3768,7 +3628,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796650179.7695775
+    "last_seen": 1796656560.6720498
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -3791,7 +3651,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796650179.7695775
+    "last_seen": 1796656560.6720498
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3960,7 +3820,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1796650179.7695775
+    "last_seen": 1796656560.6720498
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -4005,5 +3865,29 @@
     "url": "https://divar.ir/v/waWUVAK6",
     "first_seen": 1796629474.3799322,
     "last_seen": 1796629474.3799322
+  },
+  "waWwMvy1": {
+    "token": "waWwMvy1",
+    "title": "فروش آپارتمان 65.70.85متری نوساز",
+    "price": 6000000000,
+    "district": "یافت آباد جنوبی",
+    "area": 85,
+    "price_per_m2": 70588235.29411764,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 49,
+    "discount_pct": null,
+    "reasons": [
+      "22% below the median (+44)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waWwMvy1",
+    "first_seen": 1796656560.6720498,
+    "last_seen": 1796656560.6720498
   }
 }
