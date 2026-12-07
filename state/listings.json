@@ -45,7 +45,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -79,11 +79,12 @@
     "price_per_m2": 78000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 41,
+    "deal_score": 46,
     "discount_pct": null,
     "reasons": [
       "13% below the median (+26)",
-      "3+ photos (+15)"
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": false,
     "storage": true,
@@ -91,7 +92,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796629474.3799322
   },
   "ga77BuXH": {
     "token": "ga77BuXH",
@@ -135,7 +136,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaprI9fz",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "ga6ncAes": {
     "token": "ga6ncAes",
@@ -346,53 +347,6 @@
     "first_seen": 1795137199.2863688,
     "last_seen": 1796397480.2714102
   },
-  "gaxbYHOv": {
-    "token": "gaxbYHOv",
-    "title": "۶۳ متر سند تکبرگ",
-    "price": 6000000000,
-    "district": "یافت آباد شمالی",
-    "area": 63,
-    "price_per_m2": 95238095.23809524,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 20,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gaxbYHOv",
-    "first_seen": 1795173036.7578313,
-    "last_seen": 1795419737.9669242
-  },
-  "waAUUOUc": {
-    "token": "waAUUOUc",
-    "title": "خانه ۵۷ متری در شهرک بعثت",
-    "price": 4000000000,
-    "district": "شهرک بعثت",
-    "area": 57,
-    "price_per_m2": 70175438.59649123,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 29,
-    "discount_pct": null,
-    "reasons": [
-      "22% below the median (+44)",
-      "3+ photos (+15)",
-      "below-ground floor (زیرهمکف / زیرزمین) (-20)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waAUUOUc",
-    "first_seen": 1795180781.8098028,
-    "last_seen": 1795411593.1556492
-  },
   "waAYjx0H": {
     "token": "waAYjx0H",
     "title": "۶۸متر دوخواب شیک *فول*دیزاین اروپایی*سندتک برگ",
@@ -415,30 +369,6 @@
     "url": "https://divar.ir/v/waAYjx0H",
     "first_seen": 1795180781.8098028,
     "last_seen": 1795426253.203367
-  },
-  "waAMI9jq": {
-    "token": "waAMI9jq",
-    "title": "۶۶متر دوخواب تک واحدی بسیار تمیز وخوش نقشه",
-    "price": 6000000000,
-    "district": "هفده شهریور",
-    "area": 66,
-    "price_per_m2": 90909090.9090909,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 33,
-    "discount_pct": null,
-    "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waAMI9jq",
-    "first_seen": 1795201555.817424,
-    "last_seen": 1795419737.9669242
   },
   "waA4KFW3": {
     "token": "waA4KFW3",
@@ -829,30 +759,6 @@
     "first_seen": 1795352394.457751,
     "last_seen": 1795591790.5579793
   },
-  "waBgkkDB": {
-    "token": "waBgkkDB",
-    "title": "آپارتمان۶۷متری/فول بازسازی/۲خواب/زیر قیمت",
-    "price": 4850000000,
-    "district": "جی",
-    "area": 67,
-    "price_per_m2": 72388059.70149253,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "20% below the median (+40)",
-      "only re-bumped: first published 2 days ago (+0)",
-      "no elevator on floor 3 (-5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waBgkkDB",
-    "first_seen": 1795366420.2031076,
-    "last_seen": 1795411593.1556492
-  },
   "waCQ7QwF": {
     "token": "waCQ7QwF",
     "title": "۶۵ متر فول امکانات تکمیل",
@@ -885,11 +791,12 @@
     "price_per_m2": 90000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 33,
+    "deal_score": 24,
     "discount_pct": null,
     "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)"
+      "2% below the median (+4)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": true,
     "storage": true,
@@ -897,7 +804,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waC4q1U_",
     "first_seen": 1795366420.2031076,
-    "last_seen": 1795505171.245691
+    "last_seen": 1796629474.3799322
   },
   "gay_MyKs": {
     "token": "gay_MyKs",
@@ -958,26 +865,6 @@
     "url": "https://divar.ir/v/waCosDxj",
     "first_seen": 1795366420.2031076,
     "last_seen": 1796121828.400177
-  },
-  "gawD05zH": {
-    "token": "gawD05zH",
-    "title": "بدون عنوان",
-    "price": 6000000000,
-    "district": "استخر",
-    "area": 55,
-    "price_per_m2": 109090909.0909091,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gawD05zH",
-    "first_seen": 1795366420.2031076,
-    "last_seen": 1795419737.9669242
   },
   "ga6DbXWC": {
     "token": "ga6DbXWC",
@@ -2707,11 +2594,13 @@
     "price_per_m2": 77066666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 43,
+    "deal_score": 34,
     "discount_pct": null,
     "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)"
+      "17% below the median (+34)",
+      "3+ photos (+15)",
+      "no parking (-10)",
+      "no elevator on floor 3 (-5)"
     ],
     "parking": false,
     "storage": true,
@@ -2719,7 +2608,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796583576.169828
+    "last_seen": 1796629474.3799322
   },
   "waKA-xCS": {
     "token": "waKA-xCS",
@@ -2764,7 +2653,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waK082Gj",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waCMRv4F": {
     "token": "waCMRv4F",
@@ -3717,7 +3606,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3782,7 +3671,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waSknjEl",
     "first_seen": 1796376008.9659965,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waSkZBEP": {
     "token": "waSkZBEP",
@@ -3938,12 +3827,11 @@
     "price_per_m2": 75000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 49,
+    "deal_score": 38,
     "discount_pct": null,
     "reasons": [
-      "17% below the median (+34)",
+      "19% below the median (+38)",
       "3+ photos (+15)",
-      "published in the last 24 h (+15)",
       "no parking (-10)",
       "no elevator on floor 4 (-5)"
     ],
@@ -3953,7 +3841,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waUcC6i0",
     "first_seen": 1796489839.4747105,
-    "last_seen": 1796569062.656564
+    "last_seen": 1796629474.3799322
   },
   "waTAcqwC": {
     "token": "waTAcqwC",
@@ -3975,7 +3863,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -4023,7 +3911,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -4048,13 +3936,13 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVgo2kS",
     "first_seen": 1796590614.190732,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waVIEupw": {
     "token": "waVIEupw",
-    "title": "بدون عنوان",
+    "title": "۶۵ متری فروشی",
     "price": 6000000000,
-    "district": null,
+    "district": "نعمت‌آباد",
     "area": 65,
     "price_per_m2": 92307692.3076923,
     "floor": null,
@@ -4066,15 +3954,15 @@
     "storage": false,
     "elevator": true,
     "single_sheet_deed": null,
-    "url": null,
+    "url": "https://divar.ir/v/waVIEupw",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waVEB-s1": {
     "token": "waVEB-s1",
-    "title": "بدون عنوان",
+    "title": "۵۶ متری فول امکانات بور بور",
     "price": 6000000000,
-    "district": null,
+    "district": "هرندی",
     "area": 56,
     "price_per_m2": 107142857.14285715,
     "floor": null,
@@ -4086,9 +3974,9 @@
     "storage": true,
     "elevator": true,
     "single_sheet_deed": null,
-    "url": null,
+    "url": "https://divar.ir/v/waVEB-s1",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waTQyXNF": {
     "token": "waTQyXNF",
@@ -4112,9 +4000,9 @@
   },
   "waVUZnHJ": {
     "token": "waVUZnHJ",
-    "title": "بدون عنوان",
+    "title": "فروش آپارتمان فول بازسازی عروسک بدون خرج",
     "price": 6000000000,
-    "district": null,
+    "district": "شهرک صادقیه",
     "area": 52,
     "price_per_m2": 115384615.38461539,
     "floor": 4,
@@ -4126,9 +4014,9 @@
     "storage": false,
     "elevator": false,
     "single_sheet_deed": null,
-    "url": null,
+    "url": "https://divar.ir/v/waVUZnHJ",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waVoyUrc": {
     "token": "waVoyUrc",
@@ -4148,7 +4036,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVoyUrc",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
   },
   "waUcxU3K": {
     "token": "waUcxU3K",
@@ -4168,6 +4056,74 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waUcxU3K",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796629474.3799322
+  },
+  "waWEmP12": {
+    "token": "waWEmP12",
+    "title": "فروش۷۲متری/دو خواب+تاپ لوکیشن*زیرقیمت منطقه",
+    "price": 5700000000,
+    "district": "چیتگر جنوبی",
+    "area": 72,
+    "price_per_m2": 79166666.66666667,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 44,
+    "discount_pct": null,
+    "reasons": [
+      "12% below the median (+24)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/waWEmP12",
+    "first_seen": 1796629474.3799322,
+    "last_seen": 1796629474.3799322
+  },
+  "waWcTw9w": {
+    "token": "waWcTw9w",
+    "title": "۷۰متر تک خواب بازسازی شده شهرک بعثت",
+    "price": 5900000000,
+    "district": "شهرک بعثت",
+    "area": 70,
+    "price_per_m2": 84285714.28571428,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 38,
+    "discount_pct": null,
+    "reasons": [
+      "9% below the median (+18)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waWcTw9w",
+    "first_seen": 1796629474.3799322,
+    "last_seen": 1796629474.3799322
+  },
+  "waWUVAK6": {
+    "token": "waWUVAK6",
+    "title": "اپارتمان ۶۰متر دولتخواه با پارکینگ توضیحات کامل",
+    "price": 6000000000,
+    "district": "دولتخواه جنوبی",
+    "area": 60,
+    "price_per_m2": 100000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": true,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waWUVAK6",
+    "first_seen": 1796629474.3799322,
+    "last_seen": 1796629474.3799322
   }
 }
