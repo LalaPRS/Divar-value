@@ -44,7 +44,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796656560.6720498
+    "last_seen": 1796663471.4070833
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -231,26 +231,6 @@
     "url": "https://divar.ir/v/ga5LHUop",
     "first_seen": 1795008066.812831,
     "last_seen": 1795497309.669636
-  },
-  "gaRK-0Uw": {
-    "token": "gaRK-0Uw",
-    "title": "آماده انتقال در دفترخونه و خوش نقشه",
-    "price": 6000000000,
-    "district": "خانی‌آباد",
-    "area": null,
-    "price_per_m2": null,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gaRK-0Uw",
-    "first_seen": 1795028524.142683,
-    "last_seen": 1795453858.7380319
   },
   "ga0H0jlf": {
     "token": "ga0H0jlf",
@@ -600,31 +580,6 @@
     "first_seen": 1795331770.6561077,
     "last_seen": 1795526645.193585
   },
-  "gaxzvwcB": {
-    "token": "gaxzvwcB",
-    "title": "فروش آپارتمان",
-    "price": 6000000000,
-    "district": "شهرک زینبیه",
-    "area": 65,
-    "price_per_m2": 92307692.3076923,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 16,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)",
-      "no parking (-10)",
-      "no elevator on floor 3 (-5)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gaxzvwcB",
-    "first_seen": 1795337725.5632293,
-    "last_seen": 1795453858.7380319
-  },
   "waCYNOrR": {
     "token": "waCYNOrR",
     "title": "۷۵متر دوخواب/فول بازسازی شده/دسترسی به بازار ومترو",
@@ -796,29 +751,6 @@
     "first_seen": 1795380723.5127912,
     "last_seen": 1795561450.3793628
   },
-  "waCAbBRH": {
-    "token": "waCAbBRH",
-    "title": "59 متری/غرق در نور/دلباز/بدون خرج",
-    "price": 5980000000,
-    "district": "شهرک رضویه",
-    "area": 59,
-    "price_per_m2": 101355932.20338982,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 15,
-    "discount_pct": null,
-    "reasons": [
-      "1% above the median (+0)",
-      "3+ photos (+15)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waCAbBRH",
-    "first_seen": 1795419737.9669242,
-    "last_seen": 1795453858.7380319
-  },
   "waBMNeeR": {
     "token": "waBMNeeR",
     "title": "71متر تمیز خوش نقشه",
@@ -865,30 +797,6 @@
     "url": "https://divar.ir/v/waDM9_Ia",
     "first_seen": 1795426253.203367,
     "last_seen": 1795598345.77508
-  },
-  "ga43gCWF": {
-    "token": "ga43gCWF",
-    "title": "آپارتمان ۵۵متری/۱خوابه/نوساز کلید نخورده",
-    "price": 6000000000,
-    "district": "خاک سفید",
-    "area": 55,
-    "price_per_m2": 109090909.0909091,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 5,
-    "discount_pct": null,
-    "reasons": [
-      "8% above the median (+0)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga43gCWF",
-    "first_seen": 1795426253.203367,
-    "last_seen": 1795453858.7380319
   },
   "waEgw0cU": {
     "token": "waEgw0cU",
@@ -3348,7 +3256,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796656560.6720498
+    "last_seen": 1796663471.4070833
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3558,7 +3466,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796656560.6720498
+    "last_seen": 1796663471.4070833
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -3605,7 +3513,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796656560.6720498
+    "last_seen": 1796663471.4070833
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3628,7 +3536,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796656560.6720498
+    "last_seen": 1796663471.4070833
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -3651,7 +3559,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796656560.6720498
+    "last_seen": 1796663471.4070833
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3820,7 +3728,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1796656560.6720498
+    "last_seen": 1796663471.4070833
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -3889,5 +3797,30 @@
     "url": "https://divar.ir/v/waWwMvy1",
     "first_seen": 1796656560.6720498,
     "last_seen": 1796656560.6720498
+  },
+  "waWcu8U8": {
+    "token": "waWcu8U8",
+    "title": "خونه بسیار شیک و دلباز",
+    "price": 5000000000,
+    "district": "امین آباد",
+    "area": 73,
+    "price_per_m2": 68493150.6849315,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 68,
+    "discount_pct": null,
+    "reasons": [
+      "24% below the median (+48)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": false,
+    "url": "https://divar.ir/v/waWcu8U8",
+    "first_seen": 1796663471.4070833,
+    "last_seen": 1796663471.4070833
   }
 }
