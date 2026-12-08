@@ -44,7 +44,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -208,29 +208,6 @@
     "url": "https://divar.ir/v/gavvSqJE",
     "first_seen": 1795000271.2762477,
     "last_seen": 1796533940.6115046
-  },
-  "ga5LHUop": {
-    "token": "ga5LHUop",
-    "title": "اجاره نشینی بسه وقتشه صاحب خونه بشی",
-    "price": 5000000000,
-    "district": "حکیمیه",
-    "area": null,
-    "price_per_m2": null,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 60,
-    "discount_pct": null,
-    "reasons": [
-      "44% below the median (+60)",
-      "only re-bumped: first published 9 days ago (+0)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga5LHUop",
-    "first_seen": 1795008066.812831,
-    "last_seen": 1795497309.669636
   },
   "ga0H0jlf": {
     "token": "ga0H0jlf",
@@ -441,29 +418,6 @@
     "first_seen": 1795301388.8218424,
     "last_seen": 1795511714.0491912
   },
-  "waBw-4ml": {
-    "token": "waBw-4ml",
-    "title": "62متر دو خواب مجتمع گلستان",
-    "price": 5150000000,
-    "district": "علایین",
-    "area": 62,
-    "price_per_m2": 83064516.12903225,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 33,
-    "discount_pct": null,
-    "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waBw-4ml",
-    "first_seen": 1795310121.550465,
-    "last_seen": 1795497309.669636
-  },
   "waBsLTPb": {
     "token": "waBsLTPb",
     "title": "۶۳متر اکازیون سنددار  وام دار اماده سکونت",
@@ -486,29 +440,6 @@
     "url": "https://divar.ir/v/waBsLTPb",
     "first_seen": 1795310121.550465,
     "last_seen": 1795511714.0491912
-  },
-  "gapLLIhX": {
-    "token": "gapLLIhX",
-    "title": "۶۰متر سنددار فول امکانات سالن پرده خور",
-    "price": 5200000000,
-    "district": "تهرانسر شمالی",
-    "area": 60,
-    "price_per_m2": 86666666.66666667,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 25,
-    "discount_pct": null,
-    "reasons": [
-      "5% below the median (+10)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gapLLIhX",
-    "first_seen": 1795310121.550465,
-    "last_seen": 1795497309.669636
   },
   "gajXCRTQ": {
     "token": "gajXCRTQ",
@@ -643,26 +574,6 @@
     "url": "https://divar.ir/v/gay_MyKs",
     "first_seen": 1795366420.2031076,
     "last_seen": 1795505171.245691
-  },
-  "waCoPvIC": {
-    "token": "waCoPvIC",
-    "title": "53 متر تک خواب",
-    "price": 6000000000,
-    "district": "یافت آباد جنوبی",
-    "area": 53,
-    "price_per_m2": 113207547.16981132,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waCoPvIC",
-    "first_seen": 1795366420.2031076,
-    "last_seen": 1795497309.669636
   },
   "waCosDxj": {
     "token": "waCosDxj",
@@ -968,30 +879,6 @@
     "url": "https://divar.ir/v/waEUPCUH",
     "first_seen": 1795489162.3742642,
     "last_seen": 1795511714.0491912
-  },
-  "waE0ahpT": {
-    "token": "waE0ahpT",
-    "title": "آپارتمان نعمت آباد سند دار",
-    "price": 5400000000,
-    "district": "نعمت‌آباد",
-    "area": 54,
-    "price_per_m2": 100000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 30,
-    "discount_pct": null,
-    "reasons": [
-      "9% above the median (+0)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waE0ahpT",
-    "first_seen": 1795489162.3742642,
-    "last_seen": 1795497309.669636
   },
   "waE4FYcH": {
     "token": "waE4FYcH",
@@ -3211,7 +3098,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3421,7 +3308,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -3468,7 +3355,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3491,7 +3378,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEQLa-",
     "first_seen": 1796541620.1877844,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "waVsR_nl": {
     "token": "waVsR_nl",
@@ -3514,7 +3401,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3683,7 +3570,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -3777,7 +3664,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waWcu8U8",
     "first_seen": 1796663471.4070833,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796706916.6185436
   },
   "waWoY9vC": {
     "token": "waWoY9vC",
