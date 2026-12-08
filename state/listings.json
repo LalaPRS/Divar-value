@@ -44,7 +44,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1796706916.6185436
+    "last_seen": 1796714897.2406
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -326,30 +326,6 @@
     "first_seen": 1795208233.3575072,
     "last_seen": 1796307672.5786047
   },
-  "waB44OZ9": {
-    "token": "waB44OZ9",
-    "title": "76 متری/ اتابک/ شهرک فرهنگیان",
-    "price": 5380000000,
-    "district": "مطهری",
-    "area": 76,
-    "price_per_m2": 70789473.68421052,
-    "floor": 3,
-    "total_floors": null,
-    "deal_score": 47,
-    "discount_pct": null,
-    "reasons": [
-      "21% below the median (+42)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waB44OZ9",
-    "first_seen": 1795266113.1864276,
-    "last_seen": 1795505171.245691
-  },
   "gatfIryc": {
     "token": "gatfIryc",
     "title": "۵۲ متر / فول بازسازی شده / طبقه همکف / تاپ لوکیشن",
@@ -555,26 +531,6 @@
     "first_seen": 1795366420.2031076,
     "last_seen": 1796699173.7504334
   },
-  "gay_MyKs": {
-    "token": "gay_MyKs",
-    "title": "واحد ۵۳متری درتیردوقلو شوش",
-    "price": 6000000000,
-    "district": "شوش",
-    "area": 53,
-    "price_per_m2": 113207547.16981132,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gay_MyKs",
-    "first_seen": 1795366420.2031076,
-    "last_seen": 1795505171.245691
-  },
   "waCosDxj": {
     "token": "waCosDxj",
     "title": "فروش آپارتمان ۵۳متری در شادآباد کوی۱۷شهریور",
@@ -684,49 +640,6 @@
     "first_seen": 1795446768.1289985,
     "last_seen": 1795678123.4136174
   },
-  "ga4b28tM": {
-    "token": "ga4b28tM",
-    "title": "۶۵ متر تک خواب فول سند ۶ دانگ",
-    "price": 5850000000,
-    "district": "عباس‌آباد (شهرری)",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 33,
-    "discount_pct": null,
-    "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga4b28tM",
-    "first_seen": 1795446768.1289985,
-    "last_seen": 1795505171.245691
-  },
-  "waEszc8G": {
-    "token": "waEszc8G",
-    "title": "۶۵متر/بسیار زیبا/خوش‌نقشه/سندتک‌برگ/پارکینگ سندی",
-    "price": 6000000000,
-    "district": "وردآورد",
-    "area": 65,
-    "price_per_m2": 92307692.3076923,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waEszc8G",
-    "first_seen": 1795446768.1289985,
-    "last_seen": 1795505171.245691
-  },
   "waEwxTX2": {
     "token": "waEwxTX2",
     "title": "۶۴ متر / گذر ۱۲ متری / انبار نفت",
@@ -746,26 +659,6 @@
     "url": "https://divar.ir/v/waEwxTX2",
     "first_seen": 1795446768.1289985,
     "last_seen": 1795748653.7507167
-  },
-  "waEQRthw": {
-    "token": "waEQRthw",
-    "title": "62متری / سالن پرده خور / بدون مشابه قیمتی",
-    "price": 6000000000,
-    "district": "انبار نفت",
-    "area": 62,
-    "price_per_m2": 96774193.5483871,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waEQRthw",
-    "first_seen": 1795446768.1289985,
-    "last_seen": 1795505171.245691
   },
   "waEI2DhV": {
     "token": "waEI2DhV",
@@ -902,77 +795,6 @@
     "url": "https://divar.ir/v/waE4FYcH",
     "first_seen": 1795505171.245691,
     "last_seen": 1795583910.3317037
-  },
-  "waEUW2WG": {
-    "token": "waEUW2WG",
-    "title": "۶۴ متر ملکی خوش نقش سند تکبرگ",
-    "price": 5760000000,
-    "district": "ولی آباد",
-    "area": 64,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 48,
-    "discount_pct": null,
-    "reasons": [
-      "9% below the median (+18)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waEUW2WG",
-    "first_seen": 1795505171.245691,
-    "last_seen": 1795505171.245691
-  },
-  "waE84Ny4": {
-    "token": "waE84Ny4",
-    "title": "آپارتمان ۷۰ متری علی آباد باستانی پور",
-    "price": 5900000000,
-    "district": "علی‌آباد",
-    "area": 70,
-    "price_per_m2": 84285714.28571428,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 45,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waE84Ny4",
-    "first_seen": 1795505171.245691,
-    "last_seen": 1795505171.245691
-  },
-  "waE4hD60": {
-    "token": "waE4hD60",
-    "title": "۶۸ متری دوخوابه سالن پرده خور خوش نقشه",
-    "price": 5700000000,
-    "district": "علی‌آباد",
-    "area": 68,
-    "price_per_m2": 83823529.41176471,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)",
-      "published in the last 24 h (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waE4hD60",
-    "first_seen": 1795505171.245691,
-    "last_seen": 1795505171.245691
   },
   "waEIFh7j": {
     "token": "waEIFh7j",
@@ -3098,7 +2920,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796706916.6185436
+    "last_seen": 1796714897.2406
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3308,7 +3130,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waT8d4m8",
     "first_seen": 1796468513.5722332,
-    "last_seen": 1796706916.6185436
+    "last_seen": 1796714897.2406
   },
   "waUcC6i0": {
     "token": "waUcC6i0",
@@ -3355,7 +3177,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796706916.6185436
+    "last_seen": 1796714897.2406
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3401,7 +3223,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796706916.6185436
+    "last_seen": 1796714897.2406
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3570,7 +3392,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1796706916.6185436
+    "last_seen": 1796714897.2406
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -3664,7 +3486,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waWcu8U8",
     "first_seen": 1796663471.4070833,
-    "last_seen": 1796706916.6185436
+    "last_seen": 1796714897.2406
   },
   "waWoY9vC": {
     "token": "waWoY9vC",
@@ -3775,5 +3597,29 @@
     "url": "https://divar.ir/v/waW05nBt",
     "first_seen": 1796699173.7504334,
     "last_seen": 1796699173.7504334
+  },
+  "waXQaLuW": {
+    "token": "waXQaLuW",
+    "title": "آپارتمان ۶۳متری",
+    "price": 4300000000,
+    "district": "علایین",
+    "area": 63,
+    "price_per_m2": 68253968.25396825,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 78,
+    "discount_pct": null,
+    "reasons": [
+      "24% below the median (+48)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": false,
+    "url": "https://divar.ir/v/waXQaLuW",
+    "first_seen": 1796714897.2406,
+    "last_seen": 1796714897.2406
   }
 }
