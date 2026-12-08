@@ -325,28 +325,6 @@
     "first_seen": 1795280013.1141267,
     "last_seen": 1795978786.1213472
   },
-  "waBEPMrf": {
-    "token": "waBEPMrf",
-    "title": "به نام خدا فروش آپارتمان ۵۷ متری در خزانه",
-    "price": 4000000000,
-    "district": "شهرک بعثت",
-    "area": 57,
-    "price_per_m2": 70175438.59649123,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 44,
-    "discount_pct": null,
-    "reasons": [
-      "22% below the median (+44)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waBEPMrf",
-    "first_seen": 1795294152.6390913,
-    "last_seen": 1795518099.9905813
-  },
   "gajXCRTQ": {
     "token": "gajXCRTQ",
     "title": "فروش واحد ۶۷متری",
@@ -1330,7 +1308,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIgwQ2C",
     "first_seen": 1795691051.4827294,
-    "last_seen": 1796721498.1071765
+    "last_seen": 1796728003.9338036
   },
   "waIMwcOV": {
     "token": "waIMwcOV",
@@ -1376,7 +1354,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIoQT-7",
     "first_seen": 1795691051.4827294,
-    "last_seen": 1796721498.1071765
+    "last_seen": 1796728003.9338036
   },
   "waIgA8YV": {
     "token": "waIgA8YV",
@@ -2805,7 +2783,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796721498.1071765
+    "last_seen": 1796728003.9338036
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3061,7 +3039,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796721498.1071765
+    "last_seen": 1796728003.9338036
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3107,7 +3085,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796721498.1071765
+    "last_seen": 1796728003.9338036
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3504,6 +3482,52 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waXQaLuW",
     "first_seen": 1796714897.2406,
-    "last_seen": 1796721498.1071765
+    "last_seen": 1796728003.9338036
+  },
+  "waXs8PSe": {
+    "token": "waXs8PSe",
+    "title": "با۴میلیارد صاحب خونه شوید",
+    "price": 4000000000,
+    "district": "هاشم‌آباد (شهرری)",
+    "area": null,
+    "price_per_m2": null,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 75,
+    "discount_pct": null,
+    "reasons": [
+      "56% below the median (+60)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waXs8PSe",
+    "first_seen": 1796728003.9338036,
+    "last_seen": 1796728003.9338036
+  },
+  "waXQ9ifx": {
+    "token": "waXQ9ifx",
+    "title": "با ۵ میلیارد صاحب خانه شو",
+    "price": 5000000000,
+    "district": "تهرانپارس جنوبی",
+    "area": null,
+    "price_per_m2": null,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 75,
+    "discount_pct": null,
+    "reasons": [
+      "44% below the median (+60)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waXQ9ifx",
+    "first_seen": 1796728003.9338036,
+    "last_seen": 1796728003.9338036
   }
 }
