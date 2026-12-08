@@ -111,7 +111,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaprI9fz",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796629474.3799322
+    "last_seen": 1796771283.1152425
   },
   "ga6ncAes": {
     "token": "ga6ncAes",
@@ -281,7 +281,7 @@
   },
   "waA4KFW3": {
     "token": "waA4KFW3",
-    "title": "آپارتمان.فروشی",
+    "title": "بدون عنوان",
     "price": 6000000000,
     "district": "هرندی",
     "area": 57,
@@ -300,7 +300,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waA4KFW3",
     "first_seen": 1795208233.3575072,
-    "last_seen": 1796307672.5786047
+    "last_seen": 1796771283.1152425
   },
   "gatfIryc": {
     "token": "gatfIryc",
@@ -434,26 +434,6 @@
     "url": "https://divar.ir/v/waCosDxj",
     "first_seen": 1795366420.2031076,
     "last_seen": 1796121828.400177
-  },
-  "ga6DbXWC": {
-    "token": "ga6DbXWC",
-    "title": "۵۰متر با حیاط اختصاصی دلبر/هم سقف هم سرمایه/سنددار",
-    "price": 6000000000,
-    "district": "تهرانسر شمالی",
-    "area": 50,
-    "price_per_m2": 120000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga6DbXWC",
-    "first_seen": 1795380723.5127912,
-    "last_seen": 1795561450.3793628
   },
   "waBMNeeR": {
     "token": "waBMNeeR",
@@ -1773,16 +1753,20 @@
     "price_per_m2": 115384615.38461539,
     "floor": null,
     "total_floors": null,
-    "deal_score": null,
+    "deal_score": 5,
     "discount_pct": null,
-    "reasons": [],
+    "reasons": [
+      "6% above the median (+0)",
+      "3+ photos (+15)",
+      "no parking (-10)"
+    ],
     "parking": false,
     "storage": false,
     "elevator": false,
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waK082Gj",
     "first_seen": 1795884972.7764728,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796771283.1152425
   },
   "waCMRv4F": {
     "token": "waCMRv4F",
@@ -2554,7 +2538,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   },
   "waQciYQW": {
     "token": "waQciYQW",
@@ -2991,7 +2975,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3037,7 +3021,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3086,7 +3070,7 @@
   },
   "waVEB-s1": {
     "token": "waVEB-s1",
-    "title": "۵۶ متری فول امکانات بور بور",
+    "title": "بدون عنوان",
     "price": 6000000000,
     "district": "هرندی",
     "area": 56,
@@ -3102,31 +3086,34 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEB-s1",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796771283.1152425
   },
   "waTQyXNF": {
     "token": "waTQyXNF",
-    "title": "بدون عنوان",
+    "title": "واحد ۶۵متری تک خواب",
     "price": 6000000000,
-    "district": null,
+    "district": "ظهیرآباد",
     "area": 65,
     "price_per_m2": 92307692.3076923,
     "floor": null,
     "total_floors": null,
-    "deal_score": null,
+    "deal_score": 20,
     "discount_pct": null,
-    "reasons": [],
+    "reasons": [
+      "15% below the median (+30)",
+      "no parking (-10)"
+    ],
     "parking": false,
     "storage": false,
     "elevator": false,
     "single_sheet_deed": null,
-    "url": null,
+    "url": "https://divar.ir/v/waTQyXNF",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796621121.238055
+    "last_seen": 1796771283.1152425
   },
   "waVUZnHJ": {
     "token": "waVUZnHJ",
-    "title": "فروش آپارتمان فول بازسازی عروسک بدون خرج",
+    "title": "بدون عنوان",
     "price": 6000000000,
     "district": "شهرک صادقیه",
     "area": 52,
@@ -3142,7 +3129,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVUZnHJ",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796771283.1152425
   },
   "waVoyUrc": {
     "token": "waVoyUrc",
@@ -3162,7 +3149,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVoyUrc",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796771283.1152425
   },
   "waUcxU3K": {
     "token": "waUcxU3K",
@@ -3235,7 +3222,7 @@
   },
   "waWUVAK6": {
     "token": "waWUVAK6",
-    "title": "اپارتمان ۶۰متر دولتخواه با پارکینگ توضیحات کامل",
+    "title": "بدون عنوان",
     "price": 6000000000,
     "district": "دولتخواه جنوبی",
     "area": 60,
@@ -3251,7 +3238,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waWUVAK6",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796771283.1152425
   },
   "waWwMvy1": {
     "token": "waWwMvy1",
@@ -3374,7 +3361,7 @@
   },
   "waWU_3SS": {
     "token": "waWU_3SS",
-    "title": "فروش آپارتمان",
+    "title": "بدون عنوان",
     "price": 6000000000,
     "district": "زهتابی",
     "area": 50,
@@ -3390,11 +3377,11 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waWU_3SS",
     "first_seen": 1796699173.7504334,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796771283.1152425
   },
   "waW05nBt": {
     "token": "waW05nBt",
-    "title": "57متر تاپ لوکیشن/محبوب مجازغربی/3مین تا مترو",
+    "title": "بدون عنوان",
     "price": 6000000000,
     "district": "بریانک",
     "area": 57,
@@ -3410,7 +3397,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waW05nBt",
     "first_seen": 1796699173.7504334,
-    "last_seen": 1796699173.7504334
+    "last_seen": 1796771283.1152425
   },
   "waXQaLuW": {
     "token": "waXQaLuW",
@@ -3434,7 +3421,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waXQaLuW",
     "first_seen": 1796714897.2406,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   },
   "waXs8PSe": {
     "token": "waXs8PSe",
@@ -3480,7 +3467,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waXQ9ifx",
     "first_seen": 1796728003.9338036,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -3503,7 +3490,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -3526,7 +3513,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waXgfslY",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   },
   "waYUkBt1": {
     "token": "waYUkBt1",
@@ -3551,6 +3538,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waYUkBt1",
     "first_seen": 1796757017.5204642,
-    "last_seen": 1796763615.4081042
+    "last_seen": 1796771283.1152425
   }
 }
