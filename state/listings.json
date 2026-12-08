@@ -325,30 +325,6 @@
     "first_seen": 1795280013.1141267,
     "last_seen": 1795978786.1213472
   },
-  "gajXCRTQ": {
-    "token": "gajXCRTQ",
-    "title": "فروش واحد ۶۷متری",
-    "price": 4750000000,
-    "district": "شهرک ابوذر",
-    "area": 67,
-    "price_per_m2": 70895522.3880597,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 47,
-    "discount_pct": null,
-    "reasons": [
-      "21% below the median (+42)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gajXCRTQ",
-    "first_seen": 1795331770.6561077,
-    "last_seen": 1795526645.193585
-  },
   "waCYNOrR": {
     "token": "waCYNOrR",
     "title": "۷۵متر دوخواب/فول بازسازی شده/دسترسی به بازار ومترو",
@@ -2783,7 +2759,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
-    "last_seen": 1796728003.9338036
+    "last_seen": 1796736528.1141727
   },
   "waMoG_BB": {
     "token": "waMoG_BB",
@@ -3039,7 +3015,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796728003.9338036
+    "last_seen": 1796736528.1141727
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3085,7 +3061,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796728003.9338036
+    "last_seen": 1796736528.1141727
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3482,7 +3458,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waXQaLuW",
     "first_seen": 1796714897.2406,
-    "last_seen": 1796728003.9338036
+    "last_seen": 1796736528.1141727
   },
   "waXs8PSe": {
     "token": "waXs8PSe",
@@ -3505,7 +3481,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waXs8PSe",
     "first_seen": 1796728003.9338036,
-    "last_seen": 1796728003.9338036
+    "last_seen": 1796736528.1141727
   },
   "waXQ9ifx": {
     "token": "waXQ9ifx",
@@ -3528,6 +3504,52 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waXQ9ifx",
     "first_seen": 1796728003.9338036,
-    "last_seen": 1796728003.9338036
+    "last_seen": 1796736528.1141727
+  },
+  "waIc5p5U": {
+    "token": "waIc5p5U",
+    "title": "اون پولی که میدی اجاره بیا ایجا خونه دار شو",
+    "price": 5000000000,
+    "district": "تهرانپارس جنوبی",
+    "area": null,
+    "price_per_m2": null,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 60,
+    "discount_pct": null,
+    "reasons": [
+      "44% below the median (+60)",
+      "only re-bumped: first published 12 days ago (+0)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waIc5p5U",
+    "first_seen": 1796736528.1141727,
+    "last_seen": 1796736528.1141727
+  },
+  "waXgfslY": {
+    "token": "waXgfslY",
+    "title": "شهرری گلستان ـ 62 متر دو خواب        (فول امکانات)",
+    "price": 4100000000,
+    "district": "علایین",
+    "area": 62,
+    "price_per_m2": 66129032.258064516,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 59,
+    "discount_pct": null,
+    "reasons": [
+      "27% below the median (+54)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": true,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/waXgfslY",
+    "first_seen": 1796736528.1141727,
+    "last_seen": 1796736528.1141727
   }
 }
