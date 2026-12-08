@@ -881,30 +881,6 @@
     "first_seen": 1795547184.42896,
     "last_seen": 1795850506.979149
   },
-  "ga4fZlCG": {
-    "token": "ga4fZlCG",
-    "title": "۶۶ متر تک خواب خوش نقش سند تکبرگ",
-    "price": 5940000000,
-    "district": "عباس‌آباد (شهرری)",
-    "area": 66,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 40,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga4fZlCG",
-    "first_seen": 1795547184.42896,
-    "last_seen": 1795547184.42896
-  },
   "waFcqELq": {
     "token": "waFcqELq",
     "title": "اپارتمان ۶۰ متری",
@@ -2578,7 +2554,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1796750316.0724523
+    "last_seen": 1796757017.5204642
   },
   "waQciYQW": {
     "token": "waQciYQW",
@@ -3015,7 +2991,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796750316.0724523
+    "last_seen": 1796757017.5204642
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3061,7 +3037,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796750316.0724523
+    "last_seen": 1796757017.5204642
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3458,7 +3434,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waXQaLuW",
     "first_seen": 1796714897.2406,
-    "last_seen": 1796750316.0724523
+    "last_seen": 1796757017.5204642
   },
   "waXs8PSe": {
     "token": "waXs8PSe",
@@ -3504,7 +3480,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waXQ9ifx",
     "first_seen": 1796728003.9338036,
-    "last_seen": 1796750316.0724523
+    "last_seen": 1796757017.5204642
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -3527,7 +3503,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1796750316.0724523
+    "last_seen": 1796757017.5204642
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -3550,6 +3526,31 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waXgfslY",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1796750316.0724523
+    "last_seen": 1796757017.5204642
+  },
+  "waYUkBt1": {
+    "token": "waYUkBt1",
+    "title": "۰کیسون زون ۵ دوخوابه فولفاز۶",
+    "price": 4300000000,
+    "district": "نیلوفر",
+    "area": 72,
+    "price_per_m2": 59722222.222222224,
+    "floor": 2,
+    "total_floors": null,
+    "deal_score": 80,
+    "discount_pct": null,
+    "reasons": [
+      "34% below the median (+60)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waYUkBt1",
+    "first_seen": 1796757017.5204642,
+    "last_seen": 1796757017.5204642
   }
 }
