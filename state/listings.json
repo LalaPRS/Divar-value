@@ -369,29 +369,6 @@
     "first_seen": 1795352394.457751,
     "last_seen": 1795591790.5579793
   },
-  "waCQ7QwF": {
-    "token": "waCQ7QwF",
-    "title": "۶۵ متر فول امکانات تکمیل",
-    "price": 5850000000,
-    "district": "امین آباد",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waCQ7QwF",
-    "first_seen": 1795366420.2031076,
-    "last_seen": 1795583910.3317037
-  },
   "waC4q1U_": {
     "token": "waC4q1U_",
     "title": "۶۴ متر تک خواب با امکانات",
@@ -591,49 +568,6 @@
     "first_seen": 1795474775.8642695,
     "last_seen": 1795619728.2740915
   },
-  "waE4FYcH": {
-    "token": "waE4FYcH",
-    "title": "۶۵ متر فول امکانات موقعیت منطقی",
-    "price": 5850000000,
-    "district": "فیروزآبادی",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waE4FYcH",
-    "first_seen": 1795505171.245691,
-    "last_seen": 1795583910.3317037
-  },
-  "waEIFh7j": {
-    "token": "waEIFh7j",
-    "title": "آپارتمان۵۰متری/تک واحدی/پارکینگ/آسانسور/کاروان",
-    "price": 6000000000,
-    "district": "شهرک رضویه",
-    "area": 50,
-    "price_per_m2": 120000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waEIFh7j",
-    "first_seen": 1795505171.245691,
-    "last_seen": 1795583910.3317037
-  },
   "waF4zI7P": {
     "token": "waF4zI7P",
     "title": "آپارتمان ۹۰متری شهرک دادگستری باغستان شهریار",
@@ -701,26 +635,6 @@
     "first_seen": 1795511714.0491912,
     "last_seen": 1795598345.77508
   },
-  "waFsU9Jc": {
-    "token": "waFsU9Jc",
-    "title": "آپارتمان 62متری",
-    "price": 6000000000,
-    "district": "جوانمرد قصاب",
-    "area": 62,
-    "price_per_m2": 96774193.5483871,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waFsU9Jc",
-    "first_seen": 1795511714.0491912,
-    "last_seen": 1795583910.3317037
-  },
   "waFcG1WI": {
     "token": "waFcG1WI",
     "title": "۶۵متر/خوش نقشه/روبه افتاب/روبه نما/سندتک‌برگ",
@@ -743,31 +657,6 @@
     "url": "https://divar.ir/v/waFcG1WI",
     "first_seen": 1795518099.9905813,
     "last_seen": 1795850506.979149
-  },
-  "gaxD85Gl": {
-    "token": "gaxD85Gl",
-    "title": "خونه بسیار شیک و دلباز",
-    "price": 4760000000,
-    "district": "امین آباد",
-    "area": 73,
-    "price_per_m2": 65205479.45205479,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 61,
-    "discount_pct": null,
-    "reasons": [
-      "28% below the median (+56)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 16 days ago (+0)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/gaxD85Gl",
-    "first_seen": 1795518099.9905813,
-    "last_seen": 1795583910.3317037
   },
   "waFEmAw7": {
     "token": "waFEmAw7",
@@ -854,54 +743,6 @@
     "url": "https://divar.ir/v/waCg_oEo",
     "first_seen": 1795547184.42896,
     "last_seen": 1795598345.77508
-  },
-  "ga4jYd2H": {
-    "token": "ga4jYd2H",
-    "title": "۶۵ متری فول سند تکبرگ",
-    "price": 5850000000,
-    "district": "دولتخواه جنوبی",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 40,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga4jYd2H",
-    "first_seen": 1795583910.3317037,
-    "last_seen": 1795583910.3317037
-  },
-  "gaLXFJ6H": {
-    "token": "gaLXFJ6H",
-    "title": "۶۵ متر با بهار خواب ۱۵ متری",
-    "price": 5950000000,
-    "district": "جوادیه تهرانپارس",
-    "area": 65,
-    "price_per_m2": 91538461.53846154,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 36,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gaLXFJ6H",
-    "first_seen": 1795583910.3317037,
-    "last_seen": 1795583910.3317037
   },
   "waGU5QHC": {
     "token": "waGU5QHC",
