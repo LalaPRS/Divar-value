@@ -347,28 +347,6 @@
     "first_seen": 1795352394.457751,
     "last_seen": 1796335202.0023997
   },
-  "gawfFyWr": {
-    "token": "gawfFyWr",
-    "title": "فروش یک واحد آپارتمان زیر همکف ۵۲ متر",
-    "price": 4000000000,
-    "district": "خرمشهر",
-    "area": 52,
-    "price_per_m2": 76923076.92307693,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 30,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gawfFyWr",
-    "first_seen": 1795352394.457751,
-    "last_seen": 1795591790.5579793
-  },
   "waC4q1U_": {
     "token": "waC4q1U_",
     "title": "۶۴ متر تک خواب با امکانات",
