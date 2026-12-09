@@ -658,29 +658,6 @@
     "first_seen": 1795511714.0491912,
     "last_seen": 1795942673.087175
   },
-  "waFs03uO": {
-    "token": "waFs03uO",
-    "title": "شصت وپنج متر فول رئیس عبدالهی مولوی",
-    "price": 4990000000,
-    "district": "مولوی",
-    "area": 65,
-    "price_per_m2": 76769230.76923077,
-    "floor": 2,
-    "total_floors": null,
-    "deal_score": 45,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waFs03uO",
-    "first_seen": 1795511714.0491912,
-    "last_seen": 1795575767.3252912
-  },
   "waFcE-iG": {
     "token": "waFcE-iG",
     "title": "۶۸متر دو خواب  غرق نور و امکانات دار سندتک برگ",
@@ -703,29 +680,6 @@
     "url": "https://divar.ir/v/waFcE-iG",
     "first_seen": 1795511714.0491912,
     "last_seen": 1795764490.8651433
-  },
-  "ga6fp5vm": {
-    "token": "ga6fp5vm",
-    "title": "66 متری 2 خوابه تک واحدی",
-    "price": 5400000000,
-    "district": "شوش",
-    "area": 66,
-    "price_per_m2": 81818181.81818181,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 33,
-    "discount_pct": null,
-    "reasons": [
-      "14% below the median (+28)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/ga6fp5vm",
-    "first_seen": 1795511714.0491912,
-    "last_seen": 1795575767.3252912
   },
   "ga6LMsFV": {
     "token": "ga6LMsFV",
@@ -2538,7 +2492,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   },
   "waQciYQW": {
     "token": "waQciYQW",
@@ -2975,7 +2929,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1796497243.4174542,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   },
   "waVEQLa-": {
     "token": "waVEQLa-",
@@ -3021,7 +2975,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVsR_nl",
     "first_seen": 1796547553.2328815,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   },
   "waVgo2kS": {
     "token": "waVgo2kS",
@@ -3421,7 +3375,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waXQaLuW",
     "first_seen": 1796714897.2406,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   },
   "waXs8PSe": {
     "token": "waXs8PSe",
@@ -3467,7 +3421,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waXQ9ifx",
     "first_seen": 1796728003.9338036,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -3490,7 +3444,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -3513,7 +3467,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waXgfslY",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   },
   "waYUkBt1": {
     "token": "waYUkBt1",
@@ -3538,6 +3492,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waYUkBt1",
     "first_seen": 1796757017.5204642,
-    "last_seen": 1796779715.3933337
+    "last_seen": 1796786594.4206321
   }
 }
