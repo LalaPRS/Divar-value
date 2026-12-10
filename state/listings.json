@@ -410,30 +410,6 @@
     "first_seen": 1795446768.1289985,
     "last_seen": 1795748653.7507167
   },
-  "waEI2DhV": {
-    "token": "waEI2DhV",
-    "title": "۵۳ متر .مناسب مصرف کننده",
-    "price": 4000000000,
-    "district": "یافت آباد جنوبی",
-    "area": 53,
-    "price_per_m2": 75471698.11320755,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 37,
-    "discount_pct": null,
-    "reasons": [
-      "16% below the median (+32)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waEI2DhV",
-    "first_seen": 1795453858.7380319,
-    "last_seen": 1795684597.3162076
-  },
   "waEsHszw": {
     "token": "waEsHszw",
     "title": "فروش آپارتمان/ ۵۳ متر / خوش نقشه/ 2 کله / غرق نور",
@@ -729,26 +705,6 @@
     "url": "https://divar.ir/v/gaLjpVD3",
     "first_seen": 1795619728.2740915,
     "last_seen": 1795884972.7764728
-  },
-  "ga17iWtU": {
-    "token": "ga17iWtU",
-    "title": "آپارتمان فروشی خوش نقشه",
-    "price": 6000000000,
-    "district": "هفده شهریور",
-    "area": 52,
-    "price_per_m2": 115384615.38461539,
-    "floor": 4,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga17iWtU",
-    "first_seen": 1795619728.2740915,
-    "last_seen": 1795684597.3162076
   },
   "waHE_jOB": {
     "token": "waHE_jOB",
