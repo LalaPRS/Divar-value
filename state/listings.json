@@ -933,30 +933,6 @@
     "first_seen": 1795699688.177598,
     "last_seen": 1795764490.8651433
   },
-  "ga6_LSIP": {
-    "token": "ga6_LSIP",
-    "title": "۶۳ متر  سند اماده  ملکی خاص",
-    "price": 5670000000,
-    "district": "تقی آباد",
-    "area": 63,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 30,
-    "discount_pct": null,
-    "reasons": [
-      "5% below the median (+10)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga6_LSIP",
-    "first_seen": 1795705847.3092303,
-    "last_seen": 1795705847.3092303
-  },
   "ga5bnh3P": {
     "token": "ga5bnh3P",
     "title": "۶۶ متری سند اماده انتقال",
