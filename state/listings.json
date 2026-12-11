@@ -366,26 +366,6 @@
     "first_seen": 1795366420.2031076,
     "last_seen": 1796121828.400177
   },
-  "waEwxTX2": {
-    "token": "waEwxTX2",
-    "title": "۶۴ متر / گذر ۱۲ متری / انبار نفت",
-    "price": 6000000000,
-    "district": "هلال احمر",
-    "area": 64,
-    "price_per_m2": 93750000.0,
-    "floor": 2,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waEwxTX2",
-    "first_seen": 1795446768.1289985,
-    "last_seen": 1795748653.7507167
-  },
   "waEsHszw": {
     "token": "waEsHszw",
     "title": "فروش آپارتمان/ ۵۳ متر / خوش نقشه/ 2 کله / غرق نور",
@@ -774,29 +754,6 @@
     "url": "https://divar.ir/v/waIgwQ2C",
     "first_seen": 1795691051.4827294,
     "last_seen": 1796728003.9338036
-  },
-  "waIMwcOV": {
-    "token": "waIMwcOV",
-    "title": "فرصت خرید آپارتمان..۱متری دو خوابه",
-    "price": 4000000000,
-    "district": "جوادیه تهرانپارس",
-    "area": null,
-    "price_per_m2": null,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 75,
-    "discount_pct": null,
-    "reasons": [
-      "56% below the median (+60)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waIMwcOV",
-    "first_seen": 1795691051.4827294,
-    "last_seen": 1795748653.7507167
   },
   "waIoQT-7": {
     "token": "waIoQT-7",
