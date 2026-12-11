@@ -366,26 +366,6 @@
     "first_seen": 1795366420.2031076,
     "last_seen": 1796121828.400177
   },
-  "waEsHszw": {
-    "token": "waEsHszw",
-    "title": "فروش آپارتمان/ ۵۳ متر / خوش نقشه/ 2 کله / غرق نور",
-    "price": 6000000000,
-    "district": "سلیمانی",
-    "area": 53,
-    "price_per_m2": 113207547.16981132,
-    "floor": 2,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waEsHszw",
-    "first_seen": 1795467509.8021832,
-    "last_seen": 1795764490.8651433
-  },
   "waF4zI7P": {
     "token": "waF4zI7P",
     "title": "آپارتمان ۹۰متری شهرک دادگستری باغستان شهریار",
@@ -409,29 +389,6 @@
     "url": "https://divar.ir/v/waF4zI7P",
     "first_seen": 1795511714.0491912,
     "last_seen": 1795942673.087175
-  },
-  "waFcE-iG": {
-    "token": "waFcE-iG",
-    "title": "۶۸متر دو خواب  غرق نور و امکانات دار سندتک برگ",
-    "price": 5500000000,
-    "district": "استاد معین",
-    "area": 68,
-    "price_per_m2": 80882352.94117647,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 43,
-    "discount_pct": null,
-    "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waFcE-iG",
-    "first_seen": 1795511714.0491912,
-    "last_seen": 1795764490.8651433
   },
   "waFcG1WI": {
     "token": "waFcG1WI",
@@ -842,30 +799,6 @@
     "first_seen": 1795691051.4827294,
     "last_seen": 1795806274.7414677
   },
-  "waIAQZ2d": {
-    "token": "waIAQZ2d",
-    "title": "59متر/هلال احمر",
-    "price": 4400000000,
-    "district": "عباسی",
-    "area": 59,
-    "price_per_m2": 74576271.18644068,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 39,
-    "discount_pct": null,
-    "reasons": [
-      "17% below the median (+34)",
-      "published in the last 24 h (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waIAQZ2d",
-    "first_seen": 1795699688.177598,
-    "last_seen": 1795764490.8651433
-  },
   "ga5bnh3P": {
     "token": "ga5bnh3P",
     "title": "۶۶ متری سند اماده انتقال",
@@ -979,26 +912,6 @@
     "url": "https://divar.ir/v/waIEJevJ",
     "first_seen": 1795726944.0801294,
     "last_seen": 1796051777.0602186
-  },
-  "ga9bNoKT": {
-    "token": "ga9bNoKT",
-    "title": "آپارتما ۵۶ متری",
-    "price": 6000000000,
-    "district": "کوثر",
-    "area": 56,
-    "price_per_m2": 107142857.14285715,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga9bNoKT",
-    "first_seen": 1795764490.8651433,
-    "last_seen": 1795764490.8651433
   },
   "ga5X1UkX": {
     "token": "ga5X1UkX",
