@@ -390,29 +390,6 @@
     "first_seen": 1795511714.0491912,
     "last_seen": 1795942673.087175
   },
-  "waFcG1WI": {
-    "token": "waFcG1WI",
-    "title": "۶۵متر/خوش نقشه/روبه افتاب/روبه نما/سندتک‌برگ",
-    "price": 4650000000,
-    "district": "وردآورد",
-    "area": 65,
-    "price_per_m2": 71538461.53846154,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 57,
-    "discount_pct": null,
-    "reasons": [
-      "21% below the median (+42)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waFcG1WI",
-    "first_seen": 1795518099.9905813,
-    "last_seen": 1795850506.979149
-  },
   "waFEmAw7": {
     "token": "waFEmAw7",
     "title": "فروش ۷۲ متر فوری /سند تک برگ/طبقه ۴ بی آسانسور",
@@ -435,29 +412,6 @@
     "url": "https://divar.ir/v/waFEmAw7",
     "first_seen": 1795547184.42896,
     "last_seen": 1796307672.5786047
-  },
-  "ga4nJTpC": {
-    "token": "ga4nJTpC",
-    "title": "۶۶متر ۲ واحدی سند تکبرگ",
-    "price": 5940000000,
-    "district": "شهرک نظامی",
-    "area": 66,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 23,
-    "discount_pct": null,
-    "reasons": [
-      "4% below the median (+8)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga4nJTpC",
-    "first_seen": 1795547184.42896,
-    "last_seen": 1795850506.979149
   },
   "waGU5QHC": {
     "token": "waGU5QHC",
@@ -643,29 +597,6 @@
     "first_seen": 1795684597.3162076,
     "last_seen": 1795899306.0835414
   },
-  "ga5Xml0F": {
-    "token": "ga5Xml0F",
-    "title": "۶۹ متر تک خواب ملکی خاص خوش نقش",
-    "price": 5850000000,
-    "district": "دولتخواه جنوبی",
-    "area": 69,
-    "price_per_m2": 84782608.69565217,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga5Xml0F",
-    "first_seen": 1795684597.3162076,
-    "last_seen": 1795850506.979149
-  },
   "waIgwQ2C": {
     "token": "waIgwQ2C",
     "title": "یک پیشنهاد ویژه برای مستاجرین عزیز",
@@ -802,26 +733,6 @@
     "first_seen": 1795705847.3092303,
     "last_seen": 1795949896.163982
   },
-  "waIMBbT9": {
-    "token": "waIMBbT9",
-    "title": "۶۴. متر / پارکینگ آسانسور",
-    "price": 6000000000,
-    "district": "یافت آباد جنوبی",
-    "area": 64,
-    "price_per_m2": 93750000.0,
-    "floor": 2,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waIMBbT9",
-    "first_seen": 1795705847.3092303,
-    "last_seen": 1795850506.979149
-  },
   "waI4FS9V": {
     "token": "waI4FS9V",
     "title": "آپارتمان 65متری در شهرک صاحب الزمان",
@@ -893,29 +804,6 @@
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
     "last_seen": 1796106479.7715151
-  },
-  "waJ8EarM": {
-    "token": "waJ8EarM",
-    "title": "59متر/هلال احمر",
-    "price": 4400000000,
-    "district": "عباسی",
-    "area": 59,
-    "price_per_m2": 74576271.18644068,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 39,
-    "discount_pct": null,
-    "reasons": [
-      "17% below the median (+34)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waJ8EarM",
-    "first_seen": 1795777205.832439,
-    "last_seen": 1795850506.979149
   },
   "waFE4S9Z": {
     "token": "waFE4S9Z",
