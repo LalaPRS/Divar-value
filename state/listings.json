@@ -413,30 +413,6 @@
     "first_seen": 1795547184.42896,
     "last_seen": 1796307672.5786047
   },
-  "waGU5QHC": {
-    "token": "waGU5QHC",
-    "title": "۶۵متر/دوخواب/بدون ذره ای خرج/تاپ لوکیشن",
-    "price": 4400000000,
-    "district": "هلال احمر",
-    "area": 65,
-    "price_per_m2": 67692307.6923077,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "25% below the median (+50)",
-      "no parking (-10)",
-      "no elevator on floor 4 (-5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waGU5QHC",
-    "first_seen": 1795598345.77508,
-    "last_seen": 1795871178.830165
-  },
   "waG8bv8S": {
     "token": "waG8bv8S",
     "title": "فروش واحدهای ۷۵به بالا",
