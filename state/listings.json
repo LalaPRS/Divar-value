@@ -255,29 +255,6 @@
     "first_seen": 1795208233.3575072,
     "last_seen": 1796771283.1152425
   },
-  "gatfIryc": {
-    "token": "gatfIryc",
-    "title": "۵۲ متر / فول بازسازی شده / طبقه همکف / تاپ لوکیشن",
-    "price": 6000000000,
-    "district": "بهداشت",
-    "area": 52,
-    "price_per_m2": 115384615.38461539,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 15,
-    "discount_pct": null,
-    "reasons": [
-      "15% above the median (+0)",
-      "3+ photos (+15)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gatfIryc",
-    "first_seen": 1795280013.1141267,
-    "last_seen": 1795978786.1213472
-  },
   "waCYNOrR": {
     "token": "waCYNOrR",
     "title": "۷۵متر دوخواب/فول بازسازی شده/دسترسی به بازار ومترو",
@@ -628,26 +605,6 @@
     "first_seen": 1795884972.7764728,
     "last_seen": 1796771283.1152425
   },
-  "waK0tNTF": {
-    "token": "waK0tNTF",
-    "title": "۶۰ متر  خوش نقشه",
-    "price": 6000000000,
-    "district": "مخصوص",
-    "area": 60,
-    "price_per_m2": 100000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waK0tNTF",
-    "first_seen": 1795884972.7764728,
-    "last_seen": 1795978786.1213472
-  },
   "waL4jhiw": {
     "token": "waL4jhiw",
     "title": "فروش واحد ۶۷متری فوری تمام تکمیل فول امکانات",
@@ -766,26 +723,6 @@
     "first_seen": 1795949896.163982,
     "last_seen": 1796279312.8699098
   },
-  "waLAdEpR": {
-    "token": "waLAdEpR",
-    "title": "فروش آپارتمان ۵۴ متری یک خوابه(شاپور )",
-    "price": 6000000000,
-    "district": "سنگلج (شاپور)",
-    "area": 54,
-    "price_per_m2": 111111111.1111111,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": true,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waLAdEpR",
-    "first_seen": 1795949896.163982,
-    "last_seen": 1795978786.1213472
-  },
   "waLc9DwG": {
     "token": "waLc9DwG",
     "title": "55متر زیرهمکف منیریه",
@@ -805,30 +742,6 @@
     "url": "https://divar.ir/v/waLc9DwG",
     "first_seen": 1795949896.163982,
     "last_seen": 1796089953.6265807
-  },
-  "waLQuBjr": {
-    "token": "waLQuBjr",
-    "title": "۵۹متر فول امکانات+سند تک برگ+ مناسب سرمایگذاری",
-    "price": 5130000000,
-    "district": "تهرانسر شمالی",
-    "area": 59,
-    "price_per_m2": 86949152.54237288,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 40,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waLQuBjr",
-    "first_seen": 1795978786.1213472,
-    "last_seen": 1795978786.1213472
   },
   "waLkCInm": {
     "token": "waLkCInm",
