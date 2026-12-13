@@ -413,51 +413,6 @@
     "first_seen": 1795547184.42896,
     "last_seen": 1796307672.5786047
   },
-  "waG4daot": {
-    "token": "waG4daot",
-    "title": "اپارتمان ۷۰ متری دو خوابه",
-    "price": 5600000000,
-    "district": "شهرک ابوذر",
-    "area": 70,
-    "price_per_m2": 80000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 47,
-    "discount_pct": null,
-    "reasons": [
-      "16% below the median (+32)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waG4daot",
-    "first_seen": 1795613365.4907427,
-    "last_seen": 1795921031.7244809
-  },
-  "waGkaKgU": {
-    "token": "waGkaKgU",
-    "title": "۷۳ متر آپارتمان",
-    "price": 5500000000,
-    "district": "سعیدآباد",
-    "area": 73,
-    "price_per_m2": 75342465.75342466,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 32,
-    "discount_pct": null,
-    "reasons": [
-      "16% below the median (+32)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waGkaKgU",
-    "first_seen": 1795613365.4907427,
-    "last_seen": 1795921031.7244809
-  },
   "waHE_jOB": {
     "token": "waHE_jOB",
     "title": "۶۵متر/دوخواب/شیک /وام دار/نورگیر",
@@ -527,26 +482,6 @@
     "url": "https://divar.ir/v/waIoQT-7",
     "first_seen": 1795691051.4827294,
     "last_seen": 1796728003.9338036
-  },
-  "waIQQE97": {
-    "token": "waIQQE97",
-    "title": "واحد ۵۰ متری",
-    "price": 6000000000,
-    "district": "دستغیب",
-    "area": 50,
-    "price_per_m2": 120000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waIQQE97",
-    "first_seen": 1795691051.4827294,
-    "last_seen": 1795921031.7244809
   },
   "ga5bnh3P": {
     "token": "ga5bnh3P",
@@ -734,26 +669,6 @@
     "url": "https://divar.ir/v/waKcW0a1",
     "first_seen": 1795850506.979149,
     "last_seen": 1796121828.400177
-  },
-  "waK4ndW2": {
-    "token": "waK4ndW2",
-    "title": "۵۲ متر/گذر ۱۲ متر/نور و نقشه بی‌نظیر/زیر قیمت",
-    "price": 6000000000,
-    "district": "سلیمانی",
-    "area": 52,
-    "price_per_m2": 115384615.38461539,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waK4ndW2",
-    "first_seen": 1795850506.979149,
-    "last_seen": 1795921031.7244809
   },
   "waK8rWCy": {
     "token": "waK8rWCy",
