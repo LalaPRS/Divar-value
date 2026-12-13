@@ -531,29 +531,6 @@
     "first_seen": 1795785831.9949696,
     "last_seen": 1796051777.0602186
   },
-  "waJsz08G": {
-    "token": "waJsz08G",
-    "title": "۵۵متر / ۱خواب/نورگیر /فول امکانات",
-    "price": 6000000000,
-    "district": "جوانمردان (اندیشه)",
-    "area": 55,
-    "price_per_m2": 109090909.0909091,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 15,
-    "discount_pct": null,
-    "reasons": [
-      "at the median (+0)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waJsz08G",
-    "first_seen": 1795785831.9949696,
-    "last_seen": 1795957628.66517
-  },
   "waKcW0a1": {
     "token": "waKcW0a1",
     "title": "آپارتمان در نعمت اباد فروش و معاوضه",
@@ -650,26 +627,6 @@
     "url": "https://divar.ir/v/waK082Gj",
     "first_seen": 1795884972.7764728,
     "last_seen": 1796771283.1152425
-  },
-  "waCMRv4F": {
-    "token": "waCMRv4F",
-    "title": "۶۴متری دربهترین بلوک *شهرک سجادیه*",
-    "price": 6000000000,
-    "district": "کیانشهر",
-    "area": 64,
-    "price_per_m2": 93750000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waCMRv4F",
-    "first_seen": 1795884972.7764728,
-    "last_seen": 1795957628.66517
   },
   "waK0tNTF": {
     "token": "waK0tNTF",
