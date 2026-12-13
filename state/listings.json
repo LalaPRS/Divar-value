@@ -113,29 +113,6 @@
     "first_seen": 1794942446.0016532,
     "last_seen": 1796771283.1152425
   },
-  "ga6ncAes": {
-    "token": "ga6ncAes",
-    "title": "۶۴ متر  شبنم سند تک برگ",
-    "price": 5940000000,
-    "district": "علایین",
-    "area": 64,
-    "price_per_m2": 92812500.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 31,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/ga6ncAes",
-    "first_seen": 1794956377.7703764,
-    "last_seen": 1795949896.163982
-  },
   "gaXry1Cf": {
     "token": "gaXry1Cf",
     "title": "112متر،تاپ لوکیشن،فول لاکچری،تهاتر ملک/خودرو",
@@ -458,52 +435,6 @@
     "url": "https://divar.ir/v/waIoQT-7",
     "first_seen": 1795691051.4827294,
     "last_seen": 1796728003.9338036
-  },
-  "ga5bnh3P": {
-    "token": "ga5bnh3P",
-    "title": "۶۶ متری سند اماده انتقال",
-    "price": 5940000000,
-    "district": "شهرک شریفی",
-    "area": 66,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga5bnh3P",
-    "first_seen": 1795705847.3092303,
-    "last_seen": 1795949896.163982
-  },
-  "ga5j9XRQ": {
-    "token": "ga5j9XRQ",
-    "title": "۶۶ متر تک خواب ملکی رویایی",
-    "price": 5940000000,
-    "district": "علایین",
-    "area": 66,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "10% below the median (+20)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga5j9XRQ",
-    "first_seen": 1795705847.3092303,
-    "last_seen": 1795949896.163982
   },
   "waI4FS9V": {
     "token": "waI4FS9V",
