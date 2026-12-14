@@ -742,102 +742,6 @@
     "first_seen": 1796024588.825157,
     "last_seen": 1796547553.2328815
   },
-  "waN4TXqU": {
-    "token": "waN4TXqU",
-    "title": "فروش آپارتمان ۵۹ متری فاز ۱ اندیشه",
-    "price": 4800000000,
-    "district": "مهران",
-    "area": 59,
-    "price_per_m2": 81355932.20338982,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 48,
-    "discount_pct": null,
-    "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waN4TXqU",
-    "first_seen": 1796031439.9496317,
-    "last_seen": 1796031439.9496317
-  },
-  "waNgVvNo": {
-    "token": "waNgVvNo",
-    "title": "آپارتمان ۶۵ متر دو خواب نگین در قلب شهر",
-    "price": 4050000000,
-    "district": "دکتر هوشیار",
-    "area": 65,
-    "price_per_m2": 62307692.307692304,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 90,
-    "discount_pct": null,
-    "reasons": [
-      "34% below the median (+60)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waNgVvNo",
-    "first_seen": 1796037541.6702921,
-    "last_seen": 1796037541.6702921
-  },
-  "waNkV9oj": {
-    "token": "waNkV9oj",
-    "title": "فروش آپارتمان ۵۸ متری فاز ۱ اندیشه",
-    "price": 4200000000,
-    "district": "تهرانسر شرقی",
-    "area": 58,
-    "price_per_m2": 72413793.10344827,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 76,
-    "discount_pct": null,
-    "reasons": [
-      "23% below the median (+46)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waNkV9oj",
-    "first_seen": 1796037541.6702921,
-    "last_seen": 1796037541.6702921
-  },
-  "waNgTGhM": {
-    "token": "waNgTGhM",
-    "title": "۶۸متر/واحدی که بهش میخوره ۹۰متر باشه/سندتکبرگ",
-    "price": 5500000000,
-    "district": "جوانمردان (اندیشه)",
-    "area": 68,
-    "price_per_m2": 80882352.94117647,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 48,
-    "discount_pct": null,
-    "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waNgTGhM",
-    "first_seen": 1796037541.6702921,
-    "last_seen": 1796037541.6702921
-  },
   "gamzfXdz": {
     "token": "gamzfXdz",
     "title": "۵۳متر/خوش نقشه نورگیر/منطقه ۱۰",
@@ -2164,7 +2068,7 @@
     "discount_pct": null,
     "reasons": [
       "44% below the median (+60)",
-      "only re-bumped: first published 17 days ago (+0)"
+      "only re-bumped: first published 18 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -2172,7 +2076,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1797236899.5859532
+    "last_seen": 1797249633.0913234
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -2243,7 +2147,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797236899.5859532
+    "last_seen": 1797249633.0913234
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -2266,7 +2170,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797236899.5859532
+    "last_seen": 1797249633.0913234
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -2289,7 +2193,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wacojpY8",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797236899.5859532
+    "last_seen": 1797249633.0913234
   },
   "waasJyoB": {
     "token": "waasJyoB",
@@ -2311,7 +2215,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waasJyoB",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797236899.5859532
+    "last_seen": 1797249633.0913234
   },
   "waeMWw-F": {
     "token": "waeMWw-F",
@@ -2322,12 +2226,11 @@
     "price_per_m2": 79411764.70588236,
     "floor": null,
     "total_floors": null,
-    "deal_score": 44,
+    "deal_score": 39,
     "discount_pct": null,
     "reasons": [
       "12% below the median (+24)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -2335,7 +2238,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waeMWw-F",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797236899.5859532
+    "last_seen": 1797249633.0913234
   },
   "waZU5z3n": {
     "token": "waZU5z3n",
@@ -2346,12 +2249,11 @@
     "price_per_m2": 74285714.28571428,
     "floor": null,
     "total_floors": null,
-    "deal_score": 39,
+    "deal_score": 49,
     "discount_pct": null,
     "reasons": [
       "17% below the median (+34)",
-      "3+ photos (+15)",
-      "no parking (-10)"
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": false,
@@ -2359,6 +2261,31 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waZU5z3n",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797236899.5859532
+    "last_seen": 1797249633.0913234
+  },
+  "wafQ7C66": {
+    "token": "wafQ7C66",
+    "title": "فروش اپارتمان",
+    "price": 5900000000,
+    "district": "شهرک ابوذر",
+    "area": 85,
+    "price_per_m2": 69411764.70588236,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 66,
+    "discount_pct": null,
+    "reasons": [
+      "23% below the median (+46)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wafQ7C66",
+    "first_seen": 1797249633.0913234,
+    "last_seen": 1797249633.0913234
   }
 }
