@@ -135,7 +135,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1796533940.6115046
+    "last_seen": 1797263999.5984857
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -389,31 +389,6 @@
     "first_seen": 1795691051.4827294,
     "last_seen": 1796728003.9338036
   },
-  "waIEJevJ": {
-    "token": "waIEJevJ",
-    "title": "۶۰متری وکالتی *عروسک*",
-    "price": 6000000000,
-    "district": "کیانشهر",
-    "area": 60,
-    "price_per_m2": 100000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 16,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)",
-      "no parking (-10)",
-      "no elevator on floor 3 (-5)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waIEJevJ",
-    "first_seen": 1795726944.0801294,
-    "last_seen": 1796051777.0602186
-  },
   "ga5X1UkX": {
     "token": "ga5X1UkX",
     "title": "اپارتمان 87متر زیر قیمت منطقه",
@@ -437,29 +412,6 @@
     "url": "https://divar.ir/v/ga5X1UkX",
     "first_seen": 1795770978.7306268,
     "last_seen": 1796106479.7715151
-  },
-  "waFE4S9Z": {
-    "token": "waFE4S9Z",
-    "title": "فروش اپارتمان",
-    "price": 6000000000,
-    "district": "شوش (باغ آذری)",
-    "area": 60,
-    "price_per_m2": 100000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 31,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waFE4S9Z",
-    "first_seen": 1795785831.9949696,
-    "last_seen": 1796051777.0602186
   },
   "waKcW0a1": {
     "token": "waKcW0a1",
@@ -508,31 +460,6 @@
     "url": "https://divar.ir/v/waKsvtdg",
     "first_seen": 1795884972.7764728,
     "last_seen": 1796699173.7504334
-  },
-  "waKA-xCS": {
-    "token": "waKA-xCS",
-    "title": "آپارتمان 62متری",
-    "price": 6000000000,
-    "district": "جوانمرد قصاب",
-    "area": 62,
-    "price_per_m2": 96774193.5483871,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 22,
-    "discount_pct": null,
-    "reasons": [
-      "11% below the median (+22)",
-      "3+ photos (+15)",
-      "no parking (-10)",
-      "no elevator on floor 3 (-5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waKA-xCS",
-    "first_seen": 1795884972.7764728,
-    "last_seen": 1796051777.0602186
   },
   "waK082Gj": {
     "token": "waK082Gj",
@@ -812,30 +739,6 @@
     "url": "https://divar.ir/v/waN4xxbe",
     "first_seen": 1796051777.0602186,
     "last_seen": 1796307672.5786047
-  },
-  "ga4z1zs9": {
-    "token": "ga4z1zs9",
-    "title": "54 متری آسانسوردار خیابان ارج",
-    "price": 5980000000,
-    "district": "شوش",
-    "area": 54,
-    "price_per_m2": 110740740.74074075,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 20,
-    "discount_pct": null,
-    "reasons": [
-      "2% above the median (+0)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/ga4z1zs9",
-    "first_seen": 1796051777.0602186,
-    "last_seen": 1796051777.0602186
   },
   "waNwTp_7": {
     "token": "waNwTp_7",
@@ -2076,7 +1979,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1797256778.6424136
+    "last_seen": 1797263999.5984857
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -2170,7 +2073,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797256778.6424136
+    "last_seen": 1797263999.5984857
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -2193,7 +2096,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wacojpY8",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797256778.6424136
+    "last_seen": 1797263999.5984857
   },
   "waasJyoB": {
     "token": "waasJyoB",
@@ -2215,7 +2118,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waasJyoB",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797256778.6424136
+    "last_seen": 1797263999.5984857
   },
   "waeMWw-F": {
     "token": "waeMWw-F",
@@ -2286,6 +2189,50 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wafQ7C66",
     "first_seen": 1797249633.0913234,
-    "last_seen": 1797256778.6424136
+    "last_seen": 1797263999.5984857
+  },
+  "wac0PKA0": {
+    "token": "wac0PKA0",
+    "title": "۶۴ متری دو خوابه",
+    "price": 5000000000,
+    "district": "علایین",
+    "area": 64,
+    "price_per_m2": 78125000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 26,
+    "discount_pct": null,
+    "reasons": [
+      "13% below the median (+26)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/wac0PKA0",
+    "first_seen": 1797263999.5984857,
+    "last_seen": 1797263999.5984857
+  },
+  "waaEbjK5": {
+    "token": "waaEbjK5",
+    "title": "70 متری گلستان",
+    "price": 5500000000,
+    "district": "علایین",
+    "area": 70,
+    "price_per_m2": 78571428.57142857,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 26,
+    "discount_pct": null,
+    "reasons": [
+      "13% below the median (+26)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/waaEbjK5",
+    "first_seen": 1797263999.5984857,
+    "last_seen": 1797263999.5984857
   }
 }
