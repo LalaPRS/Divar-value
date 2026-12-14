@@ -162,29 +162,6 @@
     "first_seen": 1795000271.2762477,
     "last_seen": 1796533940.6115046
   },
-  "ga0H0jlf": {
-    "token": "ga0H0jlf",
-    "title": "۶۰ متر سند تکبرگ تهران/ فول امکانات سالن پرده خور",
-    "price": 6000000000,
-    "district": "تهرانسر شمالی",
-    "area": 60,
-    "price_per_m2": 100000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 31,
-    "discount_pct": null,
-    "reasons": [
-      "8% below the median (+16)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga0H0jlf",
-    "first_seen": 1795028524.142683,
-    "last_seen": 1796080810.5341916
-  },
   "ga3_jN-E": {
     "token": "ga3_jN-E",
     "title": "۶۷ متر خوش نقشه قولنامه معتبر",
@@ -484,75 +461,6 @@
     "url": "https://divar.ir/v/waK082Gj",
     "first_seen": 1795884972.7764728,
     "last_seen": 1796771283.1152425
-  },
-  "ga6_N3H7": {
-    "token": "ga6_N3H7",
-    "title": "۶۵ متر  فول سند ۶ دانگ",
-    "price": 5850000000,
-    "district": "علایین",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 45,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga6_N3H7",
-    "first_seen": 1795899306.0835414,
-    "last_seen": 1796080810.5341916
-  },
-  "ga6PNXii": {
-    "token": "ga6PNXii",
-    "title": "۶۵ متر تک خواب واحد کم",
-    "price": 5850000000,
-    "district": "شهرک شریفی",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 45,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga6PNXii",
-    "first_seen": 1795899306.0835414,
-    "last_seen": 1796080810.5341916
-  },
-  "ga6reaig": {
-    "token": "ga6reaig",
-    "title": "۶۵ متر طلایی سینا خوش نقش",
-    "price": 5850000000,
-    "district": "دولتخواه جنوبی",
-    "area": 65,
-    "price_per_m2": 90000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 45,
-    "discount_pct": null,
-    "reasons": [
-      "15% below the median (+30)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/ga6reaig",
-    "first_seen": 1795899306.0835414,
-    "last_seen": 1796080810.5341916
   },
   "waMIwiY_": {
     "token": "waMIwiY_",
@@ -1954,7 +1862,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1797283198.2509902
+    "last_seen": 1797291148.613547
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -2048,7 +1956,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797283198.2509902
+    "last_seen": 1797291148.613547
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -2071,7 +1979,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wacojpY8",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797283198.2509902
+    "last_seen": 1797291148.613547
   },
   "waasJyoB": {
     "token": "waasJyoB",
@@ -2093,7 +2001,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waasJyoB",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797283198.2509902
+    "last_seen": 1797291148.613547
   },
   "waeMWw-F": {
     "token": "waeMWw-F",
@@ -2164,7 +2072,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wafQ7C66",
     "first_seen": 1797249633.0913234,
-    "last_seen": 1797283198.2509902
+    "last_seen": 1797291148.613547
   },
   "wac0PKA0": {
     "token": "wac0PKA0",
@@ -2186,7 +2094,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wac0PKA0",
     "first_seen": 1797263999.5984857,
-    "last_seen": 1797283198.2509902
+    "last_seen": 1797291148.613547
   },
   "waaEbjK5": {
     "token": "waaEbjK5",
@@ -2208,6 +2116,6 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waaEbjK5",
     "first_seen": 1797263999.5984857,
-    "last_seen": 1797283198.2509902
+    "last_seen": 1797291148.613547
   }
 }
