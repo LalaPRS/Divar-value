@@ -22,7 +22,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1797363159.139131
+    "last_seen": 1797369649.1053796
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -466,29 +466,6 @@
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
     "last_seen": 1796547553.2328815
-  },
-  "gamzfXdz": {
-    "token": "gamzfXdz",
-    "title": "۵۳متر/خوش نقشه نورگیر/منطقه ۱۰",
-    "price": 4450000000,
-    "district": "سلیمانی",
-    "area": 53,
-    "price_per_m2": 83962264.1509434,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 39,
-    "discount_pct": null,
-    "reasons": [
-      "12% below the median (+24)",
-      "3+ photos (+15)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gamzfXdz",
-    "first_seen": 1796045328.5459085,
-    "last_seen": 1796155600.79902
   },
   "waN4xxbe": {
     "token": "waN4xxbe",
@@ -1284,7 +1261,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797363159.139131
+    "last_seen": 1797369649.1053796
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1651,7 +1628,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797363159.139131
+    "last_seen": 1797369649.1053796
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1674,7 +1651,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797363159.139131
+    "last_seen": 1797369649.1053796
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -1697,7 +1674,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wacojpY8",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797363159.139131
+    "last_seen": 1797369649.1053796
   },
   "waasJyoB": {
     "token": "waasJyoB",
@@ -1789,7 +1766,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wafQ7C66",
     "first_seen": 1797249633.0913234,
-    "last_seen": 1797363159.139131
+    "last_seen": 1797369649.1053796
   },
   "wac0PKA0": {
     "token": "wac0PKA0",
@@ -1858,6 +1835,29 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797363159.139131
+    "last_seen": 1797369649.1053796
+  },
+  "wahkGOQI": {
+    "token": "wahkGOQI",
+    "title": "65 متری پکیج کولر گازی",
+    "price": 4875000000,
+    "district": "شهرک ابوذر",
+    "area": 65,
+    "price_per_m2": 75000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 39,
+    "discount_pct": null,
+    "reasons": [
+      "17% below the median (+34)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wahkGOQI",
+    "first_seen": 1797369649.1053796,
+    "last_seen": 1797369649.1053796
   }
 }
