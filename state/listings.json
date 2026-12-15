@@ -366,30 +366,6 @@
     "first_seen": 1795691051.4827294,
     "last_seen": 1796728003.9338036
   },
-  "ga5X1UkX": {
-    "token": "ga5X1UkX",
-    "title": "اپارتمان 87متر زیر قیمت منطقه",
-    "price": 5950000000,
-    "district": "شهرک ابوذر",
-    "area": 87,
-    "price_per_m2": 68390804.59770115,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 61,
-    "discount_pct": null,
-    "reasons": [
-      "28% below the median (+56)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga5X1UkX",
-    "first_seen": 1795770978.7306268,
-    "last_seen": 1796106479.7715151
-  },
   "waKcW0a1": {
     "token": "waKcW0a1",
     "title": "آپارتمان در نعمت اباد فروش و معاوضه",
@@ -554,30 +530,6 @@
     "url": "https://divar.ir/v/gamzfXdz",
     "first_seen": 1796045328.5459085,
     "last_seen": 1796155600.79902
-  },
-  "waMwV3qN": {
-    "token": "waMwV3qN",
-    "title": "اپارتمان۶۷متر /تراس /اسانسور /سندتک برک",
-    "price": 4900000000,
-    "district": "شهر زیبا",
-    "area": 67,
-    "price_per_m2": 73134328.35820895,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 76,
-    "discount_pct": null,
-    "reasons": [
-      "23% below the median (+46)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waMwV3qN",
-    "first_seen": 1796051777.0602186,
-    "last_seen": 1796106479.7715151
   },
   "waN4xxbe": {
     "token": "waN4xxbe",
@@ -1833,8 +1785,7 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "44% below the median (+60)",
-      "only re-bumped: first published 18 days ago (+0)"
+      "44% below the median (+60)"
     ],
     "parking": true,
     "storage": true,
@@ -1842,7 +1793,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1797313966.0398405
+    "last_seen": 1797321747.8417614
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -1936,7 +1887,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797313966.0398405
+    "last_seen": 1797321747.8417614
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -1959,7 +1910,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wacojpY8",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797313966.0398405
+    "last_seen": 1797321747.8417614
   },
   "waasJyoB": {
     "token": "waasJyoB",
@@ -1981,7 +1932,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waasJyoB",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797313966.0398405
+    "last_seen": 1797321747.8417614
   },
   "waeMWw-F": {
     "token": "waeMWw-F",
@@ -2052,7 +2003,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wafQ7C66",
     "first_seen": 1797249633.0913234,
-    "last_seen": 1797313966.0398405
+    "last_seen": 1797321747.8417614
   },
   "wac0PKA0": {
     "token": "wac0PKA0",
@@ -2074,7 +2025,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wac0PKA0",
     "first_seen": 1797263999.5984857,
-    "last_seen": 1797313966.0398405
+    "last_seen": 1797321747.8417614
   },
   "waaEbjK5": {
     "token": "waaEbjK5",
@@ -2096,6 +2047,6 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waaEbjK5",
     "first_seen": 1797263999.5984857,
-    "last_seen": 1797313966.0398405
+    "last_seen": 1797321747.8417614
   }
 }
