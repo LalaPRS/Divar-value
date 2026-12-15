@@ -486,26 +486,6 @@
     "first_seen": 1795949896.163982,
     "last_seen": 1796279312.8699098
   },
-  "waLc9DwG": {
-    "token": "waLc9DwG",
-    "title": "55متر زیرهمکف منیریه",
-    "price": 6000000000,
-    "district": "امیریه",
-    "area": 55,
-    "price_per_m2": 109090909.0909091,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": null,
-    "discount_pct": null,
-    "reasons": [],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waLc9DwG",
-    "first_seen": 1795949896.163982,
-    "last_seen": 1796089953.6265807
-  },
   "waLkCInm": {
     "token": "waLkCInm",
     "title": "واحد  ۶۳  متری  تک  واحدی سالن پرده خور",
@@ -1862,7 +1842,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1797299265.7418249
+    "last_seen": 1797306469.2029266
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -1956,7 +1936,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797299265.7418249
+    "last_seen": 1797306469.2029266
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -1979,7 +1959,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wacojpY8",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797299265.7418249
+    "last_seen": 1797306469.2029266
   },
   "waasJyoB": {
     "token": "waasJyoB",
@@ -2001,7 +1981,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waasJyoB",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797299265.7418249
+    "last_seen": 1797306469.2029266
   },
   "waeMWw-F": {
     "token": "waeMWw-F",
@@ -2072,7 +2052,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wafQ7C66",
     "first_seen": 1797249633.0913234,
-    "last_seen": 1797299265.7418249
+    "last_seen": 1797306469.2029266
   },
   "wac0PKA0": {
     "token": "wac0PKA0",
@@ -2094,7 +2074,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wac0PKA0",
     "first_seen": 1797263999.5984857,
-    "last_seen": 1797299265.7418249
+    "last_seen": 1797306469.2029266
   },
   "waaEbjK5": {
     "token": "waaEbjK5",
@@ -2116,6 +2096,6 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waaEbjK5",
     "first_seen": 1797263999.5984857,
-    "last_seen": 1797299265.7418249
+    "last_seen": 1797306469.2029266
   }
 }
