@@ -22,7 +22,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -113,7 +113,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaprI9fz",
     "first_seen": 1794942446.0016532,
-    "last_seen": 1796771283.1152425
+    "last_seen": 1797377197.830636
   },
   "gaXry1Cf": {
     "token": "gaXry1Cf",
@@ -740,7 +740,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7DgAvm",
     "first_seen": 1796279312.8699098,
-    "last_seen": 1796397480.2714102
+    "last_seen": 1797377197.830636
   },
   "waNYZ6HR": {
     "token": "waNYZ6HR",
@@ -1138,23 +1138,26 @@
   },
   "waVEB-s1": {
     "token": "waVEB-s1",
-    "title": "بدون عنوان",
+    "title": "۵۶ متری فول امکانات شوش",
     "price": 6000000000,
     "district": "هرندی",
     "area": 56,
     "price_per_m2": 107142857.14285715,
     "floor": null,
     "total_floors": null,
-    "deal_score": null,
+    "deal_score": 15,
     "discount_pct": null,
-    "reasons": [],
+    "reasons": [
+      "5% above the median (+0)",
+      "3+ photos (+15)"
+    ],
     "parking": true,
     "storage": true,
     "elevator": true,
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waVEB-s1",
     "first_seen": 1796621121.238055,
-    "last_seen": 1796771283.1152425
+    "last_seen": 1797377197.830636
   },
   "waTQyXNF": {
     "token": "waTQyXNF",
@@ -1261,7 +1264,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1628,7 +1631,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1651,7 +1654,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -1674,7 +1677,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wacojpY8",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
   },
   "waasJyoB": {
     "token": "waasJyoB",
@@ -1766,7 +1769,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wafQ7C66",
     "first_seen": 1797249633.0913234,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
   },
   "wac0PKA0": {
     "token": "wac0PKA0",
@@ -1835,7 +1838,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
   },
   "wahkGOQI": {
     "token": "wahkGOQI",
@@ -1858,6 +1861,197 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahkGOQI",
     "first_seen": 1797369649.1053796,
-    "last_seen": 1797369649.1053796
+    "last_seen": 1797377197.830636
+  },
+  "wahwWxTf": {
+    "token": "wahwWxTf",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 60,
+    "price_per_m2": 100000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": true,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "waFE4S9Z": {
+    "token": "waFE4S9Z",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 60,
+    "price_per_m2": 100000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": true,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "wadwjvdU": {
+    "token": "wadwjvdU",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 65,
+    "price_per_m2": 92307692.3076923,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "gaTz0vxA": {
+    "token": "gaTz0vxA",
+    "title": "واحد تمیز ونقلی",
+    "price": 6000000000,
+    "district": "دولتخواه جنوبی",
+    "area": 53,
+    "price_per_m2": 113207547.16981132,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 15,
+    "discount_pct": null,
+    "reasons": [
+      "11% above the median (+0)",
+      "3+ photos (+15)"
+    ],
+    "parking": true,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/gaTz0vxA",
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "waaY6ASa": {
+    "token": "waaY6ASa",
+    "title": "بدون عنوان",
+    "price": 6000000000,
+    "district": null,
+    "area": 61,
+    "price_per_m2": 98360655.73770492,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": null,
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "wadgkM5c": {
+    "token": "wadgkM5c",
+    "title": "آپارتمان فروشی",
+    "price": 6000000000,
+    "district": "علایین",
+    "area": null,
+    "price_per_m2": null,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 9,
+    "discount_pct": null,
+    "reasons": [
+      "2% below the median (+4)",
+      "3+ photos (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wadgkM5c",
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "wae4EOeD": {
+    "token": "wae4EOeD",
+    "title": "۶۰متر/آسانسوردار/زیرقیمت/قوالنامه ای/مترو مهدیه",
+    "price": 6000000000,
+    "district": "مختاری",
+    "area": 60,
+    "price_per_m2": 100000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 9,
+    "discount_pct": null,
+    "reasons": [
+      "2% below the median (+4)",
+      "3+ photos (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wae4EOeD",
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "wagQT-Uk": {
+    "token": "wagQT-Uk",
+    "title": "واحد ۵۸ متری ۲ خواب با پارکینگ",
+    "price": 6000000000,
+    "district": "کیانشهر",
+    "area": 58,
+    "price_per_m2": 103448275.86206897,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": true,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wagQT-Uk",
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
+  },
+  "waf8pFQa": {
+    "token": "waf8pFQa",
+    "title": "واحد ۵۰ متری",
+    "price": 6000000000,
+    "district": "دستغیب",
+    "area": 50,
+    "price_per_m2": 120000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": false,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waf8pFQa",
+    "first_seen": 1797377197.830636,
+    "last_seen": 1797377197.830636
   }
 }
