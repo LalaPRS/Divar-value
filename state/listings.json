@@ -572,7 +572,7 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "45% below the median (+60)",
+      "44% below the median (+60)",
       "only re-bumped: first published 14 days ago (+0)"
     ],
     "parking": true,
@@ -581,7 +581,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797439736.4526694
   },
   "waQciYQW": {
     "token": "waQciYQW",
@@ -1238,7 +1238,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797439736.4526694
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1605,7 +1605,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797439736.4526694
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1628,7 +1628,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797439736.4526694
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -1811,7 +1811,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797439736.4526694
   },
   "wahkGOQI": {
     "token": "wahkGOQI",
@@ -1834,7 +1834,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahkGOQI",
     "first_seen": 1797369649.1053796,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797439736.4526694
   },
   "wahwWxTf": {
     "token": "wahwWxTf",
@@ -2036,13 +2036,11 @@
     "price_per_m2": 73846153.84615384,
     "floor": null,
     "total_floors": null,
-    "deal_score": 36,
+    "deal_score": 41,
     "discount_pct": null,
     "reasons": [
       "18% below the median (+36)",
-      "published in the last 24 h (+15)",
-      "no parking (-10)",
-      "no elevator on floor 4 (-5)"
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": false,
     "storage": true,
@@ -2050,6 +2048,32 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waioGI8n",
     "first_seen": 1797432984.1846416,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797439736.4526694
+  },
+  "waiAcqbV": {
+    "token": "waiAcqbV",
+    "title": "فروش آپارتمان ۵۶ متری  یافت اباد",
+    "price": 4200000000,
+    "district": "یافت آباد جنوبی",
+    "area": 56,
+    "price_per_m2": 75000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 49,
+    "discount_pct": null,
+    "reasons": [
+      "17% below the median (+34)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)",
+      "no elevator on floor 4 (-5)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waiAcqbV",
+    "first_seen": 1797439736.4526694,
+    "last_seen": 1797439736.4526694
   }
 }
