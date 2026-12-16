@@ -22,7 +22,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1797404506.2319427
+    "last_seen": 1797411730.43978
   },
   "ga8PhO8n": {
     "token": "ga8PhO8n",
@@ -560,31 +560,6 @@
     "first_seen": 1796141748.1200542,
     "last_seen": 1796376008.9659965
   },
-  "waPgzE7p": {
-    "token": "waPgzE7p",
-    "title": "واحد ۶۷ متری یک خواب خوش نقشه فول نوساز",
-    "price": 5500000000,
-    "district": "شهرک ابوذر",
-    "area": 67,
-    "price_per_m2": 82089552.23880596,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 44,
-    "discount_pct": null,
-    "reasons": [
-      "12% below the median (+24)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waPgzE7p",
-    "first_seen": 1796162500.7764056,
-    "last_seen": 1796200986.709477
-  },
   "waPQtDnV": {
     "token": "waPQtDnV",
     "title": "رویای داشتن خانه فقط با ۵میلیارد پیش‌پرداخت",
@@ -598,7 +573,7 @@
     "discount_pct": null,
     "reasons": [
       "44% below the median (+60)",
-      "only re-bumped: first published 7 days ago (+0)"
+      "only re-bumped: first published 14 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -606,7 +581,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1796786594.4206321
+    "last_seen": 1797411730.43978
   },
   "waQciYQW": {
     "token": "waQciYQW",
@@ -1264,7 +1239,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797404506.2319427
+    "last_seen": 1797411730.43978
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1631,7 +1606,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797404506.2319427
+    "last_seen": 1797411730.43978
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1654,7 +1629,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797404506.2319427
+    "last_seen": 1797411730.43978
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -1791,7 +1766,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wac0PKA0",
     "first_seen": 1797263999.5984857,
-    "last_seen": 1797404506.2319427
+    "last_seen": 1797411730.43978
   },
   "waaEbjK5": {
     "token": "waaEbjK5",
@@ -1838,7 +1813,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797404506.2319427
+    "last_seen": 1797411730.43978
   },
   "wahkGOQI": {
     "token": "wahkGOQI",
@@ -1861,7 +1836,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahkGOQI",
     "first_seen": 1797369649.1053796,
-    "last_seen": 1797404506.2319427
+    "last_seen": 1797411730.43978
   },
   "wahwWxTf": {
     "token": "wahwWxTf",
