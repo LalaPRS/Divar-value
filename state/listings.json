@@ -8,13 +8,11 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 33,
+    "deal_score": 43,
     "discount_pct": null,
     "reasons": [
       "14% below the median (+28)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 30 days ago (+0)",
-      "no parking (-10)"
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": true,
@@ -22,7 +20,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1797432984.1846416
+    "last_seen": 1797539598.4258945
   },
   "gacDpqWU": {
     "token": "gacDpqWU",
@@ -91,7 +89,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1797519804.5120487
+    "last_seen": 1797539598.4258945
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -1041,11 +1039,12 @@
     "price_per_m2": 79166666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 39,
+    "deal_score": 44,
     "discount_pct": null,
     "reasons": [
       "12% below the median (+24)",
-      "3+ photos (+15)"
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": true,
     "storage": true,
@@ -1053,7 +1052,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797519804.5120487
+    "last_seen": 1797539598.4258945
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1419,7 +1418,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797519804.5120487
+    "last_seen": 1797539598.4258945
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1625,7 +1624,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797519804.5120487
+    "last_seen": 1797539598.4258945
   },
   "wahkGOQI": {
     "token": "wahkGOQI",
@@ -1905,8 +1904,7 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "44% below the median (+60)",
-      "only re-bumped: first published 8 days ago (+0)"
+      "44% below the median (+60)"
     ],
     "parking": true,
     "storage": true,
@@ -1914,7 +1912,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waZYRTIf",
     "first_seen": 1797454190.452781,
-    "last_seen": 1797519804.5120487
+    "last_seen": 1797539598.4258945
   },
   "wai4-KLo": {
     "token": "wai4-KLo",
@@ -2079,6 +2077,31 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajkMV5m",
     "first_seen": 1797519804.5120487,
-    "last_seen": 1797519804.5120487
+    "last_seen": 1797539598.4258945
+  },
+  "wakgxa7D": {
+    "token": "wakgxa7D",
+    "title": "فروش آپارتمان/ یافت آباد شهرک سیدالشهدا ۶۰ متری",
+    "price": 4500000000,
+    "district": "یافت آباد جنوبی",
+    "area": 60,
+    "price_per_m2": 75000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 59,
+    "discount_pct": null,
+    "reasons": [
+      "17% below the median (+34)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no elevator on floor 3 (-5)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wakgxa7D",
+    "first_seen": 1797539598.4258945,
+    "last_seen": 1797539598.4258945
   }
 }
