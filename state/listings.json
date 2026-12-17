@@ -24,29 +24,6 @@
     "first_seen": 1794915232.0736926,
     "last_seen": 1797432984.1846416
   },
-  "ga8PhO8n": {
-    "token": "ga8PhO8n",
-    "title": "بدون عنوان",
-    "price": 6000000000,
-    "district": "مولوی",
-    "area": 70,
-    "price_per_m2": 85714285.71428572,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 43,
-    "discount_pct": null,
-    "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga8PhO8n",
-    "first_seen": 1794921318.783307,
-    "last_seen": 1796307672.5786047
-  },
   "gacDpqWU": {
     "token": "gacDpqWU",
     "title": "فروش1واحد آپارتمان72متری",
@@ -70,30 +47,6 @@
     "url": "https://divar.ir/v/gacDpqWU",
     "first_seen": 1794927593.4128048,
     "last_seen": 1796636298.7629828
-  },
-  "ga77BuXH": {
-    "token": "ga77BuXH",
-    "title": "65متر/ دوخواب / مختاری غربی",
-    "price": 5300000000,
-    "district": "راه آهن",
-    "area": 65,
-    "price_per_m2": 81538461.53846154,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 44,
-    "discount_pct": null,
-    "reasons": [
-      "12% below the median (+24)",
-      "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga77BuXH",
-    "first_seen": 1794942446.0016532,
-    "last_seen": 1796307672.5786047
   },
   "gaprI9fz": {
     "token": "gaprI9fz",
@@ -124,11 +77,12 @@
     "price_per_m2": 40000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 35,
+    "deal_score": 40,
     "discount_pct": null,
     "reasons": [
       "56% below the median (+60)",
       "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)",
       "looks like a notice, parking, storage or co-op housing transfer, not a normal sale (-40)"
     ],
     "parking": true,
@@ -137,7 +91,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1797270310.5220268
+    "last_seen": 1797519804.5120487
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -279,29 +233,6 @@
     "first_seen": 1795366420.2031076,
     "last_seen": 1796699173.7504334
   },
-  "waFEmAw7": {
-    "token": "waFEmAw7",
-    "title": "فروش ۷۲ متر فوری /سند تک برگ/طبقه ۴ بی آسانسور",
-    "price": 6000000000,
-    "district": "اقدسیه (شهرری)",
-    "area": 72,
-    "price_per_m2": 83333333.33333333,
-    "floor": 4,
-    "total_floors": null,
-    "deal_score": 38,
-    "discount_pct": null,
-    "reasons": [
-      "24% below the median (+48)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waFEmAw7",
-    "first_seen": 1795547184.42896,
-    "last_seen": 1796307672.5786047
-  },
   "waIgwQ2C": {
     "token": "waIgwQ2C",
     "title": "یک پیشنهاد ویژه برای مستاجرین عزیز",
@@ -420,30 +351,6 @@
     "url": "https://divar.ir/v/ga5TXq7E",
     "first_seen": 1796024588.825157,
     "last_seen": 1796547553.2328815
-  },
-  "waN4xxbe": {
-    "token": "waN4xxbe",
-    "title": "66 متر / 2 خواب / تک واحدی  « شهرری منطقه 20 »",
-    "price": 6000000000,
-    "district": "ظهیرآباد",
-    "area": 66,
-    "price_per_m2": 90909090.9090909,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 39,
-    "discount_pct": null,
-    "reasons": [
-      "17% below the median (+34)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waN4xxbe",
-    "first_seen": 1796051777.0602186,
-    "last_seen": 1796307672.5786047
   },
   "ga7rB_Qz": {
     "token": "ga7rB_Qz",
@@ -694,29 +601,6 @@
     "url": "https://divar.ir/v/waRQE__z",
     "first_seen": 1796294959.9616597,
     "last_seen": 1796742892.8539126
-  },
-  "waMoG_BB": {
-    "token": "waMoG_BB",
-    "title": "۵۰ متر یافت آباد هشت متری نوروزی",
-    "price": 6000000000,
-    "district": "یافت آباد جنوبی",
-    "area": 50,
-    "price_per_m2": 120000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 15,
-    "discount_pct": null,
-    "reasons": [
-      "10% above the median (+0)",
-      "3+ photos (+15)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waMoG_BB",
-    "first_seen": 1796307672.5786047,
-    "last_seen": 1796307672.5786047
   },
   "waRUjJ90": {
     "token": "waRUjJ90",
@@ -1169,7 +1053,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797491012.8716495
+    "last_seen": 1797519804.5120487
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1527,8 +1411,7 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "39% below the median (+60)",
-      "only re-bumped: first published 5 days ago (+0)"
+      "39% below the median (+60)"
     ],
     "parking": true,
     "storage": true,
@@ -1536,7 +1419,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797491012.8716495
+    "last_seen": 1797519804.5120487
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1742,7 +1625,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797491012.8716495
+    "last_seen": 1797519804.5120487
   },
   "wahkGOQI": {
     "token": "wahkGOQI",
@@ -1971,11 +1854,10 @@
     "price_per_m2": 73846153.84615384,
     "floor": null,
     "total_floors": null,
-    "deal_score": 41,
+    "deal_score": 36,
     "discount_pct": null,
     "reasons": [
-      "18% below the median (+36)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "18% below the median (+36)"
     ],
     "parking": false,
     "storage": true,
@@ -1983,7 +1865,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waioGI8n",
     "first_seen": 1797432984.1846416,
-    "last_seen": 1797491012.8716495
+    "last_seen": 1797519804.5120487
   },
   "waiAcqbV": {
     "token": "waiAcqbV",
@@ -2009,7 +1891,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waiAcqbV",
     "first_seen": 1797439736.4526694,
-    "last_seen": 1797491012.8716495
+    "last_seen": 1797519804.5120487
   },
   "waZYRTIf": {
     "token": "waZYRTIf",
@@ -2032,7 +1914,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waZYRTIf",
     "first_seen": 1797454190.452781,
-    "last_seen": 1797491012.8716495
+    "last_seen": 1797519804.5120487
   },
   "wai4-KLo": {
     "token": "wai4-KLo",
@@ -2173,5 +2055,30 @@
     "url": "https://divar.ir/v/waisCZde",
     "first_seen": 1797454190.452781,
     "last_seen": 1797469402.8974094
+  },
+  "wajkMV5m": {
+    "token": "wajkMV5m",
+    "title": "اپارتمان ۶۷ متری مرتضی گرد کوچه بهداشت",
+    "price": 4530000000,
+    "district": "خلازیر",
+    "area": 67,
+    "price_per_m2": 67611940.29850747,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 70,
+    "discount_pct": null,
+    "reasons": [
+      "25% below the median (+50)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wajkMV5m",
+    "first_seen": 1797519804.5120487,
+    "last_seen": 1797519804.5120487
   }
 }
