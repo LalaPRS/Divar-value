@@ -397,52 +397,6 @@
     "first_seen": 1795884972.7764728,
     "last_seen": 1796771283.1152425
   },
-  "waMIwiY_": {
-    "token": "waMIwiY_",
-    "title": "قدم اول برای صاحب خانه شدن را بردارید",
-    "price": 4000000000,
-    "district": "حکیمیه",
-    "area": null,
-    "price_per_m2": null,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 75,
-    "discount_pct": null,
-    "reasons": [
-      "56% below the median (+60)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 4 days ago (+0)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waMIwiY_",
-    "first_seen": 1795949896.163982,
-    "last_seen": 1796279312.8699098
-  },
-  "waLkCInm": {
-    "token": "waLkCInm",
-    "title": "واحد  ۶۳  متری  تک  واحدی سالن پرده خور",
-    "price": 6000000000,
-    "district": "خانی‌آباد",
-    "area": 63,
-    "price_per_m2": 95238095.23809524,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 26,
-    "discount_pct": null,
-    "reasons": [
-      "13% below the median (+26)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waLkCInm",
-    "first_seen": 1795978786.1213472,
-    "last_seen": 1796279312.8699098
-  },
   "ga5TXq7E": {
     "token": "ga5TXq7E",
     "title": "الماس خلیج ۷۰ تا ۱۰۰ متر",
@@ -582,29 +536,6 @@
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
     "last_seen": 1797447097.652638
-  },
-  "waQciYQW": {
-    "token": "waQciYQW",
-    "title": "۶۶ متر / فروش فوری",
-    "price": 5300000000,
-    "district": "مولوی",
-    "area": 66,
-    "price_per_m2": 80303030.3030303,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 31,
-    "discount_pct": null,
-    "reasons": [
-      "13% below the median (+26)",
-      "last bumped <24 h ago, publish time unknown (+5)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waQciYQW",
-    "first_seen": 1796279312.8699098,
-    "last_seen": 1796279312.8699098
   },
   "waQ4T5sx": {
     "token": "waQ4T5sx",
@@ -1238,7 +1169,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1605,7 +1536,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1628,7 +1559,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -1811,7 +1742,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "wahkGOQI": {
     "token": "wahkGOQI",
@@ -1833,7 +1764,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahkGOQI",
     "first_seen": 1797369649.1053796,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "wahwWxTf": {
     "token": "wahwWxTf",
@@ -2052,7 +1983,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waioGI8n",
     "first_seen": 1797432984.1846416,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "waiAcqbV": {
     "token": "waiAcqbV",
@@ -2078,7 +2009,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waiAcqbV",
     "first_seen": 1797439736.4526694,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "waZYRTIf": {
     "token": "waZYRTIf",
@@ -2101,7 +2032,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waZYRTIf",
     "first_seen": 1797454190.452781,
-    "last_seen": 1797483206.6931305
+    "last_seen": 1797491012.8716495
   },
   "wai4-KLo": {
     "token": "wai4-KLo",
