@@ -20,7 +20,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   },
   "gacDpqWU": {
     "token": "gacDpqWU",
@@ -89,7 +89,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -185,28 +185,6 @@
     "url": "https://divar.ir/v/waA4KFW3",
     "first_seen": 1795208233.3575072,
     "last_seen": 1796771283.1152425
-  },
-  "waCYNOrR": {
-    "token": "waCYNOrR",
-    "title": "۷۵متر دوخواب/فول بازسازی شده/دسترسی به بازار ومترو",
-    "price": 5500000000,
-    "district": "خانی‌آباد",
-    "area": 75,
-    "price_per_m2": 73333333.33333333,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 40,
-    "discount_pct": null,
-    "reasons": [
-      "20% below the median (+40)"
-    ],
-    "parking": false,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waCYNOrR",
-    "first_seen": 1795352394.457751,
-    "last_seen": 1796335202.0023997
   },
   "waC4q1U_": {
     "token": "waC4q1U_",
@@ -1052,7 +1030,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1418,7 +1396,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1624,7 +1602,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahAw_yQ",
     "first_seen": 1797329248.685108,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   },
   "wahkGOQI": {
     "token": "wahkGOQI",
@@ -1912,7 +1890,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waZYRTIf",
     "first_seen": 1797454190.452781,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   },
   "wai4-KLo": {
     "token": "wai4-KLo",
@@ -2077,7 +2055,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajkMV5m",
     "first_seen": 1797519804.5120487,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   },
   "wakgxa7D": {
     "token": "wakgxa7D",
@@ -2102,6 +2080,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wakgxa7D",
     "first_seen": 1797539598.4258945,
-    "last_seen": 1797539598.4258945
+    "last_seen": 1797557369.1948557
   }
 }
