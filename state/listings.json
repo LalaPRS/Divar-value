@@ -88,7 +88,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1797666658.1524572
+    "last_seen": 1797689189.9026587
   },
   "gavvSqJE": {
     "token": "gavvSqJE",
@@ -464,31 +464,6 @@
     "first_seen": 1796376008.9659965,
     "last_seen": 1796650179.7695775
   },
-  "waS0sSKc": {
-    "token": "waS0sSKc",
-    "title": "فروش واحد دوخواب زیر همکف خراسان",
-    "price": 5000000000,
-    "district": "طیب",
-    "area": 67,
-    "price_per_m2": 74626865.6716418,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 44,
-    "discount_pct": null,
-    "reasons": [
-      "17% below the median (+34)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)",
-      "below-ground floor (زیرهمکف / زیرزمین) (-20)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waS0sSKc",
-    "first_seen": 1796397480.2714102,
-    "last_seen": 1796476300.263682
-  },
   "waT8d4m8": {
     "token": "waT8d4m8",
     "title": "واحد۶۰متری شهرک احمدخمینی",
@@ -777,7 +752,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797666658.1524572
+    "last_seen": 1797689189.9026587
   },
   "waWcTw9w": {
     "token": "waWcTw9w",
@@ -1144,7 +1119,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797666658.1524572
+    "last_seen": 1797689189.9026587
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1372,7 +1347,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wahkGOQI",
     "first_seen": 1797369649.1053796,
-    "last_seen": 1797581391.6697593
+    "last_seen": 1797689189.9026587
   },
   "wahwWxTf": {
     "token": "wahwWxTf",
@@ -1590,7 +1565,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waioGI8n",
     "first_seen": 1797432984.1846416,
-    "last_seen": 1797666658.1524572
+    "last_seen": 1797689189.9026587
   },
   "waiAcqbV": {
     "token": "waiAcqbV",
@@ -1615,7 +1590,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waiAcqbV",
     "first_seen": 1797439736.4526694,
-    "last_seen": 1797642914.8956666
+    "last_seen": 1797689189.9026587
   },
   "waZYRTIf": {
     "token": "waZYRTIf",
@@ -1801,7 +1776,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajkMV5m",
     "first_seen": 1797519804.5120487,
-    "last_seen": 1797666658.1524572
+    "last_seen": 1797689189.9026587
   },
   "wakgxa7D": {
     "token": "wakgxa7D",
@@ -1837,12 +1812,12 @@
     "price_per_m2": 45725190.83969466,
     "floor": null,
     "total_floors": null,
-    "deal_score": 40,
+    "deal_score": 35,
     "discount_pct": null,
     "reasons": [
       "49% below the median (+60)",
       "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)",
+      "only re-bumped: first published 5 days ago (+0)",
       "looks like a notice, parking, storage or co-op housing transfer, not a normal sale (-40)"
     ],
     "parking": true,
@@ -1851,6 +1826,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wafcZVJU",
     "first_seen": 1797666658.1524572,
-    "last_seen": 1797666658.1524572
+    "last_seen": 1797689189.9026587
   }
 }
