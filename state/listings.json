@@ -90,31 +90,6 @@
     "first_seen": 1794978497.5779824,
     "last_seen": 1797689189.9026587
   },
-  "gavvSqJE": {
-    "token": "gavvSqJE",
-    "title": "دریاچه چیتگر ۱۴۰م۳خ مستر ویو دریاچه اکازیون",
-    "price": 5600000000,
-    "district": "مهستان",
-    "area": null,
-    "price_per_m2": null,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 35,
-    "discount_pct": null,
-    "reasons": [
-      "56% below the median (+60)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 29 days ago (+0)",
-      "looks like a notice, parking, storage or co-op housing transfer, not a normal sale (-40)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/gavvSqJE",
-    "first_seen": 1795000271.2762477,
-    "last_seen": 1796533940.6115046
-  },
   "waA4KFW3": {
     "token": "waA4KFW3",
     "title": "بدون عنوان",
@@ -182,7 +157,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIgwQ2C",
     "first_seen": 1795691051.4827294,
-    "last_seen": 1797742440.375712
+    "last_seen": 1797768342.3116832
   },
   "waIoQT-7": {
     "token": "waIoQT-7",
@@ -205,7 +180,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIoQT-7",
     "first_seen": 1795691051.4827294,
-    "last_seen": 1797742440.375712
+    "last_seen": 1797768342.3116832
   },
   "waKsvtdg": {
     "token": "waKsvtdg",
@@ -255,30 +230,6 @@
     "url": "https://divar.ir/v/waK082Gj",
     "first_seen": 1795884972.7764728,
     "last_seen": 1796771283.1152425
-  },
-  "ga5TXq7E": {
-    "token": "ga5TXq7E",
-    "title": "الماس خلیج ۷۰ تا ۱۰۰ متر",
-    "price": 5000000000,
-    "district": "تهرانسر شرقی",
-    "area": 100,
-    "price_per_m2": 50000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 75,
-    "discount_pct": null,
-    "reasons": [
-      "44% below the median (+60)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 21 days ago (+0)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/ga5TXq7E",
-    "first_seen": 1796024588.825157,
-    "last_seen": 1796547553.2328815
   },
   "waPQtDnV": {
     "token": "waPQtDnV",
@@ -1016,7 +967,8 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "44% below the median (+60)"
+      "44% below the median (+60)",
+      "only re-bumped: first published 24 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -1024,7 +976,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIc5p5U",
     "first_seen": 1796736528.1141727,
-    "last_seen": 1797321747.8417614
+    "last_seen": 1797768342.3116832
   },
   "waXgfslY": {
     "token": "waXgfslY",
@@ -1095,7 +1047,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1797742440.375712
+    "last_seen": 1797768342.3116832
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -1750,7 +1702,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajkMV5m",
     "first_seen": 1797519804.5120487,
-    "last_seen": 1797742440.375712
+    "last_seen": 1797768342.3116832
   },
   "wakgxa7D": {
     "token": "wakgxa7D",
@@ -1825,7 +1777,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wam0ZgPX",
     "first_seen": 1797704561.7273526,
-    "last_seen": 1797742440.375712
+    "last_seen": 1797768342.3116832
   },
   "wamQvsQ0": {
     "token": "wamQvsQ0",
@@ -1850,7 +1802,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wamQvsQ0",
     "first_seen": 1797721185.147595,
-    "last_seen": 1797742440.375712
+    "last_seen": 1797768342.3116832
   },
   "wamY_StH": {
     "token": "wamY_StH",
@@ -1875,7 +1827,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wamY_StH",
     "first_seen": 1797721185.147595,
-    "last_seen": 1797742440.375712
+    "last_seen": 1797768342.3116832
   },
   "wamsmASg": {
     "token": "wamsmASg",
