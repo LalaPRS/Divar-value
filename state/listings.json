@@ -8,11 +8,12 @@
     "price_per_m2": 77333333.33333333,
     "floor": null,
     "total_floors": null,
-    "deal_score": 43,
+    "deal_score": 51,
     "discount_pct": null,
     "reasons": [
-      "14% below the median (+28)",
-      "3+ photos (+15)"
+      "23% below the median (+46)",
+      "3+ photos (+15)",
+      "no parking (-10)"
     ],
     "parking": false,
     "storage": true,
@@ -20,7 +21,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/ga7jhZWN",
     "first_seen": 1794915232.0736926,
-    "last_seen": 1798005320.6952515
+    "last_seen": 1798102049.974331
   },
   "gaprI9fz": {
     "token": "gaprI9fz",
@@ -122,8 +123,8 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "44% below the median (+60)",
-      "only re-bumped: first published 14 days ago (+0)"
+      "45% below the median (+60)",
+      "only re-bumped: first published 22 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -131,7 +132,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1797447097.652638
+    "last_seen": 1798102049.974331
   },
   "ga7DgAvm": {
     "token": "ga7DgAvm",
@@ -185,10 +186,10 @@
     "price_per_m2": 79166666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 51,
+    "deal_score": 57,
     "discount_pct": null,
     "reasons": [
-      "18% below the median (+36)",
+      "21% below the median (+42)",
       "3+ photos (+15)"
     ],
     "parking": true,
@@ -197,7 +198,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -233,8 +234,8 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "40% below the median (+60)",
-      "only re-bumped: first published 11 days ago (+0)"
+      "39% below the median (+60)",
+      "only re-bumped: first published 12 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -242,7 +243,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1798071444.274128
+    "last_seen": 1798102049.974331
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -256,7 +257,7 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "40% below the median (+60)"
+      "39% below the median (+60)"
     ],
     "parking": true,
     "storage": true,
@@ -264,7 +265,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wadgj22e",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1798071444.274128
+    "last_seen": 1798102049.974331
   },
   "wacojpY8": {
     "token": "wacojpY8",
@@ -645,7 +646,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wagQT-Uk",
     "first_seen": 1797377197.830636,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "waf8pFQa": {
     "token": "waf8pFQa",
@@ -896,7 +897,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajkMV5m",
     "first_seen": 1797519804.5120487,
-    "last_seen": 1798071444.274128
+    "last_seen": 1798102049.974331
   },
   "wakgxa7D": {
     "token": "wakgxa7D",
@@ -995,7 +996,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wamQvsQ0",
     "first_seen": 1797721185.147595,
-    "last_seen": 1798071444.274128
+    "last_seen": 1798102049.974331
   },
   "wamY_StH": {
     "token": "wamY_StH",
@@ -1076,12 +1077,11 @@
     "price_per_m2": 82089552.23880596,
     "floor": null,
     "total_floors": null,
-    "deal_score": 35,
+    "deal_score": 51,
     "discount_pct": null,
     "reasons": [
-      "15% below the median (+30)",
-      "3+ photos (+15)",
-      "no parking (-10)"
+      "18% below the median (+36)",
+      "3+ photos (+15)"
     ],
     "parking": false,
     "storage": false,
@@ -1089,7 +1089,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPgzE7p",
     "first_seen": 1797980420.3482945,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "ga4jYd2H": {
     "token": "ga4jYd2H",
@@ -1157,7 +1157,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waqsHmde",
     "first_seen": 1797980420.3482945,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "waqsFc8f": {
     "token": "waqsFc8f",
@@ -1177,7 +1177,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waqsFc8f",
     "first_seen": 1797980420.3482945,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "waqwEkYv": {
     "token": "waqwEkYv",
@@ -1197,7 +1197,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waqwEkYv",
     "first_seen": 1797980420.3482945,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "waqkCkhz": {
     "token": "waqkCkhz",
@@ -1217,7 +1217,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waqkCkhz",
     "first_seen": 1797980420.3482945,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "wajMPVv4": {
     "token": "wajMPVv4",
@@ -1237,7 +1237,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajMPVv4",
     "first_seen": 1797980420.3482945,
-    "last_seen": 1797980420.3482945
+    "last_seen": 1798102049.974331
   },
   "waaUdGib": {
     "token": "waaUdGib",
@@ -1302,6 +1302,97 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/war8aiqw",
     "first_seen": 1798033231.0202956,
-    "last_seen": 1798071444.274128
+    "last_seen": 1798102049.974331
+  },
+  "warM_lmU": {
+    "token": "warM_lmU",
+    "title": "برج مجلل/فول مشاعات/۲خواب/تهاتر/دریاچه چیتگر",
+    "price": 6000000000,
+    "district": "شهرک چیتگر",
+    "area": null,
+    "price_per_m2": null,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 90,
+    "discount_pct": null,
+    "reasons": [
+      "34% below the median (+60)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/warM_lmU",
+    "first_seen": 1798102049.974331,
+    "last_seen": 1798102049.974331
+  },
+  "waTAcqwC": {
+    "token": "waTAcqwC",
+    "title": "92متری نوساز در مرتضی گرد",
+    "price": 5200000000,
+    "district": "خلازیر",
+    "area": 92,
+    "price_per_m2": 56521739.13043478,
+    "floor": 6,
+    "total_floors": null,
+    "deal_score": 75,
+    "discount_pct": null,
+    "reasons": [
+      "38% below the median (+60)",
+      "3+ photos (+15)",
+      "only re-bumped: first published 19 days ago (+0)"
+    ],
+    "parking": true,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waTAcqwC",
+    "first_seen": 1798102049.974331,
+    "last_seen": 1798102049.974331
+  },
+  "waqAvKUb": {
+    "token": "waqAvKUb",
+    "title": "آپارتمان ۶۵ متری",
+    "price": 5300000000,
+    "district": "شهرک ابوذر",
+    "area": 65,
+    "price_per_m2": 81538461.53846154,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 51,
+    "discount_pct": null,
+    "reasons": [
+      "18% below the median (+36)",
+      "3+ photos (+15)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waqAvKUb",
+    "first_seen": 1798102049.974331,
+    "last_seen": 1798102049.974331
+  },
+  "warQ9tk6": {
+    "token": "warQ9tk6",
+    "title": "اپارتمان ۵۵متری نوساز  با اسانسور و انباری",
+    "price": 6000000000,
+    "district": "شهرک ابوذر",
+    "area": 55,
+    "price_per_m2": 109090909.0909091,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": null,
+    "discount_pct": null,
+    "reasons": [],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/warQ9tk6",
+    "first_seen": 1798102049.974331,
+    "last_seen": 1798102049.974331
   }
 }
