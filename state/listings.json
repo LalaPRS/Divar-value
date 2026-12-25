@@ -123,8 +123,7 @@
     "deal_score": 60,
     "discount_pct": null,
     "reasons": [
-      "44% below the median (+60)",
-      "only re-bumped: first published 23 days ago (+0)"
+      "44% below the median (+60)"
     ],
     "parking": true,
     "storage": true,
@@ -132,7 +131,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waPQtDnV",
     "first_seen": 1796200986.709477,
-    "last_seen": 1798178086.940573
+    "last_seen": 1798205976.1210117
   },
   "ga7DgAvm": {
     "token": "ga7DgAvm",
@@ -186,11 +185,12 @@
     "price_per_m2": 79166666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 57,
+    "deal_score": 44,
     "discount_pct": null,
     "reasons": [
-      "21% below the median (+42)",
-      "3+ photos (+15)"
+      "12% below the median (+24)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
     ],
     "parking": true,
     "storage": true,
@@ -198,7 +198,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1798102049.974331
+    "last_seen": 1798205976.1210117
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -242,7 +242,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wado0yK7",
     "first_seen": 1797236899.5859532,
-    "last_seen": 1798178086.940573
+    "last_seen": 1798205976.1210117
   },
   "wadgj22e": {
     "token": "wadgj22e",
@@ -897,7 +897,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajkMV5m",
     "first_seen": 1797519804.5120487,
-    "last_seen": 1798178086.940573
+    "last_seen": 1798205976.1210117
   },
   "wakgxa7D": {
     "token": "wakgxa7D",
@@ -1019,7 +1019,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wamY_StH",
     "first_seen": 1797721185.147595,
-    "last_seen": 1798178086.940573
+    "last_seen": 1798205976.1210117
   },
   "wamsmASg": {
     "token": "wamsmASg",
@@ -1317,8 +1317,7 @@
     "discount_pct": null,
     "reasons": [
       "33% below the median (+60)",
-      "3+ photos (+15)",
-      "only re-bumped: first published 2 days ago (+0)"
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -1326,7 +1325,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/warM_lmU",
     "first_seen": 1798102049.974331,
-    "last_seen": 1798178086.940573
+    "last_seen": 1798205976.1210117
   },
   "waTAcqwC": {
     "token": "waTAcqwC",
@@ -1349,7 +1348,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1798102049.974331,
-    "last_seen": 1798178086.940573
+    "last_seen": 1798205976.1210117
   },
   "waqAvKUb": {
     "token": "waqAvKUb",
@@ -1397,17 +1396,18 @@
   "wasYhSkm": {
     "token": "wasYhSkm",
     "title": "یک واحد۸۵متری فروش فوری فوری",
-    "price": 5800000000,
+    "price": 5400000000,
     "district": "شهرک ابوذر",
     "area": 85,
-    "price_per_m2": 68235294.11764705,
+    "price_per_m2": 63529411.76470588,
     "floor": null,
     "total_floors": null,
-    "deal_score": 53,
+    "deal_score": 63,
     "discount_pct": null,
     "reasons": [
-      "24% below the median (+48)",
+      "29% below the median (+58)",
       "3+ photos (+15)",
+      "only re-bumped: first published 2 days ago (+0)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -1416,6 +1416,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798178086.940573
+    "last_seen": 1798205976.1210117
   }
 }
