@@ -65,7 +65,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/gaXry1Cf",
     "first_seen": 1794978497.5779824,
-    "last_seen": 1797689189.9026587
+    "last_seen": 1798228101.189904
   },
   "waIgwQ2C": {
     "token": "waIgwQ2C",
@@ -185,12 +185,12 @@
     "price_per_m2": 79166666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 44,
+    "deal_score": 39,
     "discount_pct": null,
     "reasons": [
       "12% below the median (+24)",
       "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "only re-bumped: first published 19 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -198,7 +198,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1798205976.1210117
+    "last_seen": 1798228101.189904
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -897,7 +897,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wajkMV5m",
     "first_seen": 1797519804.5120487,
-    "last_seen": 1798205976.1210117
+    "last_seen": 1798228101.189904
   },
   "wakgxa7D": {
     "token": "wakgxa7D",
@@ -1007,11 +1007,12 @@
     "price_per_m2": 71875000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 55,
+    "deal_score": 45,
     "discount_pct": null,
     "reasons": [
       "20% below the median (+40)",
-      "3+ photos (+15)"
+      "3+ photos (+15)",
+      "no parking (-10)"
     ],
     "parking": false,
     "storage": false,
@@ -1019,7 +1020,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wamY_StH",
     "first_seen": 1797721185.147595,
-    "last_seen": 1798205976.1210117
+    "last_seen": 1798228101.189904
   },
   "wamsmASg": {
     "token": "wamsmASg",
@@ -1348,7 +1349,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1798102049.974331,
-    "last_seen": 1798205976.1210117
+    "last_seen": 1798228101.189904
   },
   "waqAvKUb": {
     "token": "waqAvKUb",
@@ -1416,6 +1417,53 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798205976.1210117
+    "last_seen": 1798228101.189904
+  },
+  "wau0IRUL": {
+    "token": "wau0IRUL",
+    "title": "فروش فوری یا تهاتر با خودرو -ویلا در شمال",
+    "price": 4850000000,
+    "district": "علایین",
+    "area": 62,
+    "price_per_m2": 78225806.4516129,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 46,
+    "discount_pct": null,
+    "reasons": [
+      "13% below the median (+26)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)",
+      "no parking (-10)"
+    ],
+    "parking": false,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wau0IRUL",
+    "first_seen": 1798228101.189904,
+    "last_seen": 1798228101.189904
+  },
+  "was8iIVC": {
+    "token": "was8iIVC",
+    "title": "۶۳متری مجتمع گلستان",
+    "price": 5000000000,
+    "district": "علایین",
+    "area": 63,
+    "price_per_m2": 79365079.36507936,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 24,
+    "discount_pct": null,
+    "reasons": [
+      "12% below the median (+24)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/was8iIVC",
+    "first_seen": 1798228101.189904,
+    "last_seen": 1798228101.189904
   }
 }
