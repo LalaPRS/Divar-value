@@ -111,7 +111,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waIoQT-7",
     "first_seen": 1795691051.4827294,
-    "last_seen": 1798349901.0153959
+    "last_seen": 1798376856.9440632
   },
   "waPQtDnV": {
     "token": "waPQtDnV",
@@ -199,7 +199,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1798349901.0153959
+    "last_seen": 1798376856.9440632
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -1021,7 +1021,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wamY_StH",
     "first_seen": 1797721185.147595,
-    "last_seen": 1798349901.0153959
+    "last_seen": 1798376856.9440632
   },
   "wamsmASg": {
     "token": "wamsmASg",
@@ -1350,7 +1350,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1798102049.974331,
-    "last_seen": 1798349901.0153959
+    "last_seen": 1798376856.9440632
   },
   "waqAvKUb": {
     "token": "waqAvKUb",
@@ -1417,7 +1417,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798349901.0153959
+    "last_seen": 1798376856.9440632
   },
   "wau0IRUL": {
     "token": "wau0IRUL",
@@ -1485,7 +1485,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wanE5lGC",
     "first_seen": 1798289755.133973,
-    "last_seen": 1798349901.0153959
+    "last_seen": 1798376856.9440632
   },
   "waWcu8U8": {
     "token": "waWcu8U8",
@@ -1510,6 +1510,29 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waWcu8U8",
     "first_seen": 1798311042.1360836,
-    "last_seen": 1798349901.0153959
+    "last_seen": 1798376856.9440632
+  },
+  "waU0xKks": {
+    "token": "waU0xKks",
+    "title": "فوری فوری ۶۰متر، بر خیابان اصلی",
+    "price": 4750000000,
+    "district": "زهتابی",
+    "area": 60,
+    "price_per_m2": 79166666.66666667,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 29,
+    "discount_pct": null,
+    "reasons": [
+      "12% below the median (+24)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": false,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/waU0xKks",
+    "first_seen": 1798376856.9440632,
+    "last_seen": 1798376856.9440632
   }
 }
