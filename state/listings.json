@@ -198,7 +198,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/waWEmP12",
     "first_seen": 1796629474.3799322,
-    "last_seen": 1798438613.6327324
+    "last_seen": 1798484302.3134885
   },
   "waIc5p5U": {
     "token": "waIc5p5U",
@@ -311,52 +311,6 @@
     "url": "https://divar.ir/v/waasJyoB",
     "first_seen": 1797236899.5859532,
     "last_seen": 1797335276.0210938
-  },
-  "waeMWw-F": {
-    "token": "waeMWw-F",
-    "title": "آپارتمان ۶۸ متری دو خواب",
-    "price": 5400000000,
-    "district": "طیب",
-    "area": 68,
-    "price_per_m2": 79411764.70588236,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 39,
-    "discount_pct": null,
-    "reasons": [
-      "12% below the median (+24)",
-      "3+ photos (+15)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": false,
-    "url": "https://divar.ir/v/waeMWw-F",
-    "first_seen": 1797236899.5859532,
-    "last_seen": 1797256778.6424136
-  },
-  "waZU5z3n": {
-    "token": "waZU5z3n",
-    "title": "۷۰ متر مرتضی گرد ولیعصر ۱۵",
-    "price": 5200000000,
-    "district": "شهرک ابوذر",
-    "area": 70,
-    "price_per_m2": 74285714.28571428,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 49,
-    "discount_pct": null,
-    "reasons": [
-      "17% below the median (+34)",
-      "3+ photos (+15)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waZU5z3n",
-    "first_seen": 1797236899.5859532,
-    "last_seen": 1797249633.0913234
   },
   "wafQ7C66": {
     "token": "wafQ7C66",
@@ -1349,7 +1303,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1798102049.974331,
-    "last_seen": 1798438613.6327324
+    "last_seen": 1798484302.3134885
   },
   "waqAvKUb": {
     "token": "waqAvKUb",
@@ -1416,7 +1370,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798438613.6327324
+    "last_seen": 1798484302.3134885
   },
   "wau0IRUL": {
     "token": "wau0IRUL",
@@ -1462,7 +1416,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/was8iIVC",
     "first_seen": 1798228101.189904,
-    "last_seen": 1798438613.6327324
+    "last_seen": 1798484302.3134885
   },
   "wanE5lGC": {
     "token": "wanE5lGC",
@@ -1484,7 +1438,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wanE5lGC",
     "first_seen": 1798289755.133973,
-    "last_seen": 1798438613.6327324
+    "last_seen": 1798484302.3134885
   },
   "waWcu8U8": {
     "token": "waWcu8U8",
