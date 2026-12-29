@@ -336,28 +336,6 @@
     "first_seen": 1797263999.5984857,
     "last_seen": 1797425996.4151914
   },
-  "waaEbjK5": {
-    "token": "waaEbjK5",
-    "title": "70 متری گلستان",
-    "price": 5500000000,
-    "district": "علایین",
-    "area": 70,
-    "price_per_m2": 78571428.57142857,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 26,
-    "discount_pct": null,
-    "reasons": [
-      "13% below the median (+26)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waaEbjK5",
-    "first_seen": 1797263999.5984857,
-    "last_seen": 1797356216.5641122
-  },
   "wahAw_yQ": {
     "token": "wahAw_yQ",
     "title": "۶۲ متر دوخوابه طبقه سوم",
@@ -1348,7 +1326,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798547231.3921807
+    "last_seen": 1798578672.156834
   },
   "wau0IRUL": {
     "token": "wau0IRUL",
@@ -1488,7 +1466,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/way4tIvD",
     "first_seen": 1798512984.8404772,
-    "last_seen": 1798547231.3921807
+    "last_seen": 1798578672.156834
   },
   "wazspYQe": {
     "token": "wazspYQe",
@@ -1512,7 +1490,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazspYQe",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798547231.3921807
+    "last_seen": 1798578672.156834
   },
   "wazIqWD3": {
     "token": "wazIqWD3",
@@ -1536,7 +1514,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazIqWD3",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798547231.3921807
+    "last_seen": 1798578672.156834
   },
   "wazQajRh": {
     "token": "wazQajRh",
@@ -1560,7 +1538,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazQajRh",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798547231.3921807
+    "last_seen": 1798578672.156834
   },
   "wazAqHdz": {
     "token": "wazAqHdz",
@@ -1584,7 +1562,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazAqHdz",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798547231.3921807
+    "last_seen": 1798578672.156834
   },
   "wazAH3GE": {
     "token": "wazAH3GE",
@@ -1595,12 +1573,12 @@
     "price_per_m2": 71666666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 60,
+    "deal_score": 70,
     "discount_pct": null,
     "reasons": [
       "20% below the median (+40)",
       "3+ photos (+15)",
-      "last bumped <24 h ago, publish time unknown (+5)"
+      "published in the last 24 h (+15)"
     ],
     "parking": true,
     "storage": false,
@@ -1608,6 +1586,30 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wazAH3GE",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798547231.3921807
+    "last_seen": 1798578672.156834
+  },
+  "wazgt5pb": {
+    "token": "wazgt5pb",
+    "title": "اپارتمان 61متری دوخواب مجتمع گلستان",
+    "price": 4700000000,
+    "district": "علایین",
+    "area": 61,
+    "price_per_m2": 77049180.32786885,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 48,
+    "discount_pct": null,
+    "reasons": [
+      "14% below the median (+28)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": false,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/wazgt5pb",
+    "first_seen": 1798578672.156834,
+    "last_seen": 1798578672.156834
   }
 }
