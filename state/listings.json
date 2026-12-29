@@ -290,28 +290,6 @@
     "first_seen": 1797236899.5859532,
     "last_seen": 1797377197.830636
   },
-  "waasJyoB": {
-    "token": "waasJyoB",
-    "title": "شهرری علایین ـ 61 متری دو خواب     ( فول امکانات )",
-    "price": 4100000000,
-    "district": "علایین",
-    "area": 61,
-    "price_per_m2": 67213114.75409836,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 50,
-    "discount_pct": null,
-    "reasons": [
-      "25% below the median (+50)"
-    ],
-    "parking": true,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": true,
-    "url": "https://divar.ir/v/waasJyoB",
-    "first_seen": 1797236899.5859532,
-    "last_seen": 1797335276.0210938
-  },
   "wafQ7C66": {
     "token": "wafQ7C66",
     "title": "فروش اپارتمان",
@@ -1303,7 +1281,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/waTAcqwC",
     "first_seen": 1798102049.974331,
-    "last_seen": 1798512984.8404772
+    "last_seen": 1798547231.3921807
   },
   "waqAvKUb": {
     "token": "waqAvKUb",
@@ -1370,7 +1348,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798512984.8404772
+    "last_seen": 1798547231.3921807
   },
   "wau0IRUL": {
     "token": "wau0IRUL",
@@ -1510,6 +1488,126 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/way4tIvD",
     "first_seen": 1798512984.8404772,
-    "last_seen": 1798512984.8404772
+    "last_seen": 1798547231.3921807
+  },
+  "wazspYQe": {
+    "token": "wazspYQe",
+    "title": "۱۳۰متر دریاچه چیتگر سه خواب",
+    "price": 5070000000,
+    "district": "گلستان (شهرک راه آهن)",
+    "area": 130,
+    "price_per_m2": 39000000.0,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 90,
+    "discount_pct": null,
+    "reasons": [
+      "57% below the median (+60)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wazspYQe",
+    "first_seen": 1798547231.3921807,
+    "last_seen": 1798547231.3921807
+  },
+  "wazIqWD3": {
+    "token": "wazIqWD3",
+    "title": "۹۰متر دریاچه چیتگر دوخواب",
+    "price": 4700000000,
+    "district": "گلستان (شهرک راه آهن)",
+    "area": 90,
+    "price_per_m2": 52222222.222222224,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 90,
+    "discount_pct": null,
+    "reasons": [
+      "42% below the median (+60)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wazIqWD3",
+    "first_seen": 1798547231.3921807,
+    "last_seen": 1798547231.3921807
+  },
+  "wazQajRh": {
+    "token": "wazQajRh",
+    "title": "۹۸متر دریاچه چیتگر تراس بزرگ",
+    "price": 5190000000,
+    "district": "گلستان (شهرک راه آهن)",
+    "area": 98,
+    "price_per_m2": 52959183.67346939,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 90,
+    "discount_pct": null,
+    "reasons": [
+      "41% below the median (+60)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wazQajRh",
+    "first_seen": 1798547231.3921807,
+    "last_seen": 1798547231.3921807
+  },
+  "wazAqHdz": {
+    "token": "wazAqHdz",
+    "title": "۱۰۵متر درباچه دوخواب",
+    "price": 5560000000,
+    "district": "گلستان (شهرک راه آهن)",
+    "area": 105,
+    "price_per_m2": 52952380.952380955,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 90,
+    "discount_pct": null,
+    "reasons": [
+      "41% below the median (+60)",
+      "3+ photos (+15)",
+      "published in the last 24 h (+15)"
+    ],
+    "parking": true,
+    "storage": true,
+    "elevator": true,
+    "single_sheet_deed": null,
+    "url": "https://divar.ir/v/wazAqHdz",
+    "first_seen": 1798547231.3921807,
+    "last_seen": 1798547231.3921807
+  },
+  "wazAH3GE": {
+    "token": "wazAH3GE",
+    "title": "60متری / یک خواب / غرق در نور / هرندی",
+    "price": 4300000000,
+    "district": "هرندی",
+    "area": 60,
+    "price_per_m2": 71666666.66666667,
+    "floor": null,
+    "total_floors": null,
+    "deal_score": 60,
+    "discount_pct": null,
+    "reasons": [
+      "20% below the median (+40)",
+      "3+ photos (+15)",
+      "last bumped <24 h ago, publish time unknown (+5)"
+    ],
+    "parking": true,
+    "storage": false,
+    "elevator": true,
+    "single_sheet_deed": true,
+    "url": "https://divar.ir/v/wazAH3GE",
+    "first_seen": 1798547231.3921807,
+    "last_seen": 1798547231.3921807
   }
 }
