@@ -1200,7 +1200,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798598431.5519495
+    "last_seen": 1798631398.9114857
   },
   "wau0IRUL": {
     "token": "wau0IRUL",
@@ -1272,7 +1272,7 @@
   },
   "waWcu8U8": {
     "token": "waWcu8U8",
-    "title": "فروش فوری خونه نوساز در امین اباد",
+    "title": "فروش فوری خونه نوساز در امین اباد زیرقیمت منطقه",
     "price": 4500000000,
     "district": "امین آباد",
     "area": 73,
@@ -1284,6 +1284,7 @@
     "reasons": [
       "32% below the median (+60)",
       "3+ photos (+15)",
+      "only re-bumped: first published 23 days ago (+0)",
       "no parking (-10)"
     ],
     "parking": false,
@@ -1292,7 +1293,7 @@
     "single_sheet_deed": false,
     "url": "https://divar.ir/v/waWcu8U8",
     "first_seen": 1798311042.1360836,
-    "last_seen": 1798438613.6327324
+    "last_seen": 1798631398.9114857
   },
   "waU0xKks": {
     "token": "waU0xKks",
@@ -1351,12 +1352,11 @@
     "price_per_m2": 39000000.0,
     "floor": null,
     "total_floors": null,
-    "deal_score": 90,
+    "deal_score": 75,
     "discount_pct": null,
     "reasons": [
       "57% below the median (+60)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": true,
@@ -1364,7 +1364,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazspYQe",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798598431.5519495
+    "last_seen": 1798631398.9114857
   },
   "wazIqWD3": {
     "token": "wazIqWD3",
@@ -1388,7 +1388,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazIqWD3",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798598431.5519495
+    "last_seen": 1798631398.9114857
   },
   "wazQajRh": {
     "token": "wazQajRh",
@@ -1412,7 +1412,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazQajRh",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798598431.5519495
+    "last_seen": 1798631398.9114857
   },
   "wazAqHdz": {
     "token": "wazAqHdz",
@@ -1436,7 +1436,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazAqHdz",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798598431.5519495
+    "last_seen": 1798631398.9114857
   },
   "wazAH3GE": {
     "token": "wazAH3GE",
@@ -1447,12 +1447,11 @@
     "price_per_m2": 71666666.66666667,
     "floor": null,
     "total_floors": null,
-    "deal_score": 70,
+    "deal_score": 55,
     "discount_pct": null,
     "reasons": [
       "20% below the median (+40)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)"
+      "3+ photos (+15)"
     ],
     "parking": true,
     "storage": false,
@@ -1460,7 +1459,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wazAH3GE",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798598431.5519495
+    "last_seen": 1798631398.9114857
   },
   "wazgt5pb": {
     "token": "wazgt5pb",
@@ -1484,7 +1483,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wazgt5pb",
     "first_seen": 1798578672.156834,
-    "last_seen": 1798598431.5519495
+    "last_seen": 1798631398.9114857
   },
   "wazMHDLR": {
     "token": "wazMHDLR",
