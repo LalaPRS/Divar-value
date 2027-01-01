@@ -362,31 +362,6 @@
     "first_seen": 1797519804.5120487,
     "last_seen": 1798289755.133973
   },
-  "wakgxa7D": {
-    "token": "wakgxa7D",
-    "title": "فروش آپارتمان/ یافت آباد شهرک سیدالشهدا ۶۰ متری",
-    "price": 4500000000,
-    "district": "یافت آباد جنوبی",
-    "area": 60,
-    "price_per_m2": 75000000.0,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 59,
-    "discount_pct": null,
-    "reasons": [
-      "17% below the median (+34)",
-      "3+ photos (+15)",
-      "published in the last 24 h (+15)",
-      "no elevator on floor 3 (-5)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": false,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/wakgxa7D",
-    "first_seen": 1797539598.4258945,
-    "last_seen": 1797557369.1948557
-  },
   "wafcZVJU": {
     "token": "wafcZVJU",
     "title": "ولنجک‌میدان‌دانشجو‌۱۳۱متر،دو پارکینگ،به قیمت رسیده",
@@ -880,7 +855,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   },
   "wau0IRUL": {
     "token": "wau0IRUL",
@@ -1044,7 +1019,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazspYQe",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   },
   "wazIqWD3": {
     "token": "wazIqWD3",
@@ -1060,7 +1035,7 @@
     "reasons": [
       "42% below the median (+60)",
       "3+ photos (+15)",
-      "only re-bumped: first published 2 days ago (+0)"
+      "only re-bumped: first published 3 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -1068,7 +1043,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazIqWD3",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   },
   "wazQajRh": {
     "token": "wazQajRh",
@@ -1084,7 +1059,7 @@
     "reasons": [
       "41% below the median (+60)",
       "3+ photos (+15)",
-      "only re-bumped: first published 2 days ago (+0)"
+      "only re-bumped: first published 3 days ago (+0)"
     ],
     "parking": true,
     "storage": true,
@@ -1092,7 +1067,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazQajRh",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   },
   "wazAqHdz": {
     "token": "wazAqHdz",
@@ -1115,7 +1090,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazAqHdz",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   },
   "wazAH3GE": {
     "token": "wazAH3GE",
@@ -1139,7 +1114,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wazAH3GE",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   },
   "wazgt5pb": {
     "token": "wazgt5pb",
@@ -1401,7 +1376,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wa2EA9w_",
     "first_seen": 1798708874.0832186,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   },
   "wa2EHyu5": {
     "token": "wa2EHyu5",
@@ -1424,6 +1399,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wa2EHyu5",
     "first_seen": 1798739726.7473927,
-    "last_seen": 1798759900.769517
+    "last_seen": 1798785948.8562171
   }
 }
