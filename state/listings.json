@@ -205,30 +205,6 @@
     "first_seen": 1797236899.5859532,
     "last_seen": 1798178086.940573
   },
-  "wahAw_yQ": {
-    "token": "wahAw_yQ",
-    "title": "۶۲ متر دوخوابه طبقه سوم",
-    "price": 4650000000,
-    "district": "علایین",
-    "area": 62,
-    "price_per_m2": 75000000.0,
-    "floor": 4,
-    "total_floors": null,
-    "deal_score": 39,
-    "discount_pct": null,
-    "reasons": [
-      "17% below the median (+34)",
-      "3+ photos (+15)",
-      "no parking (-10)"
-    ],
-    "parking": false,
-    "storage": false,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/wahAw_yQ",
-    "first_seen": 1797329248.685108,
-    "last_seen": 1797666658.1524572
-  },
   "wahkGOQI": {
     "token": "wahkGOQI",
     "title": "65 متری پکیج کولر گازی",
@@ -315,28 +291,6 @@
     "url": "https://divar.ir/v/waiAcqbV",
     "first_seen": 1797439736.4526694,
     "last_seen": 1798132502.5316446
-  },
-  "waZYRTIf": {
-    "token": "waZYRTIf",
-    "title": "آپارتمان ..۱ متری مسکن ملی",
-    "price": 5000000000,
-    "district": "هاشم‌آباد (شهرری)",
-    "area": null,
-    "price_per_m2": null,
-    "floor": null,
-    "total_floors": null,
-    "deal_score": 60,
-    "discount_pct": null,
-    "reasons": [
-      "44% below the median (+60)"
-    ],
-    "parking": true,
-    "storage": true,
-    "elevator": true,
-    "single_sheet_deed": null,
-    "url": "https://divar.ir/v/waZYRTIf",
-    "first_seen": 1797454190.452781,
-    "last_seen": 1797666658.1524572
   },
   "wajkMV5m": {
     "token": "wajkMV5m",
@@ -854,7 +808,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wasYhSkm",
     "first_seen": 1798152567.038148,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   },
   "wau0IRUL": {
     "token": "wau0IRUL",
@@ -1018,7 +972,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazspYQe",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   },
   "wazIqWD3": {
     "token": "wazIqWD3",
@@ -1041,7 +995,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazIqWD3",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   },
   "wazQajRh": {
     "token": "wazQajRh",
@@ -1064,7 +1018,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazQajRh",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   },
   "wazAqHdz": {
     "token": "wazAqHdz",
@@ -1087,7 +1041,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wazAqHdz",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   },
   "wazAH3GE": {
     "token": "wazAH3GE",
@@ -1110,7 +1064,7 @@
     "single_sheet_deed": true,
     "url": "https://divar.ir/v/wazAH3GE",
     "first_seen": 1798547231.3921807,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   },
   "wazgt5pb": {
     "token": "wazgt5pb",
@@ -1371,7 +1325,7 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wa2EA9w_",
     "first_seen": 1798708874.0832186,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   },
   "wa2EHyu5": {
     "token": "wa2EHyu5",
@@ -1393,6 +1347,6 @@
     "single_sheet_deed": null,
     "url": "https://divar.ir/v/wa2EHyu5",
     "first_seen": 1798739726.7473927,
-    "last_seen": 1798869645.0599635
+    "last_seen": 1798896993.378867
   }
 }
